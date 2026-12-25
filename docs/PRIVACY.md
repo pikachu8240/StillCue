@@ -1,3 +1,5 @@
+[Home](../README.md) · [Features](FEATURES.md) · [Themes](THEMES.md) · [Settings](SETTINGS.md) · [Inside Headland](ABOUT.md) · **Privacy** · [العربية](PRIVACY.ar.md)
+
 # What leaves the PC
 
 There is no account, no tracking and no server of ours. What you save stays in `%LOCALAPPDATA%\Marsa\data`; keys are encrypted by Windows

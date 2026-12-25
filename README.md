@@ -1,88 +1,117 @@
-<p align="center"><img src="docs/img/logo.png" width="110" alt="Headland"></p>
-<h1 align="center">Headland</h1>
-<p align="center">A living island at the top of your Windows screen, and a dock at the bottom.<br>Arabic and English. Free.</p>
-<p align="center"><b><a href="https://github.com/pikachu8240/Headland/releases/latest">Download for Windows</a></b> · <a href="README.ar.md">العربية</a> · <a href="CHANGELOG.md">What is new</a> · <a href="docs/STAGES.md">How it was made</a></p>
+<p align="center"><img src="docs/img/header-en.jpg" alt="Headland: a living island and dock for Windows"></p>
 
-![The island, open on music](docs/img/en/music.jpg)
-![The dock](docs/img/en/dock.jpg)
+<p align="center"><a href="https://github.com/pikachu8240/Headland/releases/latest"><img src="https://img.shields.io/github/v/release/pikachu8240/Headland?label=version&color=0ea5b7" alt="version"></a> <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-2563eb" alt="Windows 10 and 11"> <img src="https://img.shields.io/badge/languages-English%20%7C%20%D8%B9%D8%B1%D8%A8%D9%8A-7c3aed" alt="English and Arabic"> <img src="https://img.shields.io/badge/price-free-16a34a" alt="free"></p>
+
+<h3 align="center"><a href="https://github.com/pikachu8240/Headland/releases/latest/download/Headland_Setup.exe">⬇ Download for Windows</a></h3>
+<p align="center"><a href="docs/FEATURES.md">All features</a> · <a href="docs/THEMES.md">Themes</a> · <a href="docs/SETTINGS.md">Settings</a> · <a href="docs/ABOUT.md">Inside Headland</a> · <a href="CHANGELOG.md">What is new</a> · <a href="README.ar.md">العربية</a></p>
+
+<p align="center"><a href="docs/film-en.mp4"><img src="docs/img/film-en.webp" width="900" alt="Headland at work"></a><br><sub>Click for the full film. Its content is made up.</sub></p>
+
+## What is it?
+Headland puts a small living island at the top of your Windows screen, and a dock at the bottom. The island shows what matters now: the song, the next prayer, a match, a timer. Rest the pointer on it and it opens into 26 tabs of everyday tools, so you need fewer small programs.
+
+| | |
+|---|---|
+| **41 features** | Music, search, AI, clipboard, notes, recording, file conversion, prayer times, captions and [more](docs/FEATURES.md) |
+| **44 themes** | Glass, dark, light and colourful, or [your own colours](docs/THEMES.md) |
+| **2 languages** | Arabic and English, chosen separately for the island and the settings |
+| **Light** | About 26 MB of memory at rest |
+| **Private** | No account, no tracking. Speech is written down on your own PC |
 
 ## Install
-1. Download `Headland_Setup.exe` from [the newest release](https://github.com/pikachu8240/Headland/releases/latest) and open it. Windows 10 or 11, 64-bit. No administrator rights.
-2. The file is not signed yet, so Windows may show a blue window. Compare the file with `SHA256SUMS.txt` of the release if you like, then choose **More info**, **Run anyway**.
-3. The first window asks what Headland may read. Everything it asks for can stay off.
+1. [Download `Headland_Setup.exe`](https://github.com/pikachu8240/Headland/releases/latest/download/Headland_Setup.exe) (87 MB) and open it. Windows 10 or 11, 64-bit, no administrator rights.
+2. If Windows shows a blue window, choose **More info**, then **Run anyway**. [Why it appears](#blue).
+3. Pick a look and a language, and what Headland may read. Everything it asks for can stay off.
 
-A new version goes over the old one and keeps everything you saved. To remove it: Windows Settings, Apps, Headland.
+Then rest the pointer on the island at the top of the screen.
 
-## What it does
-Rest the pointer on the island and it opens. The features added since 1.2 each have a switch in **Settings, Extras**; the other tabs can be turned off in **Settings, Tabs**.
-
+## Some of what it does
 <table>
-<tr>
-<td width="50%" valign="top"><img src="docs/img/en/brief.jpg" alt="My day"><br><b>My day</b><br>First thing in the morning: weather, appointments, tasks and prayers on one page.</td>
-<td width="50%" valign="top"><img src="docs/img/en/speech.jpg" alt="Meetings"><br><b>Meetings</b><br>Records a meeting, writes both sides down on your PC, then a summary and your tasks.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><img src="docs/img/en/speech-captions.jpg" alt="Captions"><br><b>Captions</b><br>The words of any film, written under it, in one language or two.</td>
-<td width="50%" valign="top"><img src="docs/img/en/settings-snips.jpg" alt="Text shortcuts"><br><b>Text shortcuts</b><br>A short word becomes your address or any long text, in any program.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><img src="docs/img/en/settings-move.jpg" alt="Move to a new PC"><br><b>Move to a new PC</b><br>Your settings and lists in one file.</td>
-<td width="50%" valign="top"><img src="docs/img/en/prayer.jpg" alt="Prayer times"><br><b>Prayer times</b><br>Worked out on your PC, with a countdown in the island, an alert before, and an adhan of your choice.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><img src="docs/img/en/modes.jpg" alt="Modes"><br><b>Modes</b><br>Work, study, play, wind down. One press opens programs and sets the PC up; another puts it back. They can also start by themselves.</td>
-<td width="50%" valign="top"><img src="docs/img/en/translate.jpg" alt="Translate anything"><br><b>Translate anything</b><br><code>Ctrl+Shift+Y</code>, then drag over words anywhere on the screen, even in a picture.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><img src="docs/img/en/phone.jpg" alt="Phone link"><br><b>Phone link</b><br>Scan the code, then send photos, files and words both ways on the same Wi-Fi.</td>
-<td width="50%" valign="top"><img src="docs/img/en/care.jpg" alt="PC guard"><br><b>PC guard</b><br>Tells you about a strange program, or one that eats the processor.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><img src="docs/img/en/care-clean.jpg" alt="Clean-up"><br><b>Clean-up</b><br>Temporary files, your biggest files, and what starts with Windows.</td>
-<td width="50%" valign="top"><img src="docs/img/en/live.jpg" alt="Matches and prices"><br><b>Matches and prices</b><br>Your team, the dollar, and gold by the gram.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><img src="docs/img/en/draw.jpg" alt="Draw on pictures"><br><b>Draw on pictures</b><br>Arrows, a marker, words, cropping, and hiding things for good.</td>
-<td width="50%" valign="top"><img src="docs/img/en/music.jpg" alt="Music"><br><b>Music</b><br>Any player, the words of the song, and a player for your own files.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><img src="docs/img/en/search.jpg" alt="Search"><br><b>Search</b><br>Programs, files and sums in one place.</td>
-<td width="50%" valign="top"><img src="docs/img/en/calendar.jpg" alt="Calendar"><br><b>Calendar</b><br>Type "dentist tomorrow at 5". Links to Google Calendar.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><img src="docs/img/en/notes.jpg" alt="Notes"><br><b>Notes</b><br>Headings, lists, pictures and search.</td>
-<td width="50%" valign="top"><img src="docs/img/en/tools.jpg" alt="Tools"><br><b>Tools</b><br>Screenshots, recording at up to 120 fps, copying text off the screen, converting files.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><img src="docs/img/en/wallpapers.jpg" alt="Wallpapers"><br><b>Wallpapers</b><br>Pictures and films for the desktop.</td>
-<td width="50%" valign="top"><img src="docs/img/en/system.jpg" alt="System"><br><b>System</b><br>Processor, memory, graphics card and its heat, and ending any program.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><img src="docs/img/en/screentime.jpg" alt="Screen time"><br><b>Screen time</b><br>Every program and website, with daily limits.</td>
-<td width="50%" valign="top"><img src="docs/img/en/clipboard.jpg" alt="Clipboard"><br><b>Clipboard</b><br>What you copied before. Passwords are left out.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><img src="docs/img/en/controls.jpg" alt="Quick controls"><br><b>Quick controls</b><br>Wi-Fi, Bluetooth, sound, brightness and more.</td>
-</tr>
+<tr><td width="50%" valign="top"><a href="docs/FEATURES.md#f5"><img src="docs/img/en/music.jpg" alt="Music"></a><br><b>Music</b><br>See and control whatever is playing, from any program or browser.</td><td width="50%" valign="top"><a href="docs/FEATURES.md#f6"><img src="docs/img/en/search-sum.jpg" alt="Search"></a><br><b>Search</b><br>One box for programs, windows, files and sums.</td></tr>
+<tr><td width="50%" valign="top"><a href="docs/FEATURES.md#f40"><img src="docs/img/en/speech-captions.jpg" alt="Captions"></a><br><b>Captions</b><br>The words of any film, written under it.</td><td width="50%" valign="top"><a href="docs/FEATURES.md#f16"><img src="docs/img/en/tools-convert.jpg" alt="Convert and trim files"></a><br><b>Convert and trim files</b><br>Drop a file and pick a kind. All of it happens on your PC.</td></tr>
+<tr><td width="50%" valign="top"><a href="docs/FEATURES.md#f20"><img src="docs/img/en/clipboard.jpg" alt="Clipboard"></a><br><b>Clipboard</b><br>Everything you copied. Click an item to paste it where you were.</td><td width="50%" valign="top"><a href="docs/FEATURES.md#f9"><img src="docs/img/en/calendar-new.jpg" alt="Calendar and reminders"></a><br><b>Calendar and reminders</b><br>The month, the day you pick, and reminders typed the way you say them.</td></tr>
+<tr><td width="50%" valign="top"><a href="docs/FEATURES.md#f29"><img src="docs/img/en/phone.jpg" alt="Phone link"></a><br><b>Phone link</b><br>Scan the code, then send photos, files and words both ways.</td><td width="50%" valign="top"><a href="docs/FEATURES.md#f37"><img src="docs/img/en/brief.jpg" alt="My day"></a><br><b>My day</b><br>The first time you use the PC in the morning: your day on one page.</td></tr>
 </table>
 
-Also: a list of tasks, an AI assistant with your own key, reminders, a teleprompter, a shelf for files, replies to notifications, voice typing in Arabic and English on your own PC, a mirror for checking camera and microphone, and shutting down at a time you set.
+### The full list
+- **The basics:** [First start](docs/FEATURES.md#f1), [The closed island](docs/FEATURES.md#f2), [Popups](docs/FEATURES.md#f3), [The dock](docs/FEATURES.md#f4)
+- **Tabs:** [Music](docs/FEATURES.md#f5), [Search](docs/FEATURES.md#f6), [My apps](docs/FEATURES.md#f7), [AI](docs/FEATURES.md#f8), [Calendar and reminders](docs/FEATURES.md#f9), [To-do](docs/FEATURES.md#f10), [Notes](docs/FEATURES.md#f11), [Teleprompter](docs/FEATURES.md#f12), [Widgets](docs/FEATURES.md#f13), [Wallpapers](docs/FEATURES.md#f14), [Capture and record](docs/FEATURES.md#f15), [Convert and trim files](docs/FEATURES.md#f16), [File shelf](docs/FEATURES.md#f17), [Task manager](docs/FEATURES.md#f18), [Screen time](docs/FEATURES.md#f19), [Clipboard](docs/FEATURES.md#f20), [Notifications](docs/FEATURES.md#f21), [Quick controls](docs/FEATURES.md#f22), [Power](docs/FEATURES.md#f23)
+- **Extras:** [PC guard](docs/FEATURES.md#f24), [Clean-up](docs/FEATURES.md#f25), [Modes](docs/FEATURES.md#f26), [Prayer times](docs/FEATURES.md#f27), [Translate anything](docs/FEATURES.md#f28), [Phone link](docs/FEATURES.md#f29), [Voice typing](docs/FEATURES.md#f30), [Draw on pictures](docs/FEATURES.md#f31), [Mirror](docs/FEATURES.md#f32), [Matches](docs/FEATURES.md#f33), [Currencies and gold](docs/FEATURES.md#f34), [Updates from inside](docs/FEATURES.md#f35)
+- **New in 1.3:** [Modes by themselves](docs/FEATURES.md#f36), [My day](docs/FEATURES.md#f37), [Text shortcuts](docs/FEATURES.md#f38), [Meetings](docs/FEATURES.md#f39), [Captions](docs/FEATURES.md#f40), [Move to a new PC](docs/FEATURES.md#f41)
+
+## 44 themes
+<p align="center"><a href="docs/THEMES.md"><img src="docs/img/themes.jpg" alt="Twelve of the themes"></a></p>
+
+The dock follows the theme too, attached to the edge or floating:
+
+<p align="center"><img src="docs/img/en/dock-hover.jpg" width="80%" alt="The dock"></p>
 
 ## Shortcuts
 | Keys | What |
 |---|---|
-| `Ctrl+Shift+Space` | Open the island |
-| `Alt+Space` | Search |
-| `Ctrl+PrtSc` | Capture an area |
-| `Ctrl+Shift+R` | Start or stop recording |
-| `Ctrl+Shift+T` | Copy text off the screen |
-| `Ctrl+Shift+Y` | Translate from the screen |
-| `Ctrl+Shift+U` | Voice typing |
+| <code dir="ltr">Ctrl+Shift+Space</code> | Open or close the island |
+| <code dir="ltr">Alt+Space</code> | Search |
+| <code dir="ltr">Ctrl+PrtSc</code> | Capture an area |
+| <code dir="ltr">Ctrl+Shift+R</code> | Start or stop recording |
+| <code dir="ltr">Ctrl+Shift+T</code> | Copy text off the screen |
+| <code dir="ltr">Ctrl+Shift+Y</code> | Translate from the screen |
+| <code dir="ltr">Ctrl+Shift+U</code> | Voice typing |
 
-All of them can be changed in Settings, Behaviour.
+If another program already uses one, change it in Settings, Behaviour.
 
-## Your privacy
-No account, no tracking, no server of ours. [What leaves the PC, feature by feature](docs/PRIVACY.md).
+## Questions
+<a id="blue"></a>
+<details><summary><b>Windows shows a blue warning. Is it safe?</b></summary>
 
-## Licence
+The installer is not signed yet, because a certificate is paid for every year. Windows shows that window for any unsigned program that few people have downloaded. Choose **More info**, then **Run anyway**. To be sure that your file is the same one we published, compare it with `SHA256SUMS.txt` on the release page.
+
+</details>
+
+<details><summary><b>Does it cost anything?</b></summary>
+
+No. It is free, with no ads. Quick AI questions use your own key from the AI company, and that company may charge you.
+
+</details>
+
+<details><summary><b>Will I lose my taskbar?</b></summary>
+
+No. Windows' taskbar is only hidden while Headland's dock runs. Turn the dock off in Settings, Taskbar, and it is back. You can also use the island alone.
+
+</details>
+
+<details><summary><b>Do I need all of these features?</b></summary>
+
+No. Turn off tabs in Settings, Tabs, and extras in Settings, Extras. What is off stops working completely.
+
+</details>
+
+<details><summary><b>Does it slow the PC down?</b></summary>
+
+It takes about 26 MB of memory at rest and hides itself in games and films.
+
+</details>
+
+<details><summary><b>How do I update?</b></summary>
+
+Headland tells you when a new version is out, and one press installs it. Your settings and lists stay.
+
+</details>
+
+<details><summary><b>How do I remove it?</b></summary>
+
+Windows Settings, Apps, Headland, Uninstall.
+
+</details>
+
+<details><summary><b>Is there a Mac or phone version?</b></summary>
+
+No, only Windows 10 and 11. Your phone can send and receive files through its browser, with no app.
+
+</details>
+
+Something wrong, or an idea? [Open an issue](https://github.com/pikachu8240/Headland/issues/new/choose).
+
+## Privacy and licence
+[What leaves the PC, feature by feature](docs/PRIVACY.md). The source code is private; this repository holds the downloads and the guide.
+
 © 2026 Ahmed Hallawa. Free to use; see [LICENSE](LICENSE). Parts by others are listed in [NOTICES](NOTICES.txt).
