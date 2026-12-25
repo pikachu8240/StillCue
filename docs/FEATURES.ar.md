@@ -69,7 +69,7 @@
 - خمس أذونات، كل واحد بمفتاحه. أو (اسمح بالكل وابدأ) مرة واحدة.
 - زرار (عندي ملف من جهازي القديم) بيرجعلك إعداداتك وحاجتك.
 
-<p><img src="img/ar/welcome.jpg" alt="أول تشغيل" width="49%">
+<p align="right"><img src="img/ar/welcome.jpg" alt="أول تشغيل" width="49%">
 <img src="img/ar/welcome-access.jpg" alt="أول تشغيل" width="49%"></p>
 
 <a id="f2"></a>
@@ -79,7 +79,7 @@
 - بتختفي لوحدها في الألعاب والأفلام، وبتبقى خط رفيع لما تكبر أي نافذة.
 - بتبقى معلقة من فوق أو عايمة، وعلى الشاشة الأساسية أو مع الماوس.
 
-<p><img src="img/ar/closed-clock.jpg" alt="الجزيرة وهي مقفولة" width="60%">
+<p align="right"><img src="img/ar/closed-clock.jpg" alt="الجزيرة وهي مقفولة" width="60%">
 <img src="img/ar/closed-music.jpg" alt="الجزيرة وهي مقفولة" width="60%">
 <img src="img/ar/closed-extras.jpg" alt="الجزيرة وهي مقفولة" width="60%">
 <img src="img/ar/closed-focus.jpg" alt="الجزيرة وهي مقفولة" width="60%">
@@ -95,7 +95,7 @@
 
 > خد بالك: شريط السطوع بتاع الويندوز هيفضل يظهر مع زراير السطوع اللي على الكيبورد.
 
-<p><img src="img/ar/hud-volume.jpg" alt="الرسايل المنبثقة" width="60%">
+<p align="right"><img src="img/ar/hud-volume.jpg" alt="الرسايل المنبثقة" width="60%">
 <img src="img/ar/hud-mic.jpg" alt="الرسايل المنبثقة" width="60%">
 <img src="img/ar/hud-caps.jpg" alt="الرسايل المنبثقة" width="60%">
 <img src="img/ar/hud-note.jpg" alt="الرسايل المنبثقة" width="60%">
@@ -112,7 +112,7 @@
 
 > خد بالك: القايمة المخفية بتفتح البرنامج نفسه. لو عايز الكليك يمين بتاعه، اختار (اظهر شريط الويندوز شوية).
 
-<p><img src="img/ar/dock.jpg" alt="بار هيدلاند بدل شريط الويندوز" width="88%">
+<p align="right"><img src="img/ar/dock.jpg" alt="بار هيدلاند بدل شريط الويندوز" width="88%">
 <img src="img/ar/dock-hover.jpg" alt="بار هيدلاند بدل شريط الويندوز" width="88%">
 <img src="img/ar/dock-floating.jpg" alt="بار هيدلاند بدل شريط الويندوز" width="88%"></p>
 
@@ -130,7 +130,7 @@
 
 > خد بالك: VLC و Winamp والبرامج اللي زيهم بيظهر منها الاسم والتشغيل والإيقاف والتنقل، من غير غلاف أو تقديم.
 
-<p><img src="img/ar/music.jpg" alt="الموسيقى" width="49%">
+<p align="right"><img src="img/ar/music.jpg" alt="الموسيقى" width="49%">
 <img src="img/ar/music-songs.jpg" alt="الموسيقى" width="49%">
 <img src="img/ar/music-mixer.jpg" alt="الموسيقى" width="49%"></p>
 
@@ -144,7 +144,7 @@
 
 > خد بالك: ملف اتعمل من دقايق بره الفولدرات المفهرسة ممكن يتأخر لحد 6 ساعات، وقت ما القايمة بتتجدد.
 
-<p><img src="img/ar/search-find.jpg" alt="البحث" width="49%">
+<p align="right"><img src="img/ar/search-find.jpg" alt="البحث" width="49%">
 <img src="img/ar/search-sum.jpg" alt="البحث" width="49%"></p>
 
 <a id="f7"></a>
@@ -154,7 +154,7 @@
 - بتختارها من البرامج المتسطبة على الجهاز بس.
 - ضغطة بتفتح البرنامج، أو بتجيب نافذته لو مفتوح.
 
-<p><img src="img/ar/apps.jpg" alt="برامجي" width="88%"></p>
+<p align="right"><img src="img/ar/apps.jpg" alt="برامجي" width="88%"></p>
 
 <a id="f8"></a>
 ### 8. الذكاء الاصطناعي
@@ -165,7 +165,7 @@
 
 > خد بالك: اشتراكك الشهري في الموقع مش بيشتغل جوه الجزيرة. من غير مفتاح، السؤال بيفتح في الموقع نفسه.
 
-<p><img src="img/ar/ai.jpg" alt="الذكاء الاصطناعي" width="49%">
+<p align="right"><img src="img/ar/ai.jpg" alt="الذكاء الاصطناعي" width="49%">
 <img src="img/ar/ai-answer.jpg" alt="الذكاء الاصطناعي" width="49%"></p>
 
 <a id="f9"></a>
@@ -178,7 +178,7 @@
 
 > خد بالك: التعديل في تقويم جوجل بس. Outlook و Apple للقراءة.
 
-<p><img src="img/ar/calendar-google.jpg" alt="التقويم والتذكيرات" width="49%">
+<p align="right"><img src="img/ar/calendar-google.jpg" alt="التقويم والتذكيرات" width="49%">
 <img src="img/ar/calendar-new.jpg" alt="التقويم والتذكيرات" width="49%"></p>
 
 <a id="f10"></a>
@@ -188,7 +188,7 @@
 - لو كتبت اليوم جوه المهمة، زي: تسليم المشروع الخميس، بياخده ميعاد ليها.
 - النجمة للمهم. ومع حساب جوجل بتظهر في Google Tasks على الموبايل كمان.
 
-<p><img src="img/ar/todo.jpg" alt="المهام" width="88%"></p>
+<p align="right"><img src="img/ar/todo.jpg" alt="المهام" width="88%"></p>
 
 <a id="f11"></a>
 ### 11. الملاحظات
@@ -199,7 +199,7 @@
 
 > خد بالك: الملف اللي على Drive للقراءة، يعني تعديله من الموبايل مش بيرجع لهيدلاند.
 
-<p><img src="img/ar/notes.jpg" alt="الملاحظات" width="88%"></p>
+<p align="right"><img src="img/ar/notes.jpg" alt="الملاحظات" width="88%"></p>
 
 <a id="f12"></a>
 ### 12. الملقن
@@ -208,7 +208,7 @@
 - بتلصق الكلام وتضغط تشغيل، وتتحكم في السرعة والحجم.
 - الوقفة والرجوع للأول بضغطة.
 
-<p><img src="img/ar/prompter.jpg" alt="الملقن" width="88%"></p>
+<p align="right"><img src="img/ar/prompter.jpg" alt="الملقن" width="88%"></p>
 
 <a id="f13"></a>
 ### 13. الأدوات السريعة
@@ -217,7 +217,7 @@
 - طقس مدينتك وأربع أيام جاية، ووقت تركيز وراحة، ومؤقت من 5 لـ 60 دقيقة.
 - المساحة الفاضية، ومنع السكون، وعد تنازلي ليوم مهم.
 
-<p><img src="img/ar/widgets.jpg" alt="الأدوات السريعة" width="88%"></p>
+<p align="right"><img src="img/ar/widgets.jpg" alt="الأدوات السريعة" width="88%"></p>
 
 <a id="f14"></a>
 ### 14. الخلفيات
@@ -229,7 +229,7 @@
 
 > خد بالك: الفيديو بياخد حوالي 130 ميجا من الذاكرة وهو شغال. وعلى شاشة القفل الصور بس.
 
-<p><img src="img/ar/wallpapers.jpg" alt="الخلفيات" width="49%">
+<p align="right"><img src="img/ar/wallpapers.jpg" alt="الخلفيات" width="49%">
 <img src="img/ar/settings-wall.jpg" alt="الخلفيات" width="49%"></p>
 
 <a id="f15"></a>
@@ -242,7 +242,7 @@
 
 > خد بالك: الأفلام المحمية، زي Netflix، بتطلع سودا. ومع ثيم الزجاج، الجزيرة والبار مش بيظهروا في التصوير.
 
-<p><img src="img/ar/tools.jpg" alt="الأدوات: تصوير وتسجيل" width="49%">
+<p align="right"><img src="img/ar/tools.jpg" alt="الأدوات: تصوير وتسجيل" width="49%">
 <img src="img/ar/tools-qr.jpg" alt="الأدوات: تصوير وتسجيل" width="49%"></p>
 
 <a id="f16"></a>
@@ -255,7 +255,7 @@
 
 > خد بالك: القص من الأول والآخر بس، مش مونتاج كامل. وتحويل PowerPoint والملفات القديمة، زي `doc`، محتاج Office متسطب. والأصل مش بيتلمس أبدًا.
 
-<p><img src="img/ar/tools-convert.jpg" alt="الأدوات: تحويل الملفات وقصها" width="88%"></p>
+<p align="right"><img src="img/ar/tools-convert.jpg" alt="الأدوات: تحويل الملفات وقصها" width="88%"></p>
 
 <a id="f17"></a>
 ### 17. رف الملفات
@@ -264,7 +264,7 @@
 - ارمي الملفات على الجزيرة، واسحبها منها لأي فولدر أو برنامج أو إيميل.
 - نسخ أو نقل، وتحديد أكتر من ملف، وكليك يمين للفتح والتحويل. وبيفضل محفوظ بعد إعادة التشغيل.
 
-<p><img src="img/ar/shelf.jpg" alt="رف الملفات" width="88%"></p>
+<p align="right"><img src="img/ar/shelf.jpg" alt="رف الملفات" width="88%"></p>
 
 <a id="f18"></a>
 ### 18. أداء الجهاز
@@ -275,7 +275,7 @@
 
 > خد بالك: سرعة المراوح مش بتظهر. وفي لابات كتير حرارة المعالج محتاجة صلاحيات مدير، فبتظهر حرارة الكارت بس.
 
-<p><img src="img/ar/system.jpg" alt="أداء الجهاز" width="88%"></p>
+<p align="right"><img src="img/ar/system.jpg" alt="أداء الجهاز" width="88%"></p>
 
 <a id="f19"></a>
 ### 19. وقت الشاشة
@@ -286,7 +286,7 @@
 
 > خد بالك: التصفح الخفي مش بيتحسب. والحد تنبيه، مش قفل إجباري.
 
-<p><img src="img/ar/screentime.jpg" alt="وقت الشاشة" width="88%"></p>
+<p align="right"><img src="img/ar/screentime.jpg" alt="وقت الشاشة" width="88%"></p>
 
 <a id="f20"></a>
 ### 20. الحافظة
@@ -298,7 +298,7 @@
 
 > خد بالك: الصور والملفات المتثبتة بتفضل على نفس الجهاز.
 
-<p><img src="img/ar/clipboard.jpg" alt="الحافظة" width="88%"></p>
+<p align="right"><img src="img/ar/clipboard.jpg" alt="الحافظة" width="88%"></p>
 
 <a id="f21"></a>
 ### 21. الإشعارات
@@ -310,7 +310,7 @@
 
 > خد بالك: في البرامج اللي مفيهاش خانة رد، بص على الرسالة قبل ما تضغط إرسال.
 
-<p><img src="img/ar/notifications.jpg" alt="الإشعارات" width="88%"></p>
+<p align="right"><img src="img/ar/notifications.jpg" alt="الإشعارات" width="88%"></p>
 
 <a id="f22"></a>
 ### 22. التحكم السريع
@@ -322,7 +322,7 @@
 
 > خد بالك: العرض اللاسلكي والترجمة الفورية وسهولة الوصول بيفتحوا بتوع الويندوز.
 
-<p><img src="img/ar/controls.jpg" alt="التحكم السريع" width="88%"></p>
+<p align="right"><img src="img/ar/controls.jpg" alt="التحكم السريع" width="88%"></p>
 
 <a id="f23"></a>
 ### 23. الطاقة
@@ -334,7 +334,7 @@
 
 > خد بالك: مش بيقفل البرامج بالعافية. لو فيه ملف متحفظش، البرنامج بتاعه هيسألك الأول.
 
-<p><img src="img/ar/power.jpg" alt="الطاقة" width="49%">
+<p align="right"><img src="img/ar/power.jpg" alt="الطاقة" width="49%">
 <img src="img/ar/power-later.jpg" alt="الطاقة" width="49%"></p>
 
 
@@ -350,7 +350,7 @@
 
 > خد بالك: مش بديل لبرنامج الحماية. بيبلغك بس، ومش بيمسح فيروسات.
 
-<p><img src="img/ar/care.jpg" alt="حارس الجهاز" width="88%"></p>
+<p align="right"><img src="img/ar/care.jpg" alt="حارس الجهاز" width="88%"></p>
 
 <a id="f25"></a>
 ### 25. تنضيف الجهاز
@@ -359,7 +359,7 @@
 - بيمسح الملفات المؤقتة القديمة بس، ويفضي سلة المهملات بعد ما الويندوز يسألك.
 - أكبر 40 ملف عندك، وقفل أي برنامج بيبدأ مع الويندوز ويبطأه.
 
-<p><img src="img/ar/care-clean.jpg" alt="تنضيف الجهاز" width="49%">
+<p align="right"><img src="img/ar/care-clean.jpg" alt="تنضيف الجهاز" width="49%">
 <img src="img/ar/care-big.jpg" alt="تنضيف الجهاز" width="49%">
 <img src="img/ar/care-start.jpg" alt="تنضيف الجهاز" width="49%"></p>
 
@@ -370,7 +370,7 @@
 - كل وضع يفتح برامجه، ويظبط الصوت والسطوع والأداء.
 - ممكن يكتم الرسايل، ويبدأ مؤقت التركيز، ويدفي الشاشة.
 
-<p><img src="img/ar/modes.jpg" alt="أوضاع بضغطة" width="88%"></p>
+<p align="right"><img src="img/ar/modes.jpg" alt="أوضاع بضغطة" width="88%"></p>
 
 <a id="f27"></a>
 ### 27. مواقيت الصلاة
@@ -381,7 +381,7 @@
 
 > خد بالك: مفيش صوت أذان جاهز جوه البرنامج.
 
-<p><img src="img/ar/prayer.jpg" alt="مواقيت الصلاة" width="49%">
+<p align="right"><img src="img/ar/prayer.jpg" alt="مواقيت الصلاة" width="49%">
 <img src="img/ar/settings-prayer.jpg" alt="مواقيت الصلاة" width="49%"></p>
 
 <a id="f28"></a>
@@ -393,7 +393,7 @@
 
 > خد بالك: من غير ذكاء اصطناعي، الكلام بيروح لخدمة مجانية اسمها MyMemory. ترجمتها متوسطة، ومتبعتلهاش حاجة سرية.
 
-<p><img src="img/ar/translate.jpg" alt="ترجمة من أي مكان" width="88%"></p>
+<p align="right"><img src="img/ar/translate.jpg" alt="ترجمة من أي مكان" width="88%"></p>
 
 <a id="f29"></a>
 ### 29. ربط الموبايل
@@ -404,7 +404,7 @@
 
 > خد بالك: لازم نفس الواي فاي. وأول مرة الويندوز بيسألك تسمح للبرنامج في جدار الحماية. ومش متشفر، فاستخدمه على شبكة بيتك.
 
-<p><img src="img/ar/phone.jpg" alt="ربط الموبايل" width="88%"></p>
+<p align="right"><img src="img/ar/phone.jpg" alt="ربط الموبايل" width="88%"></p>
 
 <a id="f30"></a>
 ### 30. الكتابة بالصوت
@@ -414,7 +414,7 @@
 
 > خد بالك: محتاج تحميل مرة واحدة، حوالي 200 ميجا. والكلام بيظهر بعد ما تخلص، مش كلمة بكلمة.
 
-<p><img src="img/ar/closed-voice.jpg" alt="الكتابة بالصوت" width="60%">
+<p align="right"><img src="img/ar/closed-voice.jpg" alt="الكتابة بالصوت" width="60%">
 <img src="img/ar/settings-words.jpg" alt="الكتابة بالصوت" width="88%"></p>
 
 <a id="f31"></a>
@@ -424,7 +424,7 @@
 - سهم ومربع وتظليل وقلم وكتابة وقص.
 - الإخفاء بيمسح البيانات من الصورة خالص، فمحدش يقدر يرجعها.
 
-<p><img src="img/ar/draw.jpg" alt="الرسم على الصور" width="88%"></p>
+<p align="right"><img src="img/ar/draw.jpg" alt="الرسم على الصور" width="88%"></p>
 
 <a id="f32"></a>
 ### 32. المراية
@@ -434,7 +434,7 @@
 
 > خد بالك: الشخص اللي في الصورة مرسوم.
 
-<p><img src="img/ar/mirror.jpg" alt="المراية" width="88%"></p>
+<p align="right"><img src="img/ar/mirror.jpg" alt="المراية" width="88%"></p>
 
 <a id="f33"></a>
 ### 33. الماتشات
@@ -444,7 +444,7 @@
 
 > خد بالك: النتيجة ممكن تتأخر كام دقيقة، لأنها من خدمة مجانية.
 
-<p><img src="img/ar/live.jpg" alt="الماتشات" width="88%"></p>
+<p align="right"><img src="img/ar/live.jpg" alt="الماتشات" width="88%"></p>
 
 <a id="f34"></a>
 ### 34. الدولار والدهب
@@ -454,7 +454,7 @@
 
 > خد بالك: ده السعر العالمي من غير مصنعية. الصاغة والبنوك بيختلفوا عنه.
 
-<p><img src="img/ar/settings-live.jpg" alt="الدولار والدهب" width="88%"></p>
+<p align="right"><img src="img/ar/settings-live.jpg" alt="الدولار والدهب" width="88%"></p>
 
 <a id="f35"></a>
 ### 35. التحديث من جوه البرنامج
@@ -462,7 +462,7 @@
 
 - بيبص مرة في اليوم، وبيتأكد إن الملف سليم قبل ما يسطبه.
 
-<p><img src="img/ar/settings-update.jpg" alt="التحديث من جوه البرنامج" width="88%"></p>
+<p align="right"><img src="img/ar/settings-update.jpg" alt="التحديث من جوه البرنامج" width="88%"></p>
 
 
 ## الجديد في 1.3
@@ -478,7 +478,7 @@
 
 > خد بالك: لو قفلت الوضع بإيدك، مش هيرجع يشتغل لوحده غير المرة الجاية.
 
-<p><img src="img/ar/settings-modes.jpg" alt="أوضاع أوتوماتيك" width="88%"></p>
+<p align="right"><img src="img/ar/settings-modes.jpg" alt="أوضاع أوتوماتيك" width="88%"></p>
 
 <a id="f37"></a>
 ### 37. ملخص الصبح
@@ -487,7 +487,7 @@
 - الطقس، ومواعيد النهارده، ومهامك والمتأخر منها، والصلاة، وماتش فريقك.
 - بتفتح لوحدها مرة في اليوم، أو من التاب أي وقت.
 
-<p><img src="img/ar/brief.jpg" alt="ملخص الصبح" width="49%">
+<p align="right"><img src="img/ar/brief.jpg" alt="ملخص الصبح" width="49%">
 <img src="img/ar/settings-brief.jpg" alt="ملخص الصبح" width="49%"></p>
 
 <a id="f38"></a>
@@ -499,7 +499,7 @@
 
 > خد بالك: علشان تشتغل، بتبص على آخر حروف كتبتها. الحروف دي بتفضل في الذاكرة بس، ومش بتتحفظ ولا بتتبعت. متحطش فيها باسوردات.
 
-<p><img src="img/ar/settings-snips.jpg" alt="اختصارات الكتابة" width="88%"></p>
+<p align="right"><img src="img/ar/settings-snips.jpg" alt="اختصارات الكتابة" width="88%"></p>
 
 <a id="f39"></a>
 ### 39. ملخص الاجتماعات
@@ -511,7 +511,7 @@
 
 > خد بالك: الملخص محتاج مفتاح ذكاء اصطناعي. من غيره بتنسخ الكلام وتلصقه في ChatGPT أو Claude. ولازم اللي معاك يعرفوا إنك بتسجل.
 
-<p><img src="img/ar/speech.jpg" alt="ملخص الاجتماعات" width="49%">
+<p align="right"><img src="img/ar/speech.jpg" alt="ملخص الاجتماعات" width="49%">
 <img src="img/ar/speech-open.jpg" alt="ملخص الاجتماعات" width="49%"></p>
 
 <a id="f40"></a>
@@ -523,7 +523,7 @@
 
 > خد بالك: محتاج نفس تحميل السمع (مرة واحدة). ودقة العامية أقل من الفصحى، فراجعه قبل ما تنشر.
 
-<p><img src="img/ar/speech-captions.jpg" alt="كابشن للفيديو" width="88%"></p>
+<p align="right"><img src="img/ar/speech-captions.jpg" alt="كابشن للفيديو" width="88%"></p>
 
 <a id="f41"></a>
 ### 41. نقل لجهاز جديد
@@ -534,6 +534,6 @@
 
 > خد بالك: مفاتيح الذكاء الاصطناعي وحساب جوجل والحافظة مش في الملف. وهو مش متشفر، فمتبعتوش لحد.
 
-<p><img src="img/ar/settings-move.jpg" alt="نقل لجهاز جديد" width="88%"></p>
+<p align="right"><img src="img/ar/settings-move.jpg" alt="نقل لجهاز جديد" width="88%"></p>
 
 </div>

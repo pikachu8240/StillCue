@@ -1,9 +1,12 @@
+<p align="center"><b>English</b> · <a href="README.ar.md">العربية</a></p>
+
 <p align="center"><img src="docs/img/header-en.jpg" alt="Headland: a living island and dock for Windows"></p>
 
 <p align="center"><a href="https://github.com/pikachu8240/Headland/releases/latest"><img src="https://img.shields.io/github/v/release/pikachu8240/Headland?label=version&color=0ea5b7" alt="version"></a> <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-2563eb" alt="Windows 10 and 11"> <img src="https://img.shields.io/badge/languages-English%20%7C%20%D8%B9%D8%B1%D8%A8%D9%8A-7c3aed" alt="English and Arabic"> <img src="https://img.shields.io/badge/price-free-16a34a" alt="free"></p>
 
-<h3 align="center"><a href="https://github.com/pikachu8240/Headland/releases/latest/download/Headland_Setup.exe">⬇ Download for Windows</a></h3>
-<p align="center"><a href="docs/FEATURES.md">All features</a> · <a href="docs/THEMES.md">Themes</a> · <a href="docs/SETTINGS.md">Settings</a> · <a href="docs/ABOUT.md">Inside Headland</a> · <a href="CHANGELOG.md">What is new</a> · <a href="README.ar.md">العربية</a></p>
+<p align="center"><a href="https://github.com/pikachu8240/Headland/releases/latest/download/Headland_Setup.exe"><img src="docs/img/get-en.png" height="52" alt="Download for Windows"></a></p>
+
+<p align="center"><a href="docs/FEATURES.md">All features</a> · <a href="docs/THEMES.md">Themes</a> · <a href="docs/SETTINGS.md">Settings</a> · <a href="docs/ABOUT.md">Inside Headland</a> · <a href="CHANGELOG.md">What is new</a></p>
 
 <p align="center"><a href="docs/film-en.mp4"><img src="docs/img/film-en.webp" width="900" alt="Headland at work"></a><br><sub>Click for the full film. Its content is made up.</sub></p>
 

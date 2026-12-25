@@ -1,11 +1,14 @@
 <div dir="rtl">
 
+<p align="center"><a href="README.md">English</a> · <b>العربية</b></p>
+
 <p align="center"><img src="docs/img/header-ar.jpg" alt="هيدلاند: جزيرة وبار لويندوز"></p>
 
 <p align="center"><a href="https://github.com/pikachu8240/Headland/releases/latest"><img src="https://img.shields.io/github/v/release/pikachu8240/Headland?label=version&color=0ea5b7" alt="version"></a> <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-2563eb" alt="Windows 10 and 11"> <img src="https://img.shields.io/badge/languages-English%20%7C%20%D8%B9%D8%B1%D8%A8%D9%8A-7c3aed" alt="English and Arabic"> <img src="https://img.shields.io/badge/price-free-16a34a" alt="free"></p>
 
-<h3 align="center"><a href="https://github.com/pikachu8240/Headland/releases/latest/download/Headland_Setup.exe">⬇ حمل لويندوز</a></h3>
-<p align="center"><a href="docs/FEATURES.ar.md">كل الميزات</a> · <a href="docs/THEMES.ar.md">الثيمات</a> · <a href="docs/SETTINGS.ar.md">الإعدادات</a> · <a href="docs/ABOUT.ar.md">البرنامج من جوه</a> · <a href="CHANGELOG.md">الجديد</a> · <a href="README.md">English</a></p>
+<p align="center"><a href="https://github.com/pikachu8240/Headland/releases/latest/download/Headland_Setup.exe"><img src="docs/img/get-ar.png" height="52" alt="حمل لويندوز"></a></p>
+
+<p align="center"><a href="docs/FEATURES.ar.md">كل الميزات</a> · <a href="docs/THEMES.ar.md">الثيمات</a> · <a href="docs/SETTINGS.ar.md">الإعدادات</a> · <a href="docs/ABOUT.ar.md">البرنامج من جوه</a> · <a href="CHANGELOG.md">الجديد</a></p>
 
 <p align="center"><a href="docs/film-ar.mp4"><img src="docs/img/film-ar.webp" width="900" alt="هيدلاند وهو شغال"></a><br><sub>اضغط للفيديو كامل. المحتوى اللي فيه متألف.</sub></p>
 
