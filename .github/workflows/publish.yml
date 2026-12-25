@@ -1,0 +1,29 @@
+name: Publish
+
+# The program is built and tested in a private repository. Its installer arrives here in parts on the branch "incoming";
+# this puts the parts together, checks them against their checksum, makes the release and removes the branch.
+on:
+  push:
+    branches: [incoming]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Put the installer together and check it
+        run: |
+          cat pack/part-* > Headland_Setup.exe
+          sha256sum -c pack/SHA256SUMS.txt
+          cp pack/SHA256SUMS.txt .
+      - name: Release
+        run: |
+          v=$(cat pack/VERSION)
+          gh release create "v$v" Headland_Setup.exe SHA256SUMS.txt --target main --title "Headland $v" --notes-file pack/NOTES.md
+      - name: Remove the branch
+        run: git push origin --delete incoming

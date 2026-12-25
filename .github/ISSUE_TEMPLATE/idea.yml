@@ -1,0 +1,10 @@
+name: فكرة / Idea
+description: حاجة تتضاف أو تتحسن. Something to add or improve.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: الفكرة، وهتفيدك في إيه؟ / The idea, and what it would help you with
+    validations:
+      required: true

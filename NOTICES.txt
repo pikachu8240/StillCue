@@ -1,0 +1,32 @@
+Headland is Copyright 2026 Ahmed Hallawa. It contains the components below, each under its own licence.
+
+Qt for Python (PySide6, shiboken6) and Qt 6       LGPL-3.0         https://www.qt.io/licensing/open-source-lgpl-obligations
+    Qt is used unchanged, as separate files in the _internal\PySide6 folder. You may replace them with your own build of Qt.
+FFmpeg (through imageio-ffmpeg)                   GPL-3.0          https://ffmpeg.org/legal.html
+    Used unchanged, as a program of its own. Source code: https://ffmpeg.org/download.html and https://github.com/imageio/imageio-binaries
+imageio-ffmpeg                                    BSD-2-Clause     https://github.com/imageio/imageio-ffmpeg
+Python                                            PSF-2.0          https://docs.python.org/3/license.html
+PyInstaller (starter program)                     GPL-2.0 with an exception for the programs it packs    https://pyinstaller.org
+anthropic                                         MIT              https://github.com/anthropics/anthropic-sdk-python
+pywin32                                           PSF-2.0          https://github.com/mhammond/pywin32
+PyWinRT (winrt-*)                                 MIT              https://github.com/pywinrt/pywinrt
+pycaw                                             MIT              https://github.com/AndreMiras/pycaw
+comtypes                                          MIT              https://github.com/enthought/comtypes
+PyAudioWPatch, PortAudio                          MIT              https://github.com/s0d3s/PyAudioWPatch
+psutil                                            BSD-3-Clause     https://github.com/giampaolo/psutil
+Pillow                                            MIT-CMU          https://github.com/python-pillow/Pillow
+pillow-heif                                       BSD-3-Clause     https://github.com/bigcat88/pillow_heif
+    Contains libheif and libde265 (LGPL-3.0) and x265 (GPL-2.0), as separate files.
+openpyxl                                          MIT              https://foss.heptapod.net/openpyxl/openpyxl
+pypdf                                             BSD-3-Clause     https://github.com/py-pdf/pypdf
+pypdfium2, PDFium                                 Apache-2.0 / BSD-3-Clause    https://github.com/pypdfium2-team/pypdfium2
+segno                                             BSD-3-Clause     https://github.com/heuer/segno
+Lucide icons                                      ISC              LUCIDE-LICENSE.txt in this folder
+IBM Plex Sans Arabic                              OFL-1.1          fonts\OFL.txt in this folder
+
+Downloaded only when you ask for voice typing, and then kept on this PC:
+whisper.cpp                                       MIT              https://github.com/ggml-org/whisper.cpp
+Whisper models by OpenAI                          MIT              https://huggingface.co/ggerganov/whisper.cpp
+
+Services on the internet, only when you use them: LRCLIB (lyrics), Open-Meteo (weather), Bing and Wallhaven (wallpapers), Google (when you sign in),
+MyMemory (translation), TheSportsDB (matches), Rates By Exchange Rate API https://www.exchangerate-api.com (currencies), gold-api.com (gold), GitHub (updates).

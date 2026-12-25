@@ -1,0 +1,38 @@
+# What is new
+
+## 1.2 - 2026-12-25
+Eleven new features. Each has its own switch in Settings > Extras: off, it leaves the island and stops working.
+- **PC guard**: tells you about a strange program (random name, odd place, no signature, hidden) or one that keeps the processor busy.
+- **Clean-up**: old temporary files, the Recycle Bin, your biggest files, and what starts with Windows.
+- **Modes**: work, study, play and wind down. One press opens programs and sets sound, brightness, power and messages; another puts it all back.
+- **Prayer times**: worked out on the PC, five methods, a countdown in the closed island, alerts before and at the time, your own adhan file.
+- **Translate anything**: `Ctrl+Shift+Y`, drag over words anywhere on the screen, Arabic and English.
+- **Phone link**: files, photos and words both ways with a QR code on the same Wi-Fi. No app on the phone.
+- **Voice typing**: `Ctrl+Shift+U`, speak, and it is typed where you were. Arabic and English, on your PC, after one download.
+- **Draw on pictures**: arrow, box, marker, pen, words, crop, and hiding things for good.
+- **Mirror**: see yourself and check the microphone before a meeting.
+- **Matches and prices**: your team's matches, the dollar and other currencies, and gold by the gram.
+- **Updates from inside**: looks once a day and installs with one press.
+- The island is a little wider, and its tab icons move closer together when there are many.
+
+## 1.1.1 - 2026-12-25
+- New name, Headland, and a new icon: an H whose middle line is the island. What was saved in 1.1 stays.
+- Two languages at once: one for the program's own window, one for the island and the dock.
+- The dock takes its pins from Windows' taskbar, moves the island with it, and never takes the focus from the window in front.
+- Screen recording at up to 120 frames a second. The first recording starts at once.
+- Only installed programs in the program list.
+- Google sign-in in the browser for tasks, notes and calendar.
+- Replying to any notification that has a program behind it.
+- New themes and wallpapers.
+- Volume steps went from 207 ms to under 1 ms.
+
+## 1.1 - 2026-12-24
+- Glass themes, Arabic and English, starts with Windows and comes back if it is closed.
+- Own music player, song words, reads any player.
+- Search in every folder and inside files, rich notes, Google Calendar both ways.
+- Video wallpaper, webcam in recordings, trimming, PDF to Word.
+- Temperatures, time per site with limits, pinned clipboard.
+- First start asks what the program may read.
+
+## 1.0 - 2026-12-24
+- First version, called Marsa: the island with 16 tabs, the dock and the settings.
