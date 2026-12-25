@@ -10,7 +10,7 @@
 
 <p align="center"><a href="docs/FEATURES.ar.md">كل الميزات</a> · <a href="docs/THEMES.ar.md">الثيمات</a> · <a href="docs/SETTINGS.ar.md">الإعدادات</a> · <a href="docs/ABOUT.ar.md">البرنامج من جوه</a> · <a href="CHANGELOG.md">الجديد</a></p>
 
-<p align="center"><a href="docs/film-ar.mp4"><img src="docs/img/film-ar.webp" width="900" alt="هيدلاند وهو شغال"></a><br><sub>اضغط للفيديو كامل. المحتوى اللي فيه متألف.</sub></p>
+<p align="center"><img src="docs/img/film-ar.webp" width="900" alt="هيدلاند وهو شغال"><br><sub>جولة 50 ثانية، بمحتوى متألف. <a href="https://github.com/pikachu8240/Headland/raw/main/docs/film-ar.mp4">حملها فيديو</a></sub></p>
 
 ## إيه ده؟
 هيدلاند بيحط جزيرة صغيرة فوق شاشة الويندوز، وبار تحت. الجزيرة بتعرض أهم حاجة دلوقتي: الأغنية، أو الصلاة الجاية، أو ماتش، أو مؤقت. حط الماوس عليها تفتح على 26 تاب فيهم أدوات كل يوم، فتستغنى عن برامج صغيرة كتير.

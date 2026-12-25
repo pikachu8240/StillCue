@@ -8,7 +8,7 @@
 
 <p align="center"><a href="docs/FEATURES.md">All features</a> · <a href="docs/THEMES.md">Themes</a> · <a href="docs/SETTINGS.md">Settings</a> · <a href="docs/ABOUT.md">Inside Headland</a> · <a href="CHANGELOG.md">What is new</a></p>
 
-<p align="center"><a href="docs/film-en.mp4"><img src="docs/img/film-en.webp" width="900" alt="Headland at work"></a><br><sub>Click for the full film. Its content is made up.</sub></p>
+<p align="center"><img src="docs/img/film-en.webp" width="900" alt="Headland at work"><br><sub>A 50-second tour, with made-up content. <a href="https://github.com/pikachu8240/Headland/raw/main/docs/film-en.mp4">Download it as a video</a></sub></p>
 
 ## What is it?
 Headland puts a small living island at the top of your Windows screen, and a dock at the bottom. The island shows what matters now: the song, the next prayer, a match, a timer. Rest the pointer on it and it opens into 26 tabs of everyday tools, so you need fewer small programs.
