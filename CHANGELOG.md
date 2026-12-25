@@ -1,4 +1,16 @@
-# What is new
+# Changelog
+
+Every change adds 0.1 to the version; small rounds of fixes add 0.0.1.
+
+## 1.3 - 2026-12-26
+Six more features, each with its own switch in Settings > Extras.
+- **Modes by themselves**: a mode starts on a Wi-Fi network, between two hours on the days you pick, or while a program is open, and puts things back after.
+- **My day**: the first time you use the PC in the morning, one page with the weather, appointments, tasks and prayers.
+- **Text shortcuts**: a short word that becomes a long text in any program, with today's date or the time in it.
+- **Meetings**: records what the PC plays and your microphone, writes both sides down on the PC, then a summary, decisions and your tasks with the AI you linked.
+- **Captions**: the words of any film as a subtitle file, two languages, or written on the picture.
+- **Move to a new PC**: settings and lists in one file. Keys, the Google sign-in and the clipboard stay out of it.
+- A program that stops by accident now leaves the reason in `crash.log`.
 
 ## 1.2 - 2026-12-25
 Eleven new features. Each has its own switch in Settings > Extras: off, it leaves the island and stops working.

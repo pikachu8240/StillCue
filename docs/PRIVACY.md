@@ -12,8 +12,19 @@ for your user.
 | Translation without AI | MyMemory | The words you translate |
 | Matches | TheSportsDB | Your team |
 | Prices | ExchangeRate-API, gold-api.com | Nothing about you |
+| Voice and captions, once | GitHub and Hugging Face | Nothing about you: it downloads the listening model |
+| Meeting summary | The AI you linked, if you leave that on | The written words of that meeting, never the sound |
 | Updates | GitHub | Nothing about you |
 | Tasks, notes, calendar | Google, if you sign in | Those things, to your own account |
 
-Voice typing runs on the PC with Whisper; the voice does not leave it. The phone link talks only inside your own network, and is not
+Voice typing, meetings and captions run on the PC with Whisper; the sound does not leave it. The sound of a meeting is deleted once
+it is written, unless you choose to keep it. Tell people before you record them.
+
+Text shortcuts look at the keys you press only to notice your short words. The last few letters are held in memory, never saved or sent,
+and nothing listens while you have no shortcuts or the feature is off.
+
+The file for a new PC is not encrypted and holds your notes, tasks and settings: keep it like any private file. AI keys, the Google
+sign-in and the clipboard are left out.
+
+The phone link talks only inside your own network, and is not
 encrypted: use it on a Wi-Fi that you trust. Each of these can be turned off in Settings.
