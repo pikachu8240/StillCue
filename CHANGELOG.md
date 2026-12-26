@@ -22,6 +22,7 @@ Second build, after more than an hour of real use on a laptop:
 - **Themes reach everything after the screen has slept**: the dock held on to a screen that Windows had taken away, and later changes stopped there.
 - A message that arrives while the translation page is open is no longer an error.
 - Settings stay where they were scrolled when a switch, a theme or a colour changes.
+- A switch on the features page answers at once. It used to hold the window for more than a second.
 - **Phone link** says when Windows' firewall keeps the phone out, with a button to the place where you allow it.
 - Pressing a button on a message no longer opens the island after it.
 - With three disks, the button that empties the Recycle Bin no longer covers the last one. The names of tabs no longer show twice.
