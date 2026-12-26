@@ -4,7 +4,7 @@
 
 <p align="center"><img src="docs/img/header-ar.jpg" alt="ستيل كيو: جزيرة وبار لويندوز"></p>
 
-<p align="center"><a href="https://github.com/pikachu8240/StillCue/releases/latest"><img src="https://img.shields.io/github/v/release/pikachu8240/StillCue?label=version&color=4a8c94" alt="version"></a> <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-3c7a85" alt="Windows 10 and 11"> <img src="https://img.shields.io/badge/languages-English%20%7C%20%D8%B9%D8%B1%D8%A8%D9%8A-5b9ba3" alt="English and Arabic"> <img src="https://img.shields.io/badge/price-free-16a34a" alt="free"></p>
+<p align="center"><a href="https://github.com/pikachu8240/StillCue/releases/latest"><img src="https://img.shields.io/github/v/release/pikachu8240/StillCue?display_name=release&label=version&color=4a8c94" alt="version"></a> <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-3c7a85" alt="Windows 10 and 11"> <img src="https://img.shields.io/badge/languages-English%20%7C%20%D8%B9%D8%B1%D8%A8%D9%8A-5b9ba3" alt="English and Arabic"> <img src="https://img.shields.io/badge/price-free-16a34a" alt="free"></p>
 
 <p align="center"><a href="https://github.com/pikachu8240/StillCue/releases/latest/download/StillCue_Setup.exe"><img src="docs/img/get-ar.png" height="52" alt="حمل لويندوز"></a></p>
 
