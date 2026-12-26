@@ -24,6 +24,11 @@ jobs:
       - name: Release
         run: |
           v=$(cat pack/VERSION)
+          if gh release view "stillcue-$v" >/dev/null 2>&1; then        # the same version, built again
+            gh release upload "stillcue-$v" --clobber StillCue_Setup.exe SHA256SUMS.txt
+            gh release edit "stillcue-$v" --notes-file pack/NOTES.md --latest
+            exit 0
+          fi
           gh release create "stillcue-$v" --latest StillCue_Setup.exe SHA256SUMS.txt --target main --title "StillCue $v" --notes-file pack/NOTES.md
       - name: Remove the branch
         run: git push origin --delete incoming

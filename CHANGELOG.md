@@ -6,8 +6,16 @@ The newest is on top. The numbers began again at 1.2.1, after 1.4.
 The numbers begin again here: 1.2.1 is newer than 1.4.
 - **Tabs in four parts**: the 26 pages are now in Home, My day, Tools and PC, each with its name beside its icon. One row of icons, as before, is a switch away in Settings > Tabs.
 - **Words you can read on every theme**: all 45 themes were measured, and every text, icon and button colour that was too weak is now clear. Your own colours are adjusted too, only as far as needed. Glass thickens by itself when what is behind it is too bright or too dark.
-- **Settings in order**: the 27 pages stand under four headings, and the themes are shown family by family with bigger samples.
+- **Settings in order**: the 29 pages stand under four headings, and the themes are shown family by family with bigger samples.
 - Rows of buttons, themes and wallpapers now fill the width, the convert page has room for all of its buttons, modes show their whole description, eye comfort shows its value, and switches that are off are visible on light themes.
+- **A new icon**: a ball of light, cool to warm, at rest over its bowl. The StillCue theme takes its colours from it, and so do the lines that fill up, the page on the phone and the first of our wallpapers.
+- **Search in Settings**: type a word, Arabic or English, and it opens the page and lights up the line. `Ctrl+F` goes to it.
+- **A lighter first start**: it asks what the PC is for (study, work, design, games, everyday, prayer times) and starts with the pages and extras that fit. Change it any time in Settings > Tabs.
+- **Desktop cards**: the clock, the weather, your tasks, the next prayer and today's appointments on the desktop, behind the windows. Drag them, tick a task, right-click to take one away.
+- **Your tasks on the phone**: the phone's page now shows them; tick them or write new ones. It can stay open with the same address, to keep on the phone's home screen.
+- **Google sign-in, guided**: the button walks through the one-time setup, picks up Google's file by itself as soon as it is downloaded, and goes straight on to the sign-in.
+- Sample cards of the gradient and hero themes were blank in Settings; they show now.
+- Building the same version again reaches the copies of its earlier build through Updates.
 - The version number left the top of the window; it is in Settings > Updates.
 
 ## 1.4 - 2026-12-26

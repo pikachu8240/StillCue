@@ -2,20 +2,20 @@
 
 <p align="center"><img src="docs/img/header-en.jpg" alt="StillCue: a living island and dock for Windows"></p>
 
-<p align="center"><a href="https://github.com/pikachu8240/StillCue/releases/latest"><img src="https://img.shields.io/github/v/release/pikachu8240/StillCue?display_name=release&label=version&color=4a8c94" alt="version"></a> <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-3c7a85" alt="Windows 10 and 11"> <img src="https://img.shields.io/badge/languages-English%20%7C%20%D8%B9%D8%B1%D8%A8%D9%8A-5b9ba3" alt="English and Arabic"> <img src="https://img.shields.io/badge/price-free-16a34a" alt="free"></p>
+<p align="center"><a href="https://github.com/pikachu8240/StillCue/releases/latest"><img src="https://img.shields.io/github/v/release/pikachu8240/StillCue?display_name=release&label=version&color=4fa9ad" alt="version"></a> <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-3d5566" alt="Windows 10 and 11"> <img src="https://img.shields.io/badge/languages-English%20%7C%20%D8%B9%D8%B1%D8%A8%D9%8A-7bb8a8" alt="English and Arabic"> <img src="https://img.shields.io/badge/price-free-d98f4e" alt="free"></p>
 
 <p align="center"><a href="https://github.com/pikachu8240/StillCue/releases/latest/download/StillCue_Setup.exe"><img src="docs/img/get-en.png" height="52" alt="Download for Windows"></a></p>
 
 <p align="center"><a href="docs/FEATURES.md">All features</a> · <a href="docs/THEMES.md">Themes</a> · <a href="docs/SETTINGS.md">Settings</a> · <a href="docs/ABOUT.md">Inside StillCue</a> · <a href="CHANGELOG.md">What is new</a></p>
 
-<p align="center"><img src="docs/img/film-en.webp" width="900" alt="StillCue at work"><br><sub>A 50-second tour, with made-up content. <a href="https://github.com/pikachu8240/StillCue/raw/main/docs/film-en.mp4">Download it as a video</a></sub></p>
+<p align="center"><img src="docs/img/film-en.webp" width="900" alt="StillCue at work"><br><sub>A one-minute tour, with made-up content. <a href="https://github.com/pikachu8240/StillCue/raw/main/docs/film-en.mp4">Download it as a video</a></sub></p>
 
 ## What is it?
 StillCue puts a small living island at the top of your Windows screen, and a dock at the bottom. The island shows what matters now: the song, the next prayer, a match, a timer. Rest the pointer on it and it opens into 26 tabs of everyday tools, so you need fewer small programs.
 
 | | |
 |---|---|
-| **41 features** | Music, search, AI, clipboard, notes, recording, file conversion, prayer times, captions and [more](docs/FEATURES.md) |
+| **45 features** | Music, search, AI, clipboard, notes, recording, file conversion, prayer times, captions and [more](docs/FEATURES.md) |
 | **45 themes** | Glass, dark, light and colourful, or [your own colours](docs/THEMES.md). Words stay readable on every one |
 | **2 languages** | Arabic and English, chosen separately for the island and the settings |
 | **Light** | About 30 MB of memory at rest |
@@ -30,6 +30,7 @@ Then rest the pointer on the island at the top of the screen.
 
 ## Some of what it does
 <table>
+<tr><td width="50%" valign="top"><a href="docs/FEATURES.md#f43"><img src="docs/img/en/desk.jpg" alt="Desktop cards"></a><br><b>Desktop cards</b><br>The clock, the weather, your tasks, the next prayer and today's appointments, on the desktop itself.</td><td width="50%" valign="top"><a href="docs/FEATURES.md#f42"><img src="docs/img/en/settings-search.jpg" alt="Search in Settings"></a><br><b>Search in Settings</b><br>Type a word, such as brightness or theme, and the results show while you type.</td></tr>
 <tr><td width="50%" valign="top"><a href="docs/FEATURES.md#f5"><img src="docs/img/en/music.jpg" alt="Music"></a><br><b>Music</b><br>See and control whatever is playing, from any program or browser.</td><td width="50%" valign="top"><a href="docs/FEATURES.md#f6"><img src="docs/img/en/search-sum.jpg" alt="Search"></a><br><b>Search</b><br>One box for programs, windows, files and sums.</td></tr>
 <tr><td width="50%" valign="top"><a href="docs/FEATURES.md#f40"><img src="docs/img/en/speech-captions.jpg" alt="Captions"></a><br><b>Captions</b><br>The words of any film, written under it.</td><td width="50%" valign="top"><a href="docs/FEATURES.md#f16"><img src="docs/img/en/tools-convert.jpg" alt="Convert and trim files"></a><br><b>Convert and trim files</b><br>Drop a file and pick a kind. All of it happens on your PC.</td></tr>
 <tr><td width="50%" valign="top"><a href="docs/FEATURES.md#f20"><img src="docs/img/en/clipboard.jpg" alt="Clipboard"></a><br><b>Clipboard</b><br>Everything you copied. Click an item to paste it where you were.</td><td width="50%" valign="top"><a href="docs/FEATURES.md#f9"><img src="docs/img/en/calendar-new.jpg" alt="Calendar and reminders"></a><br><b>Calendar and reminders</b><br>The month, the day you pick, and reminders typed the way you say them.</td></tr>
@@ -41,6 +42,7 @@ Then rest the pointer on the island at the top of the screen.
 - **Tabs:** [Music](docs/FEATURES.md#f5), [Search](docs/FEATURES.md#f6), [My apps](docs/FEATURES.md#f7), [AI](docs/FEATURES.md#f8), [Calendar and reminders](docs/FEATURES.md#f9), [To-do](docs/FEATURES.md#f10), [Notes](docs/FEATURES.md#f11), [Teleprompter](docs/FEATURES.md#f12), [Widgets](docs/FEATURES.md#f13), [Wallpapers](docs/FEATURES.md#f14), [Capture and record](docs/FEATURES.md#f15), [Convert and trim files](docs/FEATURES.md#f16), [File shelf](docs/FEATURES.md#f17), [Task manager](docs/FEATURES.md#f18), [Screen time](docs/FEATURES.md#f19), [Clipboard](docs/FEATURES.md#f20), [Notifications](docs/FEATURES.md#f21), [Quick controls](docs/FEATURES.md#f22), [Power](docs/FEATURES.md#f23)
 - **Extras for the PC and the screen:** [PC guard](docs/FEATURES.md#f24), [Clean-up](docs/FEATURES.md#f25), [Modes](docs/FEATURES.md#f26), [Prayer times](docs/FEATURES.md#f27), [Translate anything](docs/FEATURES.md#f28), [Phone link](docs/FEATURES.md#f29), [Voice typing](docs/FEATURES.md#f30), [Draw on pictures](docs/FEATURES.md#f31), [Mirror](docs/FEATURES.md#f32), [Matches](docs/FEATURES.md#f33), [Currencies and gold](docs/FEATURES.md#f34), [Updates from inside](docs/FEATURES.md#f35)
 - **Extras for your day and your words:** [Modes by themselves](docs/FEATURES.md#f36), [My day](docs/FEATURES.md#f37), [Text shortcuts](docs/FEATURES.md#f38), [Meetings](docs/FEATURES.md#f39), [Captions](docs/FEATURES.md#f40), [Move to a new PC](docs/FEATURES.md#f41)
+- **New in this version:** [Search in Settings](docs/FEATURES.md#f42), [Desktop cards](docs/FEATURES.md#f43), [Your tasks on the phone](docs/FEATURES.md#f44), [Google sign-in](docs/FEATURES.md#f45)
 
 ## 45 themes
 <p align="center"><a href="docs/THEMES.md"><img src="docs/img/themes.jpg" alt="Twelve of the themes"></a></p>

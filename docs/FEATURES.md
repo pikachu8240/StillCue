@@ -1,7 +1,7 @@
 [Home](../README.md) · **Features** · [Themes](THEMES.md) · [Settings](SETTINGS.md) · [Inside StillCue](ABOUT.md) · [Privacy](PRIVACY.md) · [العربية](FEATURES.ar.md)
 
 # Everything StillCue does
-The 41 features of StillCue 1.2.1, each with its picture. What you see in the pictures is made up.
+The 45 features of StillCue 1.2.1, each with its picture. What you see in the pictures is made up.
 
 **The basics**
 
@@ -56,18 +56,27 @@ The 41 features of StillCue 1.2.1, each with its picture. What you see in the pi
 [40. Captions](#f40) ·
 [41. Move to a new PC](#f41)
 
+**New in this version**
+
+[42. Search in Settings](#f42) ·
+[43. Desktop cards](#f43) ·
+[44. Your tasks on the phone](#f44) ·
+[45. Google sign-in](#f45)
+
 ## The basics
 What you see all the time.
 
 <a id="f1"></a>
 ### 1. First start
-Two steps, shown once. Nothing starts and nothing is read before them.
+Three steps, shown once. Nothing starts and nothing is read before them.
 
 - Pick a look and a language, whether it starts with Windows, and whether the dock replaces the taskbar.
+- What you use the PC for: study, work, design, games, everyday things, prayer times. It starts with the pages and extras that fit, and the rest is a switch away.
 - Five permissions, each with its own switch, or allow them all at once.
 - "I have a file from my old PC" brings back your settings and lists.
 
 <p><img src="img/en/welcome.jpg" alt="First start" width="49%">
+<img src="img/en/welcome-uses.jpg" alt="First start" width="49%">
 <img src="img/en/welcome-access.jpg" alt="First start" width="49%"></p>
 
 <a id="f2"></a>
@@ -399,7 +408,8 @@ Scan the code, then send photos, files and words both ways.
 
 > Both must be on the same Wi-Fi. It is not encrypted, so use it on a network you trust.
 
-<p><img src="img/en/phone.jpg" alt="Phone link" width="88%"></p>
+<p><img src="img/en/phone.jpg" alt="Phone link" width="49%">
+<img src="img/en/settings-phone.jpg" alt="Phone link" width="49%"></p>
 
 <a id="f30"></a>
 ### 30. Voice typing
@@ -530,3 +540,52 @@ All your settings and lists in one file, back with one press.
 > AI keys, the Google account and the clipboard are left out. The file is not encrypted: keep it private.
 
 <p><img src="img/en/settings-move.jpg" alt="Move to a new PC" width="88%"></p>
+
+
+## New in this version
+The ideas from the last round, now in the program.
+
+<a id="f42"></a>
+### 42. Search in Settings
+Type a word, such as brightness or theme, and the results show while you type.
+
+- A click opens the page and lights up the line.
+- Understands Arabic and English, and words that mean the same. `Ctrl+F` goes to it.
+
+<p><img src="img/en/settings-search.jpg" alt="Search in Settings" width="88%"></p>
+
+<a id="f43"></a>
+### 43. Desktop cards
+The clock, the weather, your tasks, the next prayer and today's appointments, on the desktop itself.
+
+- They stay behind the windows, and in sight after `Win+D`.
+- Drag a card anywhere and it remembers the place. Tick a task right on it.
+- Right-click to take one away.
+
+> Off until you turn a card on in Settings, Desktop cards.
+
+<p><img src="img/en/desk.jpg" alt="Desktop cards" width="49%">
+<img src="img/en/settings-desk.jpg" alt="Desktop cards" width="49%"></p>
+
+<a id="f44"></a>
+### 44. Your tasks on the phone
+The phone link's page shows your to-do list: tick a task, or write a new one.
+
+- The day is read from the words, as in "call the bank tomorrow".
+- It can stay open with the same address, to keep on the phone's home screen.
+
+> Phone and PC must be on the same Wi-Fi, with the PC on. It is not encrypted, so use it at home.
+
+<p><img src="img/en/phone-page.jpg" alt="Your tasks on the phone" width="88%"></p>
+
+<a id="f45"></a>
+### 45. Google sign-in
+One button for tasks, calendar and notes.
+
+- The first time, it walks you through Google's own setup, picks up the file as soon as it is downloaded, and goes on to the sign-in.
+- Your password is typed on Google's page. StillCue only sees the Drive files it made.
+
+> The setup takes about five minutes, once. It has not been tried with a real account yet.
+
+<p><img src="img/en/settings-sync.jpg" alt="Google sign-in" width="49%">
+<img src="img/en/settings-google-guide.jpg" alt="Google sign-in" width="49%"></p>

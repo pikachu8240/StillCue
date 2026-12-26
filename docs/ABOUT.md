@@ -8,9 +8,9 @@ It is for people who jump between many small programs all day: a clipboard manag
 ## In numbers
 | | |
 |---|---|
-| Features | 41, in 26 tabs (four groups), the closed island and the dock |
+| Features | 45, in 26 tabs (four groups), the closed island and the dock |
 | Themes | 45 ready, plus your own colours or your wallpaper's |
-| Settings | 27 pages; every tab and extra can be turned off |
+| Settings | 29 pages, with a search box; every tab and extra can be turned off |
 | Languages | Arabic and English, chosen separately for the island and the settings |
 | Shortcuts | 7, all of which can be changed |
 | Installer | 87 MB, and 273 MB once installed |
@@ -21,7 +21,7 @@ It is for people who jump between many small programs all day: a clipboard manag
 The last three were measured on one laptop with Windows 11. Yours will differ.
 
 ## What it needs
-- Windows 10 (2004 or newer) or Windows 11, 64-bit. There is no Mac or phone version.
+- Windows 10 (2004 or newer) or Windows 11, 64-bit. There is no Mac version, and no app for the phone.
 - No administrator rights, and no account.
 - The internet only for things like the weather, matches and updates. The rest works without it.
 - For voice typing, meetings and captions: one download of about 200 MB, only when you ask for it.
@@ -44,8 +44,8 @@ It is written in Python with Qt 6 (PySide6), about 20,000 lines. FFmpeg handles 
 The source code is private. This repository holds the downloads, the guide and the issues.
 
 ## How it is tested
-- 53 checks run the finished program on Windows, from opening every tab to converting real files.
-- 99 smaller tests cover single parts, and GitHub runs both kinds on a clean machine for each new version.
+- 57 checks run the finished program on Windows, from opening every tab to converting real files.
+- 131 smaller tests cover single parts, and GitHub runs both kinds on a clean machine for each new version.
 - A test with a real pointer opens every tab and uses it the way a person would.
 - On a clean Windows, the version before is installed and replaced by the new one: it must open again by itself, with everything saved still there.
 - Each release has a `SHA256SUMS.txt`, and the program checks a new version against it before installing.
