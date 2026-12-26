@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: الدليل / The guide
+    url: https://github.com/pikachu8240/StillCue/blob/main/docs/FEATURES.md
+    about: كل ميزة بتشتغل إزاي. How each feature works.
+  - name: ثغرة أمان / A security weakness
+    url: https://github.com/pikachu8240/StillCue/security/advisories/new
+    about: بتوصل لصاحب البرنامج بس. Only the owner sees it.

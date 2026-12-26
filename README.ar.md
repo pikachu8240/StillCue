@@ -33,7 +33,7 @@
 ## شوية من اللي بيعمله
 <table>
 <tr><td width="50%" valign="top"><a href="docs/FEATURES.ar.md#f47"><img src="docs/img/ar/search-order.jpg" alt="أمر واحد يعمل كل حاجة"></a><br><b>أمر واحد يعمل كل حاجة</b><br>اكتب في البحث أو قول: وطي الصوت وافتح سبوتيفاي وفكرني الساعة 6. وكله بيتنفذ ورا بعض.</td><td width="50%" valign="top"><a href="docs/FEATURES.ar.md#f50"><img src="docs/img/ar/layouts.jpg" alt="ترتيب الشبابيك"></a><br><b>ترتيب الشبابيك</b><br>رتب برامجك مرة واحفظ الترتيب باسم، زي شغل. وبعدها ضغطة ترجع كل برنامج مكانه وبحجمه.</td></tr>
-<tr><td width="50%" valign="top"><a href="docs/FEATURES.ar.md#f52"><img src="docs/img/ar/peek-sunset.jpg" alt="النظرة السريعة"></a><br><b>النظرة السريعة</b><br>اختار ملف في أي فولدر واضغط `Ctrl+Space`، وهتشوفه من غير ما تفتحه.</td><td width="50%" valign="top"><a href="docs/FEATURES.ar.md#f48"><img src="docs/img/ar/settings-rules.jpg" alt="قواعد: لما كذا اعمل كذا"></a><br><b>قواعد: لما كذا اعمل كذا</b><br>لما أوصل السماعة شغل الأغاني. لما البطارية تقل عن 20 وطي السطوع. والبرنامج يعملها لوحده.</td></tr>
+<tr><td width="50%" valign="top"><a href="docs/FEATURES.ar.md#f52"><img src="docs/img/ar/peek-sunset.jpg" alt="النظرة السريعة"></a><br><b>النظرة السريعة</b><br>اختار ملف في أي فولدر واضغط <code dir="ltr">Ctrl+Space</code>، وهتشوفه من غير ما تفتحه.</td><td width="50%" valign="top"><a href="docs/FEATURES.ar.md#f48"><img src="docs/img/ar/settings-rules.jpg" alt="قواعد: لما كذا اعمل كذا"></a><br><b>قواعد: لما كذا اعمل كذا</b><br>لما أوصل السماعة شغل الأغاني. لما البطارية تقل عن 20 وطي السطوع. والبرنامج يعملها لوحده.</td></tr>
 <tr><td width="50%" valign="top"><a href="docs/FEATURES.ar.md#f43"><img src="docs/img/ar/desk.jpg" alt="كروت سطح المكتب"></a><br><b>كروت سطح المكتب</b><br>الساعة والطقس والمهام والصلاة ومواعيد النهارده، على سطح المكتب نفسه.</td><td width="50%" valign="top"><a href="docs/FEATURES.ar.md#f42"><img src="docs/img/ar/settings-search.jpg" alt="البحث في الإعدادات"></a><br><b>البحث في الإعدادات</b><br>اكتب كلمة، زي سطوع أو ثيم، والنتايج بتظهر وأنت بتكتب.</td></tr>
 <tr><td width="50%" valign="top"><a href="docs/FEATURES.ar.md#f5"><img src="docs/img/ar/music.jpg" alt="الموسيقى"></a><br><b>الموسيقى</b><br>بتشوف وتتحكم في أي حاجة شغالة، من أي برنامج أو متصفح.</td><td width="50%" valign="top"><a href="docs/FEATURES.ar.md#f6"><img src="docs/img/ar/search-sum.jpg" alt="البحث"></a><br><b>البحث</b><br>خانة واحدة للبرامج والنوافذ والملفات والحسابات.</td></tr>
 <tr><td width="50%" valign="top"><a href="docs/FEATURES.ar.md#f40"><img src="docs/img/ar/speech-captions.jpg" alt="كابشن للفيديو"></a><br><b>كابشن للفيديو</b><br>الكلام اللي في أي فيديو بيتكتب تحته.</td><td width="50%" valign="top"><a href="docs/FEATURES.ar.md#f16"><img src="docs/img/ar/tools-convert.jpg" alt="الأدوات: تحويل الملفات وقصها"></a><br><b>الأدوات: تحويل الملفات وقصها</b><br>ارمي الملف، واختار النوع. التحويل كله على جهازك.</td></tr>
@@ -121,7 +121,7 @@
 
 </details>
 
-فيه مشكلة أو عندك فكرة؟ [اكتبهالنا هنا](https://github.com/pikachu8240/StillCue/issues/new/choose).
+فيه مشكلة أو عندك فكرة؟ [اكتبهالنا هنا](https://github.com/pikachu8240/StillCue/issues/new/choose). وكمان: [المساعدة](SUPPORT.md)، [المشاركة](CONTRIBUTING.md)، [الأمان](SECURITY.md).
 
 ## الخصوصية والرخصة
 [إيه اللي بيخرج من الجهاز، ميزة بميزة](docs/PRIVACY.ar.md). الكود خاص، والريبو ده فيه التحميل والشرح.

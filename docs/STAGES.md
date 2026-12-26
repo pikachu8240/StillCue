@@ -13,9 +13,10 @@
 | 1.2.1 | 26 Dec | The numbers begin again. A pass through every page as a user: tabs in four parts, readable colours on every theme, settings in order. |
 | 1.2.1, second build | 26 Dec | The present icon, a ball of light over its bowl, and its colours everywhere. Search in Settings, a lighter first start, desktop cards, tasks on the phone, a guided Google sign-in, and a package ready for the Microsoft Store. |
 | 1.3 | 26 Dec | Device batteries, one order for many things, rules, search inside files, window layouts, sign-in codes, quick look and a theme maker, each with a switch. |
+| 1.3, builds 2 to 5 | 26 Dec | More than an hour of real use on a laptop, the faults it showed fixed, and the program file and the code named StillCue. |
 
-The names before were Island, Marsa, Lamha and Headland. Inside the code, the data folder and the program file, the name is still
-**Marsa**, so that an update finds what earlier versions saved.
+The names before were Island, Marsa, Lamha and Headland. Only the folder of saved data is still called **Marsa**, so that an update
+finds what earlier versions saved.
 
 ## What comes next
 Ideas, in no fixed order. Nothing here is promised.
