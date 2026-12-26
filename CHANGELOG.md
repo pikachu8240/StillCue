@@ -21,6 +21,7 @@ Second build, after more than an hour of real use on a laptop:
 - **The island opens only where it is seen**: a press in a window below its see-through part could open it over that window.
 - **Themes reach everything after the screen has slept**: the dock held on to a screen that Windows had taken away, and later changes stopped there.
 - A message that arrives while the translation page is open is no longer an error.
+- **Starts with Windows again** when something has taken it off the list. It only remembered that it had been put there.
 - Settings stay where they were scrolled when a switch, a theme or a colour changes.
 - A switch on the features page answers at once. It used to hold the window for more than a second.
 - **Phone link** says when Windows' firewall keeps the phone out, with a button to the place where you allow it.
