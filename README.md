@@ -11,11 +11,11 @@
 <p align="center"><img src="docs/img/film-en.webp" width="900" alt="StillCue at work"><br><sub>A one-minute tour, with made-up content. <a href="https://github.com/pikachu8240/StillCue/raw/main/docs/film-en.mp4">Download it as a video</a></sub></p>
 
 ## What is it?
-StillCue puts a small living island at the top of your Windows screen, and a dock at the bottom. The island shows what matters now: the song, the next prayer, a match, a timer. Rest the pointer on it and it opens into 26 tabs of everyday tools, so you need fewer small programs.
+StillCue puts a small living island at the top of your Windows screen, and a dock at the bottom. The island shows what matters now: the song, the next prayer, a match, a timer. Rest the pointer on it and it opens into 27 tabs of everyday tools, so you need fewer small programs.
 
 | | |
 |---|---|
-| **45 features** | Music, search, AI, clipboard, notes, recording, file conversion, prayer times, captions and [more](docs/FEATURES.md) |
+| **54 features** | Music, search, AI, clipboard, notes, recording, file conversion, prayer times, captions and [more](docs/FEATURES.md) |
 | **45 themes** | Glass, dark, light and colourful, or [your own colours](docs/THEMES.md). Words stay readable on every one |
 | **2 languages** | Arabic and English, chosen separately for the island and the settings |
 | **Light** | About 30 MB of memory at rest |
@@ -30,6 +30,8 @@ Then rest the pointer on the island at the top of the screen.
 
 ## Some of what it does
 <table>
+<tr><td width="50%" valign="top"><a href="docs/FEATURES.md#f47"><img src="docs/img/en/search-order.jpg" alt="One order for many things"></a><br><b>One order for many things</b><br>Type or say: volume 30, open Spotify and remind me at 6. It is all done, one after the other.</td><td width="50%" valign="top"><a href="docs/FEATURES.md#f50"><img src="docs/img/en/layouts.jpg" alt="Window layouts"></a><br><b>Window layouts</b><br>Arrange your windows once and keep that under a name. One press brings every program back to its place and size.</td></tr>
+<tr><td width="50%" valign="top"><a href="docs/FEATURES.md#f52"><img src="docs/img/en/peek-sunset.jpg" alt="Quick look"></a><br><b>Quick look</b><br>Choose a file in any folder and press `Ctrl+Space` to see it without opening it.</td><td width="50%" valign="top"><a href="docs/FEATURES.md#f48"><img src="docs/img/en/settings-rules.jpg" alt="Rules: when this, do that"></a><br><b>Rules: when this, do that</b><br>When my headphones connect, play music. When the battery is below 20, lower the brightness.</td></tr>
 <tr><td width="50%" valign="top"><a href="docs/FEATURES.md#f43"><img src="docs/img/en/desk.jpg" alt="Desktop cards"></a><br><b>Desktop cards</b><br>The clock, the weather, your tasks, the next prayer and today's appointments, on the desktop itself.</td><td width="50%" valign="top"><a href="docs/FEATURES.md#f42"><img src="docs/img/en/settings-search.jpg" alt="Search in Settings"></a><br><b>Search in Settings</b><br>Type a word, such as brightness or theme, and the results show while you type.</td></tr>
 <tr><td width="50%" valign="top"><a href="docs/FEATURES.md#f5"><img src="docs/img/en/music.jpg" alt="Music"></a><br><b>Music</b><br>See and control whatever is playing, from any program or browser.</td><td width="50%" valign="top"><a href="docs/FEATURES.md#f6"><img src="docs/img/en/search-sum.jpg" alt="Search"></a><br><b>Search</b><br>One box for programs, windows, files and sums.</td></tr>
 <tr><td width="50%" valign="top"><a href="docs/FEATURES.md#f40"><img src="docs/img/en/speech-captions.jpg" alt="Captions"></a><br><b>Captions</b><br>The words of any film, written under it.</td><td width="50%" valign="top"><a href="docs/FEATURES.md#f16"><img src="docs/img/en/tools-convert.jpg" alt="Convert and trim files"></a><br><b>Convert and trim files</b><br>Drop a file and pick a kind. All of it happens on your PC.</td></tr>
@@ -42,7 +44,8 @@ Then rest the pointer on the island at the top of the screen.
 - **Tabs:** [Music](docs/FEATURES.md#f5), [Search](docs/FEATURES.md#f6), [My apps](docs/FEATURES.md#f7), [AI](docs/FEATURES.md#f8), [Calendar and reminders](docs/FEATURES.md#f9), [To-do](docs/FEATURES.md#f10), [Notes](docs/FEATURES.md#f11), [Teleprompter](docs/FEATURES.md#f12), [Widgets](docs/FEATURES.md#f13), [Wallpapers](docs/FEATURES.md#f14), [Capture and record](docs/FEATURES.md#f15), [Convert and trim files](docs/FEATURES.md#f16), [File shelf](docs/FEATURES.md#f17), [Task manager](docs/FEATURES.md#f18), [Screen time](docs/FEATURES.md#f19), [Clipboard](docs/FEATURES.md#f20), [Notifications](docs/FEATURES.md#f21), [Quick controls](docs/FEATURES.md#f22), [Power](docs/FEATURES.md#f23)
 - **Extras for the PC and the screen:** [PC guard](docs/FEATURES.md#f24), [Clean-up](docs/FEATURES.md#f25), [Modes](docs/FEATURES.md#f26), [Prayer times](docs/FEATURES.md#f27), [Translate anything](docs/FEATURES.md#f28), [Phone link](docs/FEATURES.md#f29), [Voice typing](docs/FEATURES.md#f30), [Draw on pictures](docs/FEATURES.md#f31), [Mirror](docs/FEATURES.md#f32), [Matches](docs/FEATURES.md#f33), [Currencies and gold](docs/FEATURES.md#f34), [Updates from inside](docs/FEATURES.md#f35)
 - **Extras for your day and your words:** [Modes by themselves](docs/FEATURES.md#f36), [My day](docs/FEATURES.md#f37), [Text shortcuts](docs/FEATURES.md#f38), [Meetings](docs/FEATURES.md#f39), [Captions](docs/FEATURES.md#f40), [Move to a new PC](docs/FEATURES.md#f41)
-- **New in this version:** [Search in Settings](docs/FEATURES.md#f42), [Desktop cards](docs/FEATURES.md#f43), [Your tasks on the phone](docs/FEATURES.md#f44), [Google sign-in](docs/FEATURES.md#f45)
+- **The program itself:** [Search in Settings](docs/FEATURES.md#f42), [Desktop cards](docs/FEATURES.md#f43), [Your tasks on the phone](docs/FEATURES.md#f44), [Google sign-in](docs/FEATURES.md#f45)
+- **New in 1.3:** [Headphone and phone battery](docs/FEATURES.md#f46), [One order for many things](docs/FEATURES.md#f47), [Rules: when this, do that](docs/FEATURES.md#f48), [Search everything](docs/FEATURES.md#f49), [Window layouts](docs/FEATURES.md#f50), [Copy a sign-in code](docs/FEATURES.md#f51), [Quick look](docs/FEATURES.md#f52), [Make your own theme](docs/FEATURES.md#f53), [A switch for everything](docs/FEATURES.md#f54)
 
 ## 45 themes
 <p align="center"><a href="docs/THEMES.md"><img src="docs/img/themes.jpg" alt="Twelve of the themes"></a></p>
@@ -61,6 +64,8 @@ The dock follows the theme too, attached to the edge or floating:
 | <code dir="ltr">Ctrl+Shift+T</code> | Copy text off the screen |
 | <code dir="ltr">Ctrl+Shift+Y</code> | Translate from the screen |
 | <code dir="ltr">Ctrl+Shift+U</code> | Voice typing |
+| <code dir="ltr">Ctrl+Alt+K</code> | Say an order |
+| <code dir="ltr">Ctrl+Space</code> | Quick look, inside a folder |
 
 If another program already uses one, change it in Settings, Behaviour.
 
@@ -86,7 +91,7 @@ No. Windows' taskbar is only hidden while StillCue's dock runs. Turn the dock of
 
 <details><summary><b>Do I need all of these features?</b></summary>
 
-No. Turn off tabs in Settings, Tabs, and extras in Settings, Extras. What is off stops working completely.
+No. A new install starts with the basics. Everything else waits in Settings, Extras, each with a switch. What is off leaves the island and stops working completely.
 
 </details>
 
@@ -98,7 +103,7 @@ It takes about 30 MB of memory at rest and hides itself in games and films.
 
 <details><summary><b>How do I update?</b></summary>
 
-StillCue tells you when a new version is out, and one press installs it. Your settings and lists stay. You can also press **Check for updates** in Settings. If you have version 1.3 or older, from the time it was called Headland, download the new installer from here once; the rest comes by itself. Version 1.4 needs the same, once: the numbers began again, so 1.2.1 is newer than 1.4.
+StillCue tells you when a new version is out, and one press installs it. Your settings and lists stay. You can also press **Check for updates** in Settings. If you have an older version from the time it was called Headland, download the new installer from here once; the rest comes by itself. Version 1.4 needs the same, once: the numbers began again, so 1.2.1 and 1.3 are newer than 1.4.
 
 </details>
 

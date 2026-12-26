@@ -1,7 +1,7 @@
 [Home](../README.md) · **Features** · [Themes](THEMES.md) · [Settings](SETTINGS.md) · [Inside StillCue](ABOUT.md) · [Privacy](PRIVACY.md) · [العربية](FEATURES.ar.md)
 
 # Everything StillCue does
-The 45 features of StillCue 1.2.1, each with its picture. What you see in the pictures is made up.
+The 54 features of StillCue 1.3, each with its picture. What you see in the pictures is made up.
 
 **The basics**
 
@@ -56,12 +56,24 @@ The 45 features of StillCue 1.2.1, each with its picture. What you see in the pi
 [40. Captions](#f40) ·
 [41. Move to a new PC](#f41)
 
-**New in this version**
+**The program itself**
 
 [42. Search in Settings](#f42) ·
 [43. Desktop cards](#f43) ·
 [44. Your tasks on the phone](#f44) ·
 [45. Google sign-in](#f45)
+
+**New in 1.3**
+
+[46. Headphone and phone battery](#f46) ·
+[47. One order for many things](#f47) ·
+[48. Rules: when this, do that](#f48) ·
+[49. Search everything](#f49) ·
+[50. Window layouts](#f50) ·
+[51. Copy a sign-in code](#f51) ·
+[52. Quick look](#f52) ·
+[53. Make your own theme](#f53) ·
+[54. A switch for everything](#f54)
 
 ## The basics
 What you see all the time.
@@ -542,8 +554,8 @@ All your settings and lists in one file, back with one press.
 <p><img src="img/en/settings-move.jpg" alt="Move to a new PC" width="88%"></p>
 
 
-## New in this version
-The ideas from the last round, now in the program.
+## The program itself
+Small things that make StillCue easier to live with.
 
 <a id="f42"></a>
 ### 42. Search in Settings
@@ -564,8 +576,7 @@ The clock, the weather, your tasks, the next prayer and today's appointments, on
 
 > Off until you turn a card on in Settings, Desktop cards.
 
-<p><img src="img/en/desk.jpg" alt="Desktop cards" width="49%">
-<img src="img/en/settings-desk.jpg" alt="Desktop cards" width="49%"></p>
+<p><img src="img/en/desk.jpg" alt="Desktop cards" width="88%"></p>
 
 <a id="f44"></a>
 ### 44. Your tasks on the phone
@@ -587,5 +598,116 @@ One button for tasks, calendar and notes.
 
 > The setup takes about five minutes, once. It has not been tried with a real account yet.
 
-<p><img src="img/en/settings-sync.jpg" alt="Google sign-in" width="49%">
-<img src="img/en/settings-google-guide.jpg" alt="Google sign-in" width="49%"></p>
+<p><img src="img/en/settings-google-guide.jpg" alt="Google sign-in" width="88%"></p>
+
+
+## New in 1.3
+Each has its switch in Settings, Extras.
+
+<a id="f46"></a>
+### 46. Headphone and phone battery
+Connect your headphones or phone, and the island tells you how much charge is left. The number stays in sight on the island and the dock.
+
+- Over Bluetooth or a cable; mice and keyboards too.
+- A word at 20% and again at 10%.
+- Choose where it shows, and for which devices.
+
+> The number comes from Windows. Some headphones do not send theirs; those show only their name.
+
+<p><img src="img/en/closed-gear.jpg" alt="Headphone and phone battery" width="60%">
+<img src="img/en/hud-gear.jpg" alt="Headphone and phone battery" width="60%">
+<img src="img/en/settings-gear.jpg" alt="Headphone and phone battery" width="88%"></p>
+
+<a id="f47"></a>
+### 47. One order for many things
+Type or say: volume 30, open Spotify and remind me at 6. It is all done, one after the other.
+
+- You see what it understood before you press Enter.
+- By voice: `Ctrl+Alt+K`, speak, and press it again.
+- Sound, brightness, Wi-Fi, Bluetooth, programs, timers, tasks, reminders, dark mode, power and windows.
+- Arabic and English, worked out on your PC.
+
+> Speaking needs the listening model, one download of about 200 MB. With an AI key linked, harder sentences work too.
+
+<p><img src="img/en/search-order.jpg" alt="One order for many things" width="49%">
+<img src="img/en/settings-command.jpg" alt="One order for many things" width="49%"></p>
+
+<a id="f48"></a>
+### 48. Rules: when this, do that
+When my headphones connect, play music. When the battery is below 20, lower the brightness.
+
+- Write the rule as a sentence, build it by choosing, or take a ready one.
+- Starts from a device, the charger, the battery, a program, a Wi-Fi network, an hour, or a while away from the PC.
+- Try a rule with one press, or pause it without deleting it.
+
+> Off until you turn it on.
+
+<p><img src="img/en/settings-rules.jpg" alt="Rules: when this, do that" width="88%"></p>
+
+<a id="f49"></a>
+### 49. Search everything
+One box for programs, files, tasks, notes, appointments, meetings, copied words and settings, and for the words inside your files.
+
+- Reads Word, Excel, PowerPoint, PDF and text files, and shows the line.
+- Buttons above the results narrow them down.
+
+> The search inside files is off until you turn it on. Its index stays on your PC.
+
+<p><img src="img/en/search-all.jpg" alt="Search everything" width="88%"></p>
+
+<a id="f50"></a>
+### 50. Window layouts
+Arrange your windows once and keep that under a name. One press brings every program back to its place and size.
+
+- Opens the ones that are closed.
+- Or set what is open side by side: halves, one big, thirds, quarters.
+- One button puts them back as they were.
+
+> Off until you turn it on.
+
+<p><img src="img/en/layouts.jpg" alt="Window layouts" width="49%">
+<img src="img/en/settings-layouts.jpg" alt="Window layouts" width="49%"></p>
+
+<a id="f51"></a>
+### 51. Copy a sign-in code
+A notification with a code gets a button with that code. One press copies it.
+
+- Tells a code from a price or a card number.
+- The code is kept out of the clipboard history, ours and Windows'.
+
+> For notifications that reach the PC, and only if you let StillCue read them.
+
+<p><img src="img/en/hud-code.jpg" alt="Copy a sign-in code" width="60%"></p>
+
+<a id="f52"></a>
+### 52. Quick look
+Choose a file in any folder and press `Ctrl+Space` to see it without opening it.
+
+- Pictures, films, sound, PDF, Word, Excel, PowerPoint, text, code, zip files and folders.
+- Move with the arrow keys and the look follows. `Esc` closes it.
+- The shortcut only works inside a folder, so other programs keep theirs.
+
+> Off until you turn it on.
+
+<p><img src="img/en/peek-sunset.jpg" alt="Quick look" width="49%">
+<img src="img/en/peek-budget.jpg" alt="Quick look" width="49%"></p>
+
+<a id="f53"></a>
+### 53. Make your own theme
+Pick the colours, see them on the island at once, and send the theme to a friend as a short code.
+
+- Colours out of any picture, or a surprise.
+- Words stay readable whatever you pick.
+
+> Off until you turn it on.
+
+<p><img src="img/en/settings-studio.jpg" alt="Make your own theme" width="88%"></p>
+
+<a id="f54"></a>
+### 54. A switch for everything
+29 extras on one page. What you turn off leaves the island and Settings and stops working, until you want it back.
+
+- Show all of them, the new ones, those that are on, or those that are off.
+- A new install starts with the basics that fit your use. An update leaves what you had on as it was.
+
+<p><img src="img/en/settings-extras.jpg" alt="A switch for everything" width="88%"></p>

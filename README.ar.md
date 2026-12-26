@@ -13,11 +13,11 @@
 <p align="center"><img src="docs/img/film-ar.webp" width="900" alt="ستيل كيو وهو شغال"><br><sub>جولة دقيقة، بمحتوى متألف. <a href="https://github.com/pikachu8240/StillCue/raw/main/docs/film-ar.mp4">حملها فيديو</a></sub></p>
 
 ## إيه ده؟
-ستيل كيو بيحط جزيرة صغيرة فوق شاشة الويندوز، وبار تحت. الجزيرة بتعرض أهم حاجة دلوقتي: الأغنية، أو الصلاة الجاية، أو ماتش، أو مؤقت. حط الماوس عليها تفتح على 26 تاب فيهم أدوات كل يوم، فتستغنى عن برامج صغيرة كتير.
+ستيل كيو بيحط جزيرة صغيرة فوق شاشة الويندوز، وبار تحت. الجزيرة بتعرض أهم حاجة دلوقتي: الأغنية، أو الصلاة الجاية، أو ماتش، أو مؤقت. حط الماوس عليها تفتح على 27 تاب فيهم أدوات كل يوم، فتستغنى عن برامج صغيرة كتير.
 
 | | |
 |---|---|
-| **45 ميزة** | موسيقى وبحث وذكاء اصطناعي وحافظة وملاحظات وتسجيل وتحويل ملفات ومواقيت صلاة وكابشن [وغيرهم](docs/FEATURES.ar.md) |
+| **54 ميزة** | موسيقى وبحث وذكاء اصطناعي وحافظة وملاحظات وتسجيل وتحويل ملفات ومواقيت صلاة وكابشن [وغيرهم](docs/FEATURES.ar.md) |
 | **45 ثيم** | زجاج وغامق وفاتح وملون، أو [ألوانك أنت](docs/THEMES.ar.md). والكلام مقروء في كلهم |
 | **لغتين** | عربي وإنجليزي، وتقدر تخلي الجزيرة بلغة والإعدادات بلغة |
 | **خفيف** | حوالي 30 ميجا من الذاكرة وهو ساكت |
@@ -32,6 +32,8 @@
 
 ## شوية من اللي بيعمله
 <table>
+<tr><td width="50%" valign="top"><a href="docs/FEATURES.ar.md#f47"><img src="docs/img/ar/search-order.jpg" alt="أمر واحد يعمل كل حاجة"></a><br><b>أمر واحد يعمل كل حاجة</b><br>اكتب في البحث أو قول: وطي الصوت وافتح سبوتيفاي وفكرني الساعة 6. وكله بيتنفذ ورا بعض.</td><td width="50%" valign="top"><a href="docs/FEATURES.ar.md#f50"><img src="docs/img/ar/layouts.jpg" alt="ترتيب الشبابيك"></a><br><b>ترتيب الشبابيك</b><br>رتب برامجك مرة واحفظ الترتيب باسم، زي شغل. وبعدها ضغطة ترجع كل برنامج مكانه وبحجمه.</td></tr>
+<tr><td width="50%" valign="top"><a href="docs/FEATURES.ar.md#f52"><img src="docs/img/ar/peek-sunset.jpg" alt="النظرة السريعة"></a><br><b>النظرة السريعة</b><br>اختار ملف في أي فولدر واضغط `Ctrl+Space`، وهتشوفه من غير ما تفتحه.</td><td width="50%" valign="top"><a href="docs/FEATURES.ar.md#f48"><img src="docs/img/ar/settings-rules.jpg" alt="قواعد: لما كذا اعمل كذا"></a><br><b>قواعد: لما كذا اعمل كذا</b><br>لما أوصل السماعة شغل الأغاني. لما البطارية تقل عن 20 وطي السطوع. والبرنامج يعملها لوحده.</td></tr>
 <tr><td width="50%" valign="top"><a href="docs/FEATURES.ar.md#f43"><img src="docs/img/ar/desk.jpg" alt="كروت سطح المكتب"></a><br><b>كروت سطح المكتب</b><br>الساعة والطقس والمهام والصلاة ومواعيد النهارده، على سطح المكتب نفسه.</td><td width="50%" valign="top"><a href="docs/FEATURES.ar.md#f42"><img src="docs/img/ar/settings-search.jpg" alt="البحث في الإعدادات"></a><br><b>البحث في الإعدادات</b><br>اكتب كلمة، زي سطوع أو ثيم، والنتايج بتظهر وأنت بتكتب.</td></tr>
 <tr><td width="50%" valign="top"><a href="docs/FEATURES.ar.md#f5"><img src="docs/img/ar/music.jpg" alt="الموسيقى"></a><br><b>الموسيقى</b><br>بتشوف وتتحكم في أي حاجة شغالة، من أي برنامج أو متصفح.</td><td width="50%" valign="top"><a href="docs/FEATURES.ar.md#f6"><img src="docs/img/ar/search-sum.jpg" alt="البحث"></a><br><b>البحث</b><br>خانة واحدة للبرامج والنوافذ والملفات والحسابات.</td></tr>
 <tr><td width="50%" valign="top"><a href="docs/FEATURES.ar.md#f40"><img src="docs/img/ar/speech-captions.jpg" alt="كابشن للفيديو"></a><br><b>كابشن للفيديو</b><br>الكلام اللي في أي فيديو بيتكتب تحته.</td><td width="50%" valign="top"><a href="docs/FEATURES.ar.md#f16"><img src="docs/img/ar/tools-convert.jpg" alt="الأدوات: تحويل الملفات وقصها"></a><br><b>الأدوات: تحويل الملفات وقصها</b><br>ارمي الملف، واختار النوع. التحويل كله على جهازك.</td></tr>
@@ -44,7 +46,8 @@
 - **التابات:** [الموسيقى](docs/FEATURES.ar.md#f5)، [البحث](docs/FEATURES.ar.md#f6)، [برامجي](docs/FEATURES.ar.md#f7)، [الذكاء الاصطناعي](docs/FEATURES.ar.md#f8)، [التقويم والتذكيرات](docs/FEATURES.ar.md#f9)، [المهام](docs/FEATURES.ar.md#f10)، [الملاحظات](docs/FEATURES.ar.md#f11)، [الملقن](docs/FEATURES.ar.md#f12)، [الأدوات السريعة](docs/FEATURES.ar.md#f13)، [الخلفيات](docs/FEATURES.ar.md#f14)، [الأدوات: تصوير وتسجيل](docs/FEATURES.ar.md#f15)، [الأدوات: تحويل الملفات وقصها](docs/FEATURES.ar.md#f16)، [رف الملفات](docs/FEATURES.ar.md#f17)، [أداء الجهاز](docs/FEATURES.ar.md#f18)، [وقت الشاشة](docs/FEATURES.ar.md#f19)، [الحافظة](docs/FEATURES.ar.md#f20)، [الإشعارات](docs/FEATURES.ar.md#f21)، [التحكم السريع](docs/FEATURES.ar.md#f22)، [الطاقة](docs/FEATURES.ar.md#f23)
 - **إضافات اللاب والشاشة:** [حارس الجهاز](docs/FEATURES.ar.md#f24)، [تنضيف الجهاز](docs/FEATURES.ar.md#f25)، [أوضاع بضغطة](docs/FEATURES.ar.md#f26)، [مواقيت الصلاة](docs/FEATURES.ar.md#f27)، [ترجمة من أي مكان](docs/FEATURES.ar.md#f28)، [ربط الموبايل](docs/FEATURES.ar.md#f29)، [الكتابة بالصوت](docs/FEATURES.ar.md#f30)، [الرسم على الصور](docs/FEATURES.ar.md#f31)، [المراية](docs/FEATURES.ar.md#f32)، [الماتشات](docs/FEATURES.ar.md#f33)، [الدولار والدهب](docs/FEATURES.ar.md#f34)، [التحديث من جوه البرنامج](docs/FEATURES.ar.md#f35)
 - **إضافات اليوم والكلام:** [أوضاع أوتوماتيك](docs/FEATURES.ar.md#f36)، [ملخص الصبح](docs/FEATURES.ar.md#f37)، [اختصارات الكتابة](docs/FEATURES.ar.md#f38)، [ملخص الاجتماعات](docs/FEATURES.ar.md#f39)، [كابشن للفيديو](docs/FEATURES.ar.md#f40)، [نقل لجهاز جديد](docs/FEATURES.ar.md#f41)
-- **جديد في النسخة دي:** [البحث في الإعدادات](docs/FEATURES.ar.md#f42)، [كروت سطح المكتب](docs/FEATURES.ar.md#f43)، [المهام على الموبايل](docs/FEATURES.ar.md#f44)، [الدخول بحساب جوجل](docs/FEATURES.ar.md#f45)
+- **البرنامج نفسه:** [البحث في الإعدادات](docs/FEATURES.ar.md#f42)، [كروت سطح المكتب](docs/FEATURES.ar.md#f43)، [المهام على الموبايل](docs/FEATURES.ar.md#f44)، [الدخول بحساب جوجل](docs/FEATURES.ar.md#f45)
+- **جديد في 1.3:** [بطارية السماعة والموبايل](docs/FEATURES.ar.md#f46)، [أمر واحد يعمل كل حاجة](docs/FEATURES.ar.md#f47)، [قواعد: لما كذا اعمل كذا](docs/FEATURES.ar.md#f48)، [البحث في كل حاجة](docs/FEATURES.ar.md#f49)، [ترتيب الشبابيك](docs/FEATURES.ar.md#f50)، [نسخ كود التأكيد](docs/FEATURES.ar.md#f51)، [النظرة السريعة](docs/FEATURES.ar.md#f52)، [اعمل ثيم بنفسك](docs/FEATURES.ar.md#f53)، [مفتاح لكل ميزة](docs/FEATURES.ar.md#f54)
 
 ## 45 ثيم
 <p align="center"><a href="docs/THEMES.ar.md"><img src="docs/img/themes.jpg" alt="12 ثيم منهم"></a></p>
@@ -63,6 +66,8 @@
 | <code dir="ltr">Ctrl+Shift+T</code> | نسخ كلام من الشاشة |
 | <code dir="ltr">Ctrl+Shift+Y</code> | ترجمة من الشاشة |
 | <code dir="ltr">Ctrl+Shift+U</code> | الكتابة بالصوت |
+| <code dir="ltr">Ctrl+Alt+K</code> | أمر بصوتك |
+| <code dir="ltr">Ctrl+Space</code> | النظرة السريعة، جوه أي فولدر |
 
 لو برنامج تاني واخد اختصار منهم، غيره من (الإعدادات، السلوك والاختصارات).
 
@@ -88,7 +93,7 @@
 
 <details><summary><b>لازم كل الميزات دي؟</b></summary>
 
-لأ. اقفل أي تاب من (الإعدادات، التابات)، وأي إضافة من (الإعدادات، الإضافات). واللي بتقفله بيبطل شغل خالص.
+لأ. أول تسطيب بيبدأ بالأساسيات، والباقي مستني في (الإعدادات، الإضافات) وكل واحدة ليها مفتاح. واللي بتقفله بيختفي وبيبطل شغل خالص.
 
 </details>
 
@@ -100,7 +105,7 @@
 
 <details><summary><b>أحدثه إزاي؟</b></summary>
 
-ستيل كيو بيقولك لما نسخة جديدة تنزل، وضغطة واحدة بتسطبها. إعداداتك وحاجتك بيفضلوا. وتقدر تضغط **تحقق من التحديثات** من الإعدادات في أي وقت. ولو عندك 1.3 أو أقدم، من أيام اسم Headland، نزل ملف التسطيب الجديد من هنا مرة واحدة، والباقي بيجي لوحده. ونفس الكلام لو عندك 1.4: الترقيم بدأ من جديد، فـ 1.2.1 أحدث من 1.4.
+ستيل كيو بيقولك لما نسخة جديدة تنزل، وضغطة واحدة بتسطبها. إعداداتك وحاجتك بيفضلوا. وتقدر تضغط **تحقق من التحديثات** من الإعدادات في أي وقت. ولو عندك نسخة قديمة من أيام اسم Headland، نزل ملف التسطيب الجديد من هنا مرة واحدة، والباقي بيجي لوحده. ونفس الكلام لو عندك 1.4: الترقيم بدأ من جديد، فـ 1.2.1 و 1.3 أحدث من 1.4.
 
 </details>
 

@@ -2,6 +2,20 @@
 
 The newest is on top. The numbers began again at 1.2.1, after 1.4.
 
+## 1.3 - 2026-12-26
+Eight new features. Each has its own switch in Settings > Extras; most wait there until you want them.
+- **Headphone and phone battery**: connect one and the island shows its charge, which stays in sight on the island and the dock, with a word when it runs low.
+- **One order for many things**: type or say "volume 30, open Spotify and remind me at 6", in Arabic or English. `Ctrl+Alt+K` to speak.
+- **Rules**: when this happens, do that. Written as a sentence, built by choosing, or taken ready.
+- **Search everything**: programs, files, tasks, notes, appointments, meetings, copied words and settings in one box, and the words inside Word, Excel, PowerPoint, PDF and text files.
+- **Window layouts**: keep an arrangement of windows under a name and bring it back with one press; or set what is open side by side.
+- **Copy a sign-in code**: a button with the code beside the notification. The code stays out of the clipboard history.
+- **Quick look**: `Ctrl+Space` on a file in a folder shows it without opening it.
+- **Make your own theme**: pick colours, or take them from a picture, and send the theme to a friend as a short code.
+- **A switch for everything**: 29 extras on one page, with what is new, on or off. What is off leaves the island and Settings. A new install starts with the basics; an update keeps what was on.
+- A page that the first start had put away comes back when its feature is turned on.
+- Going to a page that takes typing, while the keyboard is with the island, puts the cursor there at once.
+
 ## 1.2.1 - 2026-12-26
 The numbers begin again here: 1.2.1 is newer than 1.4.
 - **Tabs in four parts**: the 26 pages are now in Home, My day, Tools and PC, each with its name beside its icon. One row of icons, as before, is a switch away in Settings > Tabs.
@@ -25,7 +39,7 @@ The numbers begin again here: 1.2.1 is newer than 1.4.
 - Updates: "Check for updates" is in the menu beside the clock too, and one press downloads, checks, installs and opens the new version again.
 - The island no longer flashes a light box for a moment while it opens and closes.
 
-## 1.3 - 2026-12-26
+## The first 1.3 - 2026-12-26
 Six more features, each with its own switch in Settings > Extras.
 - **Modes by themselves**: a mode starts on a Wi-Fi network, between two hours on the days you pick, or while a program is open, and puts things back after.
 - **My day**: the first time you use the PC in the morning, one page with the weather, appointments, tasks and prayers.
