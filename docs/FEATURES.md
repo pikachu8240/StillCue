@@ -1,7 +1,7 @@
 [Home](../README.md) · **Features** · [Themes](THEMES.md) · [Settings](SETTINGS.md) · [Inside StillCue](ABOUT.md) · [Privacy](PRIVACY.md) · [العربية](FEATURES.ar.md)
 
 # Everything StillCue does
-The 41 features of StillCue 1.4, each with its picture. What you see in the pictures is made up.
+The 41 features of StillCue 1.2.1, each with its picture. What you see in the pictures is made up.
 
 **The basics**
 
@@ -32,7 +32,7 @@ The 41 features of StillCue 1.4, each with its picture. What you see in the pict
 [22. Quick controls](#f22) ·
 [23. Power](#f23)
 
-**Extras**
+**Extras for the PC and the screen**
 
 [24. PC guard](#f24) ·
 [25. Clean-up](#f25) ·
@@ -47,7 +47,7 @@ The 41 features of StillCue 1.4, each with its picture. What you see in the pict
 [34. Currencies and gold](#f34) ·
 [35. Updates from inside](#f35)
 
-**Added in 1.3**
+**Extras for your day and your words**
 
 [36. Modes by themselves](#f36) ·
 [37. My day](#f37) ·
@@ -333,8 +333,8 @@ Lock, sleep, screen off, restart, shut down and sign out.
 <img src="img/en/power-later.jpg" alt="Power" width="49%"></p>
 
 
-## Extras
-Added in 1.2. Each has a switch in Settings, Extras: off, it leaves the island and stops working.
+## Extras for the PC and the screen
+Each has a switch in Settings, Extras: off, it leaves the island and stops working.
 
 <a id="f24"></a>
 ### 24. PC guard
@@ -462,7 +462,7 @@ Tells you when a new version is out, and installs it with one press.
 <p><img src="img/en/settings-update.jpg" alt="Updates from inside" width="88%"></p>
 
 
-## Added in 1.3
+## Extras for your day and your words
 Same switches, in Settings, Extras.
 
 <a id="f36"></a>

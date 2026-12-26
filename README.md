@@ -16,7 +16,7 @@ StillCue puts a small living island at the top of your Windows screen, and a doc
 | | |
 |---|---|
 | **41 features** | Music, search, AI, clipboard, notes, recording, file conversion, prayer times, captions and [more](docs/FEATURES.md) |
-| **45 themes** | Glass, dark, light and colourful, or [your own colours](docs/THEMES.md) |
+| **45 themes** | Glass, dark, light and colourful, or [your own colours](docs/THEMES.md). Words stay readable on every one |
 | **2 languages** | Arabic and English, chosen separately for the island and the settings |
 | **Light** | About 30 MB of memory at rest |
 | **Private** | No account, no tracking. Speech is written down on your own PC |
@@ -39,8 +39,8 @@ Then rest the pointer on the island at the top of the screen.
 ### The full list
 - **The basics:** [First start](docs/FEATURES.md#f1), [The closed island](docs/FEATURES.md#f2), [Popups](docs/FEATURES.md#f3), [The dock](docs/FEATURES.md#f4)
 - **Tabs:** [Music](docs/FEATURES.md#f5), [Search](docs/FEATURES.md#f6), [My apps](docs/FEATURES.md#f7), [AI](docs/FEATURES.md#f8), [Calendar and reminders](docs/FEATURES.md#f9), [To-do](docs/FEATURES.md#f10), [Notes](docs/FEATURES.md#f11), [Teleprompter](docs/FEATURES.md#f12), [Widgets](docs/FEATURES.md#f13), [Wallpapers](docs/FEATURES.md#f14), [Capture and record](docs/FEATURES.md#f15), [Convert and trim files](docs/FEATURES.md#f16), [File shelf](docs/FEATURES.md#f17), [Task manager](docs/FEATURES.md#f18), [Screen time](docs/FEATURES.md#f19), [Clipboard](docs/FEATURES.md#f20), [Notifications](docs/FEATURES.md#f21), [Quick controls](docs/FEATURES.md#f22), [Power](docs/FEATURES.md#f23)
-- **Extras:** [PC guard](docs/FEATURES.md#f24), [Clean-up](docs/FEATURES.md#f25), [Modes](docs/FEATURES.md#f26), [Prayer times](docs/FEATURES.md#f27), [Translate anything](docs/FEATURES.md#f28), [Phone link](docs/FEATURES.md#f29), [Voice typing](docs/FEATURES.md#f30), [Draw on pictures](docs/FEATURES.md#f31), [Mirror](docs/FEATURES.md#f32), [Matches](docs/FEATURES.md#f33), [Currencies and gold](docs/FEATURES.md#f34), [Updates from inside](docs/FEATURES.md#f35)
-- **Added in 1.3:** [Modes by themselves](docs/FEATURES.md#f36), [My day](docs/FEATURES.md#f37), [Text shortcuts](docs/FEATURES.md#f38), [Meetings](docs/FEATURES.md#f39), [Captions](docs/FEATURES.md#f40), [Move to a new PC](docs/FEATURES.md#f41)
+- **Extras for the PC and the screen:** [PC guard](docs/FEATURES.md#f24), [Clean-up](docs/FEATURES.md#f25), [Modes](docs/FEATURES.md#f26), [Prayer times](docs/FEATURES.md#f27), [Translate anything](docs/FEATURES.md#f28), [Phone link](docs/FEATURES.md#f29), [Voice typing](docs/FEATURES.md#f30), [Draw on pictures](docs/FEATURES.md#f31), [Mirror](docs/FEATURES.md#f32), [Matches](docs/FEATURES.md#f33), [Currencies and gold](docs/FEATURES.md#f34), [Updates from inside](docs/FEATURES.md#f35)
+- **Extras for your day and your words:** [Modes by themselves](docs/FEATURES.md#f36), [My day](docs/FEATURES.md#f37), [Text shortcuts](docs/FEATURES.md#f38), [Meetings](docs/FEATURES.md#f39), [Captions](docs/FEATURES.md#f40), [Move to a new PC](docs/FEATURES.md#f41)
 
 ## 45 themes
 <p align="center"><a href="docs/THEMES.md"><img src="docs/img/themes.jpg" alt="Twelve of the themes"></a></p>
@@ -96,7 +96,7 @@ It takes about 30 MB of memory at rest and hides itself in games and films.
 
 <details><summary><b>How do I update?</b></summary>
 
-StillCue tells you when a new version is out, and one press installs it. Your settings and lists stay. You can also press **Check for updates** in Settings. If you have version 1.3 or older, from the time it was called Headland, download the new installer from here once; the rest comes by itself.
+StillCue tells you when a new version is out, and one press installs it. Your settings and lists stay. You can also press **Check for updates** in Settings. If you have version 1.3 or older, from the time it was called Headland, download the new installer from here once; the rest comes by itself. Version 1.4 needs the same, once: the numbers began again, so 1.2.1 is newer than 1.4.
 
 </details>
 

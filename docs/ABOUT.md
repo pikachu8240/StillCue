@@ -1,14 +1,14 @@
 [Home](../README.md) · [Features](FEATURES.md) · [Themes](THEMES.md) · [Settings](SETTINGS.md) · **Inside StillCue** · [Privacy](PRIVACY.md) · [العربية](ABOUT.ar.md)
 
 # Inside StillCue
-StillCue is a program for Windows 10 and 11. It puts a small island at the top of the screen, like the one on an iPhone, and a dock at the bottom in place of the taskbar. The island shows what is happening now; rest the pointer on it and it opens into 26 tabs of everyday tools.
+StillCue is a program for Windows 10 and 11. It puts a small island at the top of the screen, like the one on an iPhone, and a dock at the bottom in place of the taskbar. The island shows what is happening now; rest the pointer on it and it opens into 26 tabs of everyday tools, in four groups: Home, My day, Tools and PC.
 
 It is for people who jump between many small programs all day: a clipboard manager, a screen recorder, a file converter, a to-do list, a volume mixer. Here they are one program with one look, in Arabic and English.
 
 ## In numbers
 | | |
 |---|---|
-| Features | 41, in 26 tabs, the closed island and the dock |
+| Features | 41, in 26 tabs (four groups), the closed island and the dock |
 | Themes | 45 ready, plus your own colours or your wallpaper's |
 | Settings | 27 pages; every tab and extra can be turned off |
 | Languages | Arabic and English, chosen separately for the island and the settings |
@@ -45,7 +45,7 @@ The source code is private. This repository holds the downloads, the guide and t
 
 ## How it is tested
 - 53 checks run the finished program on Windows, from opening every tab to converting real files.
-- 47 smaller tests cover single parts, and GitHub runs both kinds on a clean machine for each new version.
+- 99 smaller tests cover single parts, and GitHub runs both kinds on a clean machine for each new version.
 - A test with a real pointer opens every tab and uses it the way a person would.
 - On a clean Windows, the version before is installed and replaced by the new one: it must open again by itself, with everything saved still there.
 - Each release has a `SHA256SUMS.txt`, and the program checks a new version against it before installing.

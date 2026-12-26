@@ -18,7 +18,7 @@
 | | |
 |---|---|
 | **41 ميزة** | موسيقى وبحث وذكاء اصطناعي وحافظة وملاحظات وتسجيل وتحويل ملفات ومواقيت صلاة وكابشن [وغيرهم](docs/FEATURES.ar.md) |
-| **45 ثيم** | زجاج وغامق وفاتح وملون، أو [ألوانك أنت](docs/THEMES.ar.md) |
+| **45 ثيم** | زجاج وغامق وفاتح وملون، أو [ألوانك أنت](docs/THEMES.ar.md). والكلام مقروء في كلهم |
 | **لغتين** | عربي وإنجليزي، وتقدر تخلي الجزيرة بلغة والإعدادات بلغة |
 | **خفيف** | حوالي 30 ميجا من الذاكرة وهو ساكت |
 | **خاص** | من غير حساب ولا تتبع. والصوت بيتكتب على جهازك |
@@ -41,8 +41,8 @@
 ### القايمة كلها
 - **الأساس:** [أول تشغيل](docs/FEATURES.ar.md#f1)، [الجزيرة وهي مقفولة](docs/FEATURES.ar.md#f2)، [الرسايل المنبثقة](docs/FEATURES.ar.md#f3)، [بار ستيل كيو بدل شريط الويندوز](docs/FEATURES.ar.md#f4)
 - **التابات:** [الموسيقى](docs/FEATURES.ar.md#f5)، [البحث](docs/FEATURES.ar.md#f6)، [برامجي](docs/FEATURES.ar.md#f7)، [الذكاء الاصطناعي](docs/FEATURES.ar.md#f8)، [التقويم والتذكيرات](docs/FEATURES.ar.md#f9)، [المهام](docs/FEATURES.ar.md#f10)، [الملاحظات](docs/FEATURES.ar.md#f11)، [الملقن](docs/FEATURES.ar.md#f12)، [الأدوات السريعة](docs/FEATURES.ar.md#f13)، [الخلفيات](docs/FEATURES.ar.md#f14)، [الأدوات: تصوير وتسجيل](docs/FEATURES.ar.md#f15)، [الأدوات: تحويل الملفات وقصها](docs/FEATURES.ar.md#f16)، [رف الملفات](docs/FEATURES.ar.md#f17)، [أداء الجهاز](docs/FEATURES.ar.md#f18)، [وقت الشاشة](docs/FEATURES.ar.md#f19)، [الحافظة](docs/FEATURES.ar.md#f20)، [الإشعارات](docs/FEATURES.ar.md#f21)، [التحكم السريع](docs/FEATURES.ar.md#f22)، [الطاقة](docs/FEATURES.ar.md#f23)
-- **الإضافات:** [حارس الجهاز](docs/FEATURES.ar.md#f24)، [تنضيف الجهاز](docs/FEATURES.ar.md#f25)، [أوضاع بضغطة](docs/FEATURES.ar.md#f26)، [مواقيت الصلاة](docs/FEATURES.ar.md#f27)، [ترجمة من أي مكان](docs/FEATURES.ar.md#f28)، [ربط الموبايل](docs/FEATURES.ar.md#f29)، [الكتابة بالصوت](docs/FEATURES.ar.md#f30)، [الرسم على الصور](docs/FEATURES.ar.md#f31)، [المراية](docs/FEATURES.ar.md#f32)، [الماتشات](docs/FEATURES.ar.md#f33)، [الدولار والدهب](docs/FEATURES.ar.md#f34)، [التحديث من جوه البرنامج](docs/FEATURES.ar.md#f35)
-- **نزلت في 1.3:** [أوضاع أوتوماتيك](docs/FEATURES.ar.md#f36)، [ملخص الصبح](docs/FEATURES.ar.md#f37)، [اختصارات الكتابة](docs/FEATURES.ar.md#f38)، [ملخص الاجتماعات](docs/FEATURES.ar.md#f39)، [كابشن للفيديو](docs/FEATURES.ar.md#f40)، [نقل لجهاز جديد](docs/FEATURES.ar.md#f41)
+- **إضافات اللاب والشاشة:** [حارس الجهاز](docs/FEATURES.ar.md#f24)، [تنضيف الجهاز](docs/FEATURES.ar.md#f25)، [أوضاع بضغطة](docs/FEATURES.ar.md#f26)، [مواقيت الصلاة](docs/FEATURES.ar.md#f27)، [ترجمة من أي مكان](docs/FEATURES.ar.md#f28)، [ربط الموبايل](docs/FEATURES.ar.md#f29)، [الكتابة بالصوت](docs/FEATURES.ar.md#f30)، [الرسم على الصور](docs/FEATURES.ar.md#f31)، [المراية](docs/FEATURES.ar.md#f32)، [الماتشات](docs/FEATURES.ar.md#f33)، [الدولار والدهب](docs/FEATURES.ar.md#f34)، [التحديث من جوه البرنامج](docs/FEATURES.ar.md#f35)
+- **إضافات اليوم والكلام:** [أوضاع أوتوماتيك](docs/FEATURES.ar.md#f36)، [ملخص الصبح](docs/FEATURES.ar.md#f37)، [اختصارات الكتابة](docs/FEATURES.ar.md#f38)، [ملخص الاجتماعات](docs/FEATURES.ar.md#f39)، [كابشن للفيديو](docs/FEATURES.ar.md#f40)، [نقل لجهاز جديد](docs/FEATURES.ar.md#f41)
 
 ## 45 ثيم
 <p align="center"><a href="docs/THEMES.ar.md"><img src="docs/img/themes.jpg" alt="12 ثيم منهم"></a></p>
@@ -98,7 +98,7 @@
 
 <details><summary><b>أحدثه إزاي؟</b></summary>
 
-ستيل كيو بيقولك لما نسخة جديدة تنزل، وضغطة واحدة بتسطبها. إعداداتك وحاجتك بيفضلوا. وتقدر تضغط **تحقق من التحديثات** من الإعدادات في أي وقت. ولو عندك 1.3 أو أقدم، من أيام اسم Headland، نزل ملف التسطيب الجديد من هنا مرة واحدة، والباقي بيجي لوحده.
+ستيل كيو بيقولك لما نسخة جديدة تنزل، وضغطة واحدة بتسطبها. إعداداتك وحاجتك بيفضلوا. وتقدر تضغط **تحقق من التحديثات** من الإعدادات في أي وقت. ولو عندك 1.3 أو أقدم، من أيام اسم Headland، نزل ملف التسطيب الجديد من هنا مرة واحدة، والباقي بيجي لوحده. ونفس الكلام لو عندك 1.4: الترقيم بدأ من جديد، فـ 1.2.1 أحدث من 1.4.
 
 </details>
 

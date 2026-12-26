@@ -10,6 +10,7 @@
 | 1.2 | 25 Dec | Eleven features, each with its own switch, and updates from inside the program. |
 | 1.3 | 26 Dec | Six more: modes by themselves, a morning page, text shortcuts, meetings, captions, moving to a new PC. A public page for downloads. |
 | 1.4 | 26 Dec | New name, StillCue, with a new icon and its own dark look. |
+| 1.2.1 | 26 Dec | The numbers begin again. A pass through every page as a user: tabs in four parts, readable colours on every theme, settings in order. |
 
 The names before were Island, Marsa, Lamha and Headland. Inside the code, the data folder and the program file, the name is still
 **Marsa**, so that an update finds what earlier versions saved.

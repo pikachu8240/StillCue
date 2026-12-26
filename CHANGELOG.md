@@ -1,6 +1,14 @@
 # Changelog
 
-Every change adds 0.1 to the version; small rounds of fixes add 0.0.1.
+The newest is on top. The numbers began again at 1.2.1, after 1.4.
+
+## 1.2.1 - 2026-12-26
+The numbers begin again here: 1.2.1 is newer than 1.4.
+- **Tabs in four parts**: the 26 pages are now in Home, My day, Tools and PC, each with its name beside its icon. One row of icons, as before, is a switch away in Settings > Tabs.
+- **Words you can read on every theme**: all 45 themes were measured, and every text, icon and button colour that was too weak is now clear. Your own colours are adjusted too, only as far as needed. Glass thickens by itself when what is behind it is too bright or too dark.
+- **Settings in order**: the 27 pages stand under four headings, and the themes are shown family by family with bigger samples.
+- Rows of buttons, themes and wallpapers now fill the width, the convert page has room for all of its buttons, modes show their whole description, eye comfort shows its value, and switches that are off are visible on light themes.
+- The version number left the top of the window; it is in Settings > Updates.
 
 ## 1.4 - 2026-12-26
 - New name, StillCue, and a new icon: a pebble, a calm wave across it, and the dot that gives the cue. What was saved before stays, and old move files still open.

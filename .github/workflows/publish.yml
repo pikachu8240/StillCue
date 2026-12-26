@@ -24,6 +24,6 @@ jobs:
       - name: Release
         run: |
           v=$(cat pack/VERSION)
-          gh release create "v$v" StillCue_Setup.exe SHA256SUMS.txt --target main --title "StillCue $v" --notes-file pack/NOTES.md
+          gh release create "stillcue-$v" --latest StillCue_Setup.exe SHA256SUMS.txt --target main --title "StillCue $v" --notes-file pack/NOTES.md
       - name: Remove the branch
         run: git push origin --delete incoming
