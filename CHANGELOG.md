@@ -16,6 +16,17 @@ Eight new features. Each has its own switch in Settings > Extras; most wait ther
 - A page that the first start had put away comes back when its feature is turned on.
 - Going to a page that takes typing, while the keyboard is with the island, puts the cursor there at once.
 
+Second build, after more than an hour of real use on a laptop:
+- **Brightness works on more laptops**: some refused every change, from the slider, the wheel, a mode or an order.
+- **The island opens only where it is seen**: a press in a window below its see-through part could open it over that window.
+- **Themes reach everything after the screen has slept**: the dock held on to a screen that Windows had taken away, and later changes stopped there.
+- A message that arrives while the translation page is open is no longer an error.
+- Settings stay where they were scrolled when a switch, a theme or a colour changes.
+- **Phone link** says when Windows' firewall keeps the phone out, with a button to the place where you allow it.
+- Pressing a button on a message no longer opens the island after it.
+- With three disks, the button that empties the Recycle Bin no longer covers the last one. The names of tabs no longer show twice.
+- Buttons, switches, themes, results and copied words now have names for screen readers.
+
 ## 1.2.1 - 2026-12-26
 The numbers begin again here: 1.2.1 is newer than 1.4.
 - **Tabs in four parts**: the 26 pages are now in Home, My day, Tools and PC, each with its name beside its icon. One row of icons, as before, is a switch away in Settings > Tabs.
