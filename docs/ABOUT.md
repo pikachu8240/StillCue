@@ -1,7 +1,7 @@
-[Home](../README.md) · [Features](FEATURES.md) · [Themes](THEMES.md) · [Settings](SETTINGS.md) · **Inside Headland** · [Privacy](PRIVACY.md) · [العربية](ABOUT.ar.md)
+[Home](../README.md) · [Features](FEATURES.md) · [Themes](THEMES.md) · [Settings](SETTINGS.md) · **Inside StillCue** · [Privacy](PRIVACY.md) · [العربية](ABOUT.ar.md)
 
-# Inside Headland
-Headland is a program for Windows 10 and 11. It puts a small island at the top of the screen, like the one on an iPhone, and a dock at the bottom in place of the taskbar. The island shows what is happening now; rest the pointer on it and it opens into 26 tabs of everyday tools.
+# Inside StillCue
+StillCue is a program for Windows 10 and 11. It puts a small island at the top of the screen, like the one on an iPhone, and a dock at the bottom in place of the taskbar. The island shows what is happening now; rest the pointer on it and it opens into 26 tabs of everyday tools.
 
 It is for people who jump between many small programs all day: a clipboard manager, a screen recorder, a file converter, a to-do list, a volume mixer. Here they are one program with one look, in Arabic and English.
 
@@ -9,12 +9,12 @@ It is for people who jump between many small programs all day: a clipboard manag
 | | |
 |---|---|
 | Features | 41, in 26 tabs, the closed island and the dock |
-| Themes | 44 ready, plus your own colours or your wallpaper's |
+| Themes | 45 ready, plus your own colours or your wallpaper's |
 | Settings | 27 pages; every tab and extra can be turned off |
 | Languages | Arabic and English, chosen separately for the island and the settings |
 | Shortcuts | 7, all of which can be changed |
 | Installer | 87 MB, and 273 MB once installed |
-| Memory | about 26 MB at rest, about 145 MB while open |
+| Memory | about 30 MB at rest, about 145 MB while open |
 | Processor | about 0.3 % at rest |
 | Opening | 0.24 s |
 
@@ -37,7 +37,7 @@ The first window asks for five permissions, and all of them can stay off: notifi
 | The tabs | 26 pages. Each is only built when you first open it, so the program stays light |
 | The dock | Reads your pinned programs from Windows, and hides the taskbar only while it runs |
 | The services | Music, sound, notifications, files, calendar and the rest, working behind the tabs |
-| Your data | Kept in `%LOCALAPPDATA%\Marsa\data` on your PC. Marsa was the program's earlier name |
+| Your data | Kept in `%LOCALAPPDATA%\Marsa\data` on your PC. Marsa was the program's first name |
 
 It is written in Python with Qt 6 (PySide6), about 20,000 lines. FFmpeg handles film and sound, and Whisper turns speech into words on the PC. All parts by others are in [NOTICES](../NOTICES.txt).
 
@@ -45,15 +45,16 @@ The source code is private. This repository holds the downloads, the guide and t
 
 ## How it is tested
 - 53 checks run the finished program on Windows, from opening every tab to converting real files.
-- 44 smaller tests cover single parts, and GitHub runs both kinds on a clean machine for each new version.
+- 47 smaller tests cover single parts, and GitHub runs both kinds on a clean machine for each new version.
 - A test with a real pointer opens every tab and uses it the way a person would.
+- On a clean Windows, the version before is installed and replaced by the new one: it must open again by itself, with everything saved still there.
 - Each release has a `SHA256SUMS.txt`, and the program checks a new version against it before installing.
 
 ## What it does not do, and what is not tried yet
 - The installer is not signed, so Windows shows a blue warning the first time.
 - The meeting summary and quick AI answers need your own key.
 - Outlook and Apple calendars can be read, not changed.
-- It has not been tried yet on Windows 10, on two screens at once, or with a real Google account. If you try one of these, [tell us how it went](https://github.com/pikachu8240/Headland/issues/new/choose).
+- It has not been tried yet on Windows 10, on two screens at once, or with a real Google account. If you try one of these, [tell us how it went](https://github.com/pikachu8240/StillCue/issues/new/choose).
 
 ## What comes next
 A signed installer or a Microsoft Store version, so that the warning goes away. For what has changed so far, see [the changelog](../CHANGELOG.md) and [how it was made](STAGES.md).

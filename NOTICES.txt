@@ -1,4 +1,4 @@
-Headland is Copyright 2026 Ahmed Hallawa. It contains the components below, each under its own licence.
+StillCue is Copyright 2026 Ahmed Hallawa. It contains the components below, each under its own licence.
 
 Qt for Python (PySide6, shiboken6) and Qt 6       LGPL-3.0         https://www.qt.io/licensing/open-source-lgpl-obligations
     Qt is used unchanged, as separate files in the _internal\PySide6 folder. You may replace them with your own build of Qt.

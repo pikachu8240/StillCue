@@ -1,4 +1,4 @@
-[Home](../README.md) · [Features](FEATURES.md) · [Themes](THEMES.md) · **Settings** · [Inside Headland](ABOUT.md) · [Privacy](PRIVACY.md) · [العربية](SETTINGS.ar.md)
+[Home](../README.md) · [Features](FEATURES.md) · [Themes](THEMES.md) · **Settings** · [Inside StillCue](ABOUT.md) · [Privacy](PRIVACY.md) · [العربية](SETTINGS.ar.md)
 
 # Settings
 27 pages. Any feature can be turned off and any shortcut changed. Open them with the gear on the island.
@@ -6,7 +6,7 @@
 <table>
 <tr><td width="50%" valign="top"><img src="img/en/settings-general.jpg" alt="General and language"><br><b>General and language</b><br>Languages, starting with Windows, which screen, and what the closed island shows.</td><td width="50%" valign="top"><img src="img/en/settings-extras.jpg" alt="Extras"><br><b>Extras</b><br>A switch for each of the 18 extras.</td></tr>
 <tr><td width="50%" valign="top"><img src="img/en/settings-look.jpg" alt="Appearance and themes"><br><b>Appearance and themes</b><br>Themes, glass, colours, sizes, font, and a picture behind the island.</td><td width="50%" valign="top"><img src="img/en/settings-wall.jpg" alt="Windows wallpapers"><br><b>Windows wallpapers</b><br>Pictures or films, changing by themselves, and the lock screen.</td></tr>
-<tr><td width="50%" valign="top"><img src="img/en/settings-access.jpg" alt="Permissions"><br><b>Permissions</b><br>Everything Headland may read, each with a switch.</td><td width="50%" valign="top"><img src="img/en/settings-behaviour.jpg" alt="Behaviour"><br><b>Behaviour</b><br>How it opens and closes, speed, the mouse wheel, and every shortcut.</td></tr>
+<tr><td width="50%" valign="top"><img src="img/en/settings-access.jpg" alt="Permissions"><br><b>Permissions</b><br>Everything StillCue may read, each with a switch.</td><td width="50%" valign="top"><img src="img/en/settings-behaviour.jpg" alt="Behaviour"><br><b>Behaviour</b><br>How it opens and closes, speed, the mouse wheel, and every shortcut.</td></tr>
 <tr><td width="50%" valign="top"><img src="img/en/settings-popups.jpg" alt="Popups"><br><b>Popups</b><br>Which ones show, and for how long.</td><td width="50%" valign="top"><img src="img/en/settings-dock.jpg" alt="Taskbar"><br><b>Taskbar</b><br>Shape, side, size, hiding by itself, and what is on it.</td></tr>
 <tr><td width="50%" valign="top"><img src="img/en/settings-tabs.jpg" alt="Tabs"><br><b>Tabs</b><br>Their order, and which are off.</td><td width="50%" valign="top"><img src="img/en/settings-ai.jpg" alt="AI"><br><b>AI</b><br>The service, your key, the model, and the assistants' buttons.</td></tr>
 <tr><td width="50%" valign="top"><img src="img/en/settings-music.jpg" alt="Music"><br><b>Music</b><br>Lyrics, your songs folder, and the players' buttons.</td><td width="50%" valign="top"><img src="img/en/settings-calendar.jpg" alt="Calendar"><br><b>Calendar</b><br>Your calendars, alerts, and the first day of the week.</td></tr>

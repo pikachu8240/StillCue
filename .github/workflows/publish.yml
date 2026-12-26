@@ -18,12 +18,12 @@ jobs:
       - uses: actions/checkout@v7
       - name: Put the installer together and check it
         run: |
-          cat pack/part-* > Headland_Setup.exe
+          cat pack/part-* > StillCue_Setup.exe
           sha256sum -c pack/SHA256SUMS.txt
           cp pack/SHA256SUMS.txt .
       - name: Release
         run: |
           v=$(cat pack/VERSION)
-          gh release create "v$v" Headland_Setup.exe SHA256SUMS.txt --target main --title "Headland $v" --notes-file pack/NOTES.md
+          gh release create "v$v" StillCue_Setup.exe SHA256SUMS.txt --target main --title "StillCue $v" --notes-file pack/NOTES.md
       - name: Remove the branch
         run: git push origin --delete incoming

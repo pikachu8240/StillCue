@@ -1,24 +1,25 @@
-[Home](../README.md) · [Features](FEATURES.md) · **Themes** · [Settings](SETTINGS.md) · [Inside Headland](ABOUT.md) · [Privacy](PRIVACY.md) · [العربية](THEMES.ar.md)
+[Home](../README.md) · [Features](FEATURES.md) · **Themes** · [Settings](SETTINGS.md) · [Inside StillCue](ABOUT.md) · [Privacy](PRIVACY.md) · [العربية](THEMES.ar.md)
 
 # Themes
-44 ready themes. One click in Settings, Appearance, and the island and the dock change together.
+45 ready themes. One click in Settings, Appearance, and the island and the dock change together.
 
 - **Your own colours:** pick the background, the text and the accent.
-- **From the wallpaper:** Headland takes its colours from your Windows wallpaper.
+- **From the wallpaper:** StillCue takes its colours from your Windows wallpaper.
 - **On top of any theme:** see-through, glow, sizes, font, and a picture behind the island.
+
+## Dark
+<table>
+<tr><td width="33%" align="center"><img src="img/themes/stillcue.jpg" alt="StillCue"><br>StillCue</td><td width="33%" align="center"><img src="img/themes/lantern.jpg" alt="Lantern"><br>Lantern</td><td width="33%" align="center"><img src="img/themes/sea.jpg" alt="Sea"><br>Sea</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/graphite.jpg" alt="Graphite"><br>Graphite</td><td width="33%" align="center"><img src="img/themes/mono.jpg" alt="Mono"><br>Mono</td><td width="33%" align="center"><img src="img/themes/carbon.jpg" alt="Carbon"><br>Carbon</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/midnight.jpg" alt="Midnight"><br>Midnight</td><td width="33%" align="center"><img src="img/themes/coffee.jpg" alt="Coffee"><br>Coffee</td><td width="33%" align="center"><img src="img/themes/terminal.jpg" alt="Terminal"><br>Terminal</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/slate.jpg" alt="Slate"><br>Slate</td></tr>
+</table>
 
 ## Glass
 <table>
 <tr><td width="33%" align="center"><img src="img/themes/glass.jpg" alt="Glass"><br>Glass</td><td width="33%" align="center"><img src="img/themes/frost.jpg" alt="Light glass"><br>Light glass</td><td width="33%" align="center"><img src="img/themes/ocean.jpg" alt="Ocean glass"><br>Ocean glass</td></tr>
 <tr><td width="33%" align="center"><img src="img/themes/aurora.jpg" alt="Aurora glass"><br>Aurora glass</td><td width="33%" align="center"><img src="img/themes/plum.jpg" alt="Plum glass"><br>Plum glass</td><td width="33%" align="center"><img src="img/themes/ember.jpg" alt="Ember glass"><br>Ember glass</td></tr>
 <tr><td width="33%" align="center"><img src="img/themes/honey.jpg" alt="Honey glass"><br>Honey glass</td></tr>
-</table>
-
-## Dark
-<table>
-<tr><td width="33%" align="center"><img src="img/themes/lantern.jpg" alt="Lantern"><br>Lantern</td><td width="33%" align="center"><img src="img/themes/sea.jpg" alt="Sea"><br>Sea</td><td width="33%" align="center"><img src="img/themes/graphite.jpg" alt="Graphite"><br>Graphite</td></tr>
-<tr><td width="33%" align="center"><img src="img/themes/mono.jpg" alt="Mono"><br>Mono</td><td width="33%" align="center"><img src="img/themes/carbon.jpg" alt="Carbon"><br>Carbon</td><td width="33%" align="center"><img src="img/themes/midnight.jpg" alt="Midnight"><br>Midnight</td></tr>
-<tr><td width="33%" align="center"><img src="img/themes/coffee.jpg" alt="Coffee"><br>Coffee</td><td width="33%" align="center"><img src="img/themes/terminal.jpg" alt="Terminal"><br>Terminal</td><td width="33%" align="center"><img src="img/themes/slate.jpg" alt="Slate"><br>Slate</td></tr>
 </table>
 
 ## Colours

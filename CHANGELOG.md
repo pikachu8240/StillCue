@@ -2,6 +2,13 @@
 
 Every change adds 0.1 to the version; small rounds of fixes add 0.0.1.
 
+## 1.4 - 2026-12-26
+- New name, StillCue, and a new icon: a pebble, a calm wave across it, and the dot that gives the cue. What was saved before stays, and old move files still open.
+- New dark look, StillCue, from the icon's colours. It is the look of a new install; an update switches to it once and offers the way back.
+- Wallpapers: 20 of our own, drawn on your PC at the size of your screen, without the internet. Eight more sections (mosques and history, animals, football, anime, technology, planes, art, and our own), over 110 subjects to pick one by one, and a box that finds any wallpaper by name, in Arabic too.
+- Updates: "Check for updates" is in the menu beside the clock too, and one press downloads, checks, installs and opens the new version again.
+- The island no longer flashes a light box for a moment while it opens and closes.
+
 ## 1.3 - 2026-12-26
 Six more features, each with its own switch in Settings > Extras.
 - **Modes by themselves**: a mode starts on a Wi-Fi network, between two hours on the days you pick, or while a program is open, and puts things back after.

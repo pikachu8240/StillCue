@@ -1,4 +1,4 @@
-# How Headland was made
+# How StillCue was made
 
 | Stage | Date | What happened |
 |---|---|---|
@@ -9,8 +9,9 @@
 | 1.1.1, "Headland" | 25 Dec | New name and icon, dock pins from Windows, Google sign-in, replies to notifications, 120 fps recording. Moved to GitHub, with a build for every push. |
 | 1.2 | 25 Dec | Eleven features, each with its own switch, and updates from inside the program. |
 | 1.3 | 26 Dec | Six more: modes by themselves, a morning page, text shortcuts, meetings, captions, moving to a new PC. A public page for downloads. |
+| 1.4 | 26 Dec | New name, StillCue, with a new icon and its own dark look. |
 
-The names in between were Island, Marsa and Lamha. Inside the code, the data folder and the program file, the name is still
+The names before were Island, Marsa, Lamha and Headland. Inside the code, the data folder and the program file, the name is still
 **Marsa**, so that an update finds what earlier versions saved.
 
 ## What comes next

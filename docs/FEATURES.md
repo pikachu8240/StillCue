@@ -1,7 +1,7 @@
-[Home](../README.md) · **Features** · [Themes](THEMES.md) · [Settings](SETTINGS.md) · [Inside Headland](ABOUT.md) · [Privacy](PRIVACY.md) · [العربية](FEATURES.ar.md)
+[Home](../README.md) · **Features** · [Themes](THEMES.md) · [Settings](SETTINGS.md) · [Inside StillCue](ABOUT.md) · [Privacy](PRIVACY.md) · [العربية](FEATURES.ar.md)
 
-# Everything Headland does
-The 41 features of Headland 1.3, each with its picture. What you see in the pictures is made up.
+# Everything StillCue does
+The 41 features of StillCue 1.4, each with its picture. What you see in the pictures is made up.
 
 **The basics**
 
@@ -47,7 +47,7 @@ The 41 features of Headland 1.3, each with its picture. What you see in the pict
 [34. Currencies and gold](#f34) ·
 [35. Updates from inside](#f35)
 
-**New in 1.3**
+**Added in 1.3**
 
 [36. Modes by themselves](#f36) ·
 [37. My day](#f37) ·
@@ -134,7 +134,7 @@ See and control whatever is playing, from any program or browser.
 ### 6. Search
 One box for programs, windows, files and sums.
 
-- Opens programs, open windows, Headland's own pages and files in any folder, and runs commands such as locking the screen.
+- Opens programs, open windows, StillCue's own pages and files in any folder, and runs commands such as locking the screen.
 - Finds words inside the files that Windows indexes.
 - Works out sums such as `18% * 2450`. Click the answer to copy it.
 
@@ -219,7 +219,9 @@ Small cards for what you look at all day.
 ### 14. Wallpapers
 One click and it is on your desktop.
 
-- Sections such as nature, sea, cars and heroes, or your own pictures.
+- 20 of our own, drawn on your PC at the size of your screen, without the internet.
+- 18 sections with over 110 subjects: nature, mosques and history, animals, football, anime, cars, heroes and more, or your own pictures.
+- A box that finds any wallpaper by name, in English or Arabic.
 - Changes every hour, day or week, on the lock screen too.
 - Moving `MP4` wallpapers that pause when a window covers them or on battery.
 
@@ -453,12 +455,14 @@ Exchange rates and gold by the gram, renewed every hour, on the same tab as the 
 ### 35. Updates from inside
 Tells you when a new version is out, and installs it with one press.
 
-- Looks once a day, and checks that the file is whole before installing.
+- **Check for updates** is in Settings and in the menu beside the clock.
+- One press downloads the new version, checks that the file is whole, installs it and opens the program again.
+- It also looks by itself once a day. Your settings and lists stay.
 
 <p><img src="img/en/settings-update.jpg" alt="Updates from inside" width="88%"></p>
 
 
-## New in 1.3
+## Added in 1.3
 Same switches, in Settings, Extras.
 
 <a id="f36"></a>

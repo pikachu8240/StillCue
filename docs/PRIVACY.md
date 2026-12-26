@@ -1,4 +1,4 @@
-[Home](../README.md) · [Features](FEATURES.md) · [Themes](THEMES.md) · [Settings](SETTINGS.md) · [Inside Headland](ABOUT.md) · **Privacy** · [العربية](PRIVACY.ar.md)
+[Home](../README.md) · [Features](FEATURES.md) · [Themes](THEMES.md) · [Settings](SETTINGS.md) · [Inside StillCue](ABOUT.md) · **Privacy** · [العربية](PRIVACY.ar.md)
 
 # What leaves the PC
 
@@ -9,7 +9,7 @@ for your user.
 |---|---|---|
 | Weather | Open-Meteo | The city you picked |
 | Song words | LRCLIB | Song and singer |
-| Wallpapers | Bing, Wallhaven | The section you open |
+| Wallpapers | Bing, Wallhaven | The section you open, or the words you look for |
 | Assistant, translation with AI | The AI you linked | What you write or translate |
 | Translation without AI | MyMemory | The words you translate |
 | Matches | TheSportsDB | Your team |

@@ -2,31 +2,31 @@
 
 <p align="center"><a href="README.md">English</a> · <b>العربية</b></p>
 
-<p align="center"><img src="docs/img/header-ar.jpg" alt="هيدلاند: جزيرة وبار لويندوز"></p>
+<p align="center"><img src="docs/img/header-ar.jpg" alt="ستيل كيو: جزيرة وبار لويندوز"></p>
 
-<p align="center"><a href="https://github.com/pikachu8240/Headland/releases/latest"><img src="https://img.shields.io/github/v/release/pikachu8240/Headland?label=version&color=0ea5b7" alt="version"></a> <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-2563eb" alt="Windows 10 and 11"> <img src="https://img.shields.io/badge/languages-English%20%7C%20%D8%B9%D8%B1%D8%A8%D9%8A-7c3aed" alt="English and Arabic"> <img src="https://img.shields.io/badge/price-free-16a34a" alt="free"></p>
+<p align="center"><a href="https://github.com/pikachu8240/StillCue/releases/latest"><img src="https://img.shields.io/github/v/release/pikachu8240/StillCue?label=version&color=4a8c94" alt="version"></a> <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-3c7a85" alt="Windows 10 and 11"> <img src="https://img.shields.io/badge/languages-English%20%7C%20%D8%B9%D8%B1%D8%A8%D9%8A-5b9ba3" alt="English and Arabic"> <img src="https://img.shields.io/badge/price-free-16a34a" alt="free"></p>
 
-<p align="center"><a href="https://github.com/pikachu8240/Headland/releases/latest/download/Headland_Setup.exe"><img src="docs/img/get-ar.png" height="52" alt="حمل لويندوز"></a></p>
+<p align="center"><a href="https://github.com/pikachu8240/StillCue/releases/latest/download/StillCue_Setup.exe"><img src="docs/img/get-ar.png" height="52" alt="حمل لويندوز"></a></p>
 
 <p align="center"><a href="docs/FEATURES.ar.md">كل الميزات</a> · <a href="docs/THEMES.ar.md">الثيمات</a> · <a href="docs/SETTINGS.ar.md">الإعدادات</a> · <a href="docs/ABOUT.ar.md">البرنامج من جوه</a> · <a href="CHANGELOG.md">الجديد</a></p>
 
-<p align="center"><img src="docs/img/film-ar.webp" width="900" alt="هيدلاند وهو شغال"><br><sub>جولة 50 ثانية، بمحتوى متألف. <a href="https://github.com/pikachu8240/Headland/raw/main/docs/film-ar.mp4">حملها فيديو</a></sub></p>
+<p align="center"><img src="docs/img/film-ar.webp" width="900" alt="ستيل كيو وهو شغال"><br><sub>جولة 50 ثانية، بمحتوى متألف. <a href="https://github.com/pikachu8240/StillCue/raw/main/docs/film-ar.mp4">حملها فيديو</a></sub></p>
 
 ## إيه ده؟
-هيدلاند بيحط جزيرة صغيرة فوق شاشة الويندوز، وبار تحت. الجزيرة بتعرض أهم حاجة دلوقتي: الأغنية، أو الصلاة الجاية، أو ماتش، أو مؤقت. حط الماوس عليها تفتح على 26 تاب فيهم أدوات كل يوم، فتستغنى عن برامج صغيرة كتير.
+ستيل كيو بيحط جزيرة صغيرة فوق شاشة الويندوز، وبار تحت. الجزيرة بتعرض أهم حاجة دلوقتي: الأغنية، أو الصلاة الجاية، أو ماتش، أو مؤقت. حط الماوس عليها تفتح على 26 تاب فيهم أدوات كل يوم، فتستغنى عن برامج صغيرة كتير.
 
 | | |
 |---|---|
 | **41 ميزة** | موسيقى وبحث وذكاء اصطناعي وحافظة وملاحظات وتسجيل وتحويل ملفات ومواقيت صلاة وكابشن [وغيرهم](docs/FEATURES.ar.md) |
-| **44 ثيم** | زجاج وغامق وفاتح وملون، أو [ألوانك أنت](docs/THEMES.ar.md) |
+| **45 ثيم** | زجاج وغامق وفاتح وملون، أو [ألوانك أنت](docs/THEMES.ar.md) |
 | **لغتين** | عربي وإنجليزي، وتقدر تخلي الجزيرة بلغة والإعدادات بلغة |
-| **خفيف** | حوالي 26 ميجا من الذاكرة وهو ساكت |
+| **خفيف** | حوالي 30 ميجا من الذاكرة وهو ساكت |
 | **خاص** | من غير حساب ولا تتبع. والصوت بيتكتب على جهازك |
 
 ## التسطيب
-1. [حمل `Headland_Setup.exe`](https://github.com/pikachu8240/Headland/releases/latest/download/Headland_Setup.exe) (87 ميجا) وافتحه. ويندوز 10 أو 11، نسخة 64-bit، من غير صلاحيات مدير.
+1. [حمل `StillCue_Setup.exe`](https://github.com/pikachu8240/StillCue/releases/latest/download/StillCue_Setup.exe) (87 ميجا) وافتحه. ويندوز 10 أو 11، نسخة 64-bit، من غير صلاحيات مدير.
 2. لو الويندوز ظهر شاشة زرقا، اضغط **More info** وبعدها **Run anyway**. [بتظهر ليه](#blue).
-3. اختار الشكل واللغة، واللي هيدلاند يقدر يقراه. كل حاجة بيسأل عليها ممكن تفضل مقفولة.
+3. اختار الشكل واللغة، واللي ستيل كيو يقدر يقراه. كل حاجة بيسأل عليها ممكن تفضل مقفولة.
 
 بعدها حط الماوس على الجزيرة اللي فوق الشاشة.
 
@@ -39,12 +39,12 @@
 </table>
 
 ### القايمة كلها
-- **الأساس:** [أول تشغيل](docs/FEATURES.ar.md#f1)، [الجزيرة وهي مقفولة](docs/FEATURES.ar.md#f2)، [الرسايل المنبثقة](docs/FEATURES.ar.md#f3)، [بار هيدلاند بدل شريط الويندوز](docs/FEATURES.ar.md#f4)
+- **الأساس:** [أول تشغيل](docs/FEATURES.ar.md#f1)، [الجزيرة وهي مقفولة](docs/FEATURES.ar.md#f2)، [الرسايل المنبثقة](docs/FEATURES.ar.md#f3)، [بار ستيل كيو بدل شريط الويندوز](docs/FEATURES.ar.md#f4)
 - **التابات:** [الموسيقى](docs/FEATURES.ar.md#f5)، [البحث](docs/FEATURES.ar.md#f6)، [برامجي](docs/FEATURES.ar.md#f7)، [الذكاء الاصطناعي](docs/FEATURES.ar.md#f8)، [التقويم والتذكيرات](docs/FEATURES.ar.md#f9)، [المهام](docs/FEATURES.ar.md#f10)، [الملاحظات](docs/FEATURES.ar.md#f11)، [الملقن](docs/FEATURES.ar.md#f12)، [الأدوات السريعة](docs/FEATURES.ar.md#f13)، [الخلفيات](docs/FEATURES.ar.md#f14)، [الأدوات: تصوير وتسجيل](docs/FEATURES.ar.md#f15)، [الأدوات: تحويل الملفات وقصها](docs/FEATURES.ar.md#f16)، [رف الملفات](docs/FEATURES.ar.md#f17)، [أداء الجهاز](docs/FEATURES.ar.md#f18)، [وقت الشاشة](docs/FEATURES.ar.md#f19)، [الحافظة](docs/FEATURES.ar.md#f20)، [الإشعارات](docs/FEATURES.ar.md#f21)، [التحكم السريع](docs/FEATURES.ar.md#f22)، [الطاقة](docs/FEATURES.ar.md#f23)
 - **الإضافات:** [حارس الجهاز](docs/FEATURES.ar.md#f24)، [تنضيف الجهاز](docs/FEATURES.ar.md#f25)، [أوضاع بضغطة](docs/FEATURES.ar.md#f26)، [مواقيت الصلاة](docs/FEATURES.ar.md#f27)، [ترجمة من أي مكان](docs/FEATURES.ar.md#f28)، [ربط الموبايل](docs/FEATURES.ar.md#f29)، [الكتابة بالصوت](docs/FEATURES.ar.md#f30)، [الرسم على الصور](docs/FEATURES.ar.md#f31)، [المراية](docs/FEATURES.ar.md#f32)، [الماتشات](docs/FEATURES.ar.md#f33)، [الدولار والدهب](docs/FEATURES.ar.md#f34)، [التحديث من جوه البرنامج](docs/FEATURES.ar.md#f35)
-- **الجديد في 1.3:** [أوضاع أوتوماتيك](docs/FEATURES.ar.md#f36)، [ملخص الصبح](docs/FEATURES.ar.md#f37)، [اختصارات الكتابة](docs/FEATURES.ar.md#f38)، [ملخص الاجتماعات](docs/FEATURES.ar.md#f39)، [كابشن للفيديو](docs/FEATURES.ar.md#f40)، [نقل لجهاز جديد](docs/FEATURES.ar.md#f41)
+- **نزلت في 1.3:** [أوضاع أوتوماتيك](docs/FEATURES.ar.md#f36)، [ملخص الصبح](docs/FEATURES.ar.md#f37)، [اختصارات الكتابة](docs/FEATURES.ar.md#f38)، [ملخص الاجتماعات](docs/FEATURES.ar.md#f39)، [كابشن للفيديو](docs/FEATURES.ar.md#f40)، [نقل لجهاز جديد](docs/FEATURES.ar.md#f41)
 
-## 44 ثيم
+## 45 ثيم
 <p align="center"><a href="docs/THEMES.ar.md"><img src="docs/img/themes.jpg" alt="12 ثيم منهم"></a></p>
 
 والبار بيمشي مع الثيم، ملزوق في الحافة أو عايم:
@@ -80,7 +80,7 @@
 
 <details><summary><b>شريط الويندوز هيروح؟</b></summary>
 
-لأ. بيختفي طول ما بار هيدلاند شغال بس. اقفل البار من (الإعدادات، التاسك بار) وهيرجع. وتقدر تستخدم الجزيرة لوحدها.
+لأ. بيختفي طول ما بار ستيل كيو شغال بس. اقفل البار من (الإعدادات، التاسك بار) وهيرجع. وتقدر تستخدم الجزيرة لوحدها.
 
 </details>
 
@@ -92,19 +92,19 @@
 
 <details><summary><b>بيبطأ الجهاز؟</b></summary>
 
-بياخد حوالي 26 ميجا من الذاكرة وهو ساكت، وبيختفي لوحده في الألعاب والأفلام.
+بياخد حوالي 30 ميجا من الذاكرة وهو ساكت، وبيختفي لوحده في الألعاب والأفلام.
 
 </details>
 
 <details><summary><b>أحدثه إزاي؟</b></summary>
 
-هيدلاند بيقولك لما نسخة جديدة تنزل، وضغطة واحدة بتسطبها. إعداداتك وحاجتك بيفضلوا.
+ستيل كيو بيقولك لما نسخة جديدة تنزل، وضغطة واحدة بتسطبها. إعداداتك وحاجتك بيفضلوا. وتقدر تضغط **تحقق من التحديثات** من الإعدادات في أي وقت. ولو عندك 1.3 أو أقدم، من أيام اسم Headland، نزل ملف التسطيب الجديد من هنا مرة واحدة، والباقي بيجي لوحده.
 
 </details>
 
 <details><summary><b>أمسحه إزاي؟</b></summary>
 
-إعدادات الويندوز، Apps، Headland، Uninstall.
+إعدادات الويندوز، Apps، StillCue، Uninstall.
 
 </details>
 
@@ -114,7 +114,7 @@
 
 </details>
 
-فيه مشكلة أو عندك فكرة؟ [اكتبهالنا هنا](https://github.com/pikachu8240/Headland/issues/new/choose).
+فيه مشكلة أو عندك فكرة؟ [اكتبهالنا هنا](https://github.com/pikachu8240/StillCue/issues/new/choose).
 
 ## الخصوصية والرخصة
 [إيه اللي بيخرج من الجهاز، ميزة بميزة](docs/PRIVACY.ar.md). الكود خاص، والريبو ده فيه التحميل والشرح.

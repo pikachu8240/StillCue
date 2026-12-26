@@ -1,30 +1,30 @@
 <p align="center"><b>English</b> · <a href="README.ar.md">العربية</a></p>
 
-<p align="center"><img src="docs/img/header-en.jpg" alt="Headland: a living island and dock for Windows"></p>
+<p align="center"><img src="docs/img/header-en.jpg" alt="StillCue: a living island and dock for Windows"></p>
 
-<p align="center"><a href="https://github.com/pikachu8240/Headland/releases/latest"><img src="https://img.shields.io/github/v/release/pikachu8240/Headland?label=version&color=0ea5b7" alt="version"></a> <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-2563eb" alt="Windows 10 and 11"> <img src="https://img.shields.io/badge/languages-English%20%7C%20%D8%B9%D8%B1%D8%A8%D9%8A-7c3aed" alt="English and Arabic"> <img src="https://img.shields.io/badge/price-free-16a34a" alt="free"></p>
+<p align="center"><a href="https://github.com/pikachu8240/StillCue/releases/latest"><img src="https://img.shields.io/github/v/release/pikachu8240/StillCue?label=version&color=4a8c94" alt="version"></a> <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-3c7a85" alt="Windows 10 and 11"> <img src="https://img.shields.io/badge/languages-English%20%7C%20%D8%B9%D8%B1%D8%A8%D9%8A-5b9ba3" alt="English and Arabic"> <img src="https://img.shields.io/badge/price-free-16a34a" alt="free"></p>
 
-<p align="center"><a href="https://github.com/pikachu8240/Headland/releases/latest/download/Headland_Setup.exe"><img src="docs/img/get-en.png" height="52" alt="Download for Windows"></a></p>
+<p align="center"><a href="https://github.com/pikachu8240/StillCue/releases/latest/download/StillCue_Setup.exe"><img src="docs/img/get-en.png" height="52" alt="Download for Windows"></a></p>
 
-<p align="center"><a href="docs/FEATURES.md">All features</a> · <a href="docs/THEMES.md">Themes</a> · <a href="docs/SETTINGS.md">Settings</a> · <a href="docs/ABOUT.md">Inside Headland</a> · <a href="CHANGELOG.md">What is new</a></p>
+<p align="center"><a href="docs/FEATURES.md">All features</a> · <a href="docs/THEMES.md">Themes</a> · <a href="docs/SETTINGS.md">Settings</a> · <a href="docs/ABOUT.md">Inside StillCue</a> · <a href="CHANGELOG.md">What is new</a></p>
 
-<p align="center"><img src="docs/img/film-en.webp" width="900" alt="Headland at work"><br><sub>A 50-second tour, with made-up content. <a href="https://github.com/pikachu8240/Headland/raw/main/docs/film-en.mp4">Download it as a video</a></sub></p>
+<p align="center"><img src="docs/img/film-en.webp" width="900" alt="StillCue at work"><br><sub>A 50-second tour, with made-up content. <a href="https://github.com/pikachu8240/StillCue/raw/main/docs/film-en.mp4">Download it as a video</a></sub></p>
 
 ## What is it?
-Headland puts a small living island at the top of your Windows screen, and a dock at the bottom. The island shows what matters now: the song, the next prayer, a match, a timer. Rest the pointer on it and it opens into 26 tabs of everyday tools, so you need fewer small programs.
+StillCue puts a small living island at the top of your Windows screen, and a dock at the bottom. The island shows what matters now: the song, the next prayer, a match, a timer. Rest the pointer on it and it opens into 26 tabs of everyday tools, so you need fewer small programs.
 
 | | |
 |---|---|
 | **41 features** | Music, search, AI, clipboard, notes, recording, file conversion, prayer times, captions and [more](docs/FEATURES.md) |
-| **44 themes** | Glass, dark, light and colourful, or [your own colours](docs/THEMES.md) |
+| **45 themes** | Glass, dark, light and colourful, or [your own colours](docs/THEMES.md) |
 | **2 languages** | Arabic and English, chosen separately for the island and the settings |
-| **Light** | About 26 MB of memory at rest |
+| **Light** | About 30 MB of memory at rest |
 | **Private** | No account, no tracking. Speech is written down on your own PC |
 
 ## Install
-1. [Download `Headland_Setup.exe`](https://github.com/pikachu8240/Headland/releases/latest/download/Headland_Setup.exe) (87 MB) and open it. Windows 10 or 11, 64-bit, no administrator rights.
+1. [Download `StillCue_Setup.exe`](https://github.com/pikachu8240/StillCue/releases/latest/download/StillCue_Setup.exe) (87 MB) and open it. Windows 10 or 11, 64-bit, no administrator rights.
 2. If Windows shows a blue window, choose **More info**, then **Run anyway**. [Why it appears](#blue).
-3. Pick a look and a language, and what Headland may read. Everything it asks for can stay off.
+3. Pick a look and a language, and what StillCue may read. Everything it asks for can stay off.
 
 Then rest the pointer on the island at the top of the screen.
 
@@ -40,9 +40,9 @@ Then rest the pointer on the island at the top of the screen.
 - **The basics:** [First start](docs/FEATURES.md#f1), [The closed island](docs/FEATURES.md#f2), [Popups](docs/FEATURES.md#f3), [The dock](docs/FEATURES.md#f4)
 - **Tabs:** [Music](docs/FEATURES.md#f5), [Search](docs/FEATURES.md#f6), [My apps](docs/FEATURES.md#f7), [AI](docs/FEATURES.md#f8), [Calendar and reminders](docs/FEATURES.md#f9), [To-do](docs/FEATURES.md#f10), [Notes](docs/FEATURES.md#f11), [Teleprompter](docs/FEATURES.md#f12), [Widgets](docs/FEATURES.md#f13), [Wallpapers](docs/FEATURES.md#f14), [Capture and record](docs/FEATURES.md#f15), [Convert and trim files](docs/FEATURES.md#f16), [File shelf](docs/FEATURES.md#f17), [Task manager](docs/FEATURES.md#f18), [Screen time](docs/FEATURES.md#f19), [Clipboard](docs/FEATURES.md#f20), [Notifications](docs/FEATURES.md#f21), [Quick controls](docs/FEATURES.md#f22), [Power](docs/FEATURES.md#f23)
 - **Extras:** [PC guard](docs/FEATURES.md#f24), [Clean-up](docs/FEATURES.md#f25), [Modes](docs/FEATURES.md#f26), [Prayer times](docs/FEATURES.md#f27), [Translate anything](docs/FEATURES.md#f28), [Phone link](docs/FEATURES.md#f29), [Voice typing](docs/FEATURES.md#f30), [Draw on pictures](docs/FEATURES.md#f31), [Mirror](docs/FEATURES.md#f32), [Matches](docs/FEATURES.md#f33), [Currencies and gold](docs/FEATURES.md#f34), [Updates from inside](docs/FEATURES.md#f35)
-- **New in 1.3:** [Modes by themselves](docs/FEATURES.md#f36), [My day](docs/FEATURES.md#f37), [Text shortcuts](docs/FEATURES.md#f38), [Meetings](docs/FEATURES.md#f39), [Captions](docs/FEATURES.md#f40), [Move to a new PC](docs/FEATURES.md#f41)
+- **Added in 1.3:** [Modes by themselves](docs/FEATURES.md#f36), [My day](docs/FEATURES.md#f37), [Text shortcuts](docs/FEATURES.md#f38), [Meetings](docs/FEATURES.md#f39), [Captions](docs/FEATURES.md#f40), [Move to a new PC](docs/FEATURES.md#f41)
 
-## 44 themes
+## 45 themes
 <p align="center"><a href="docs/THEMES.md"><img src="docs/img/themes.jpg" alt="Twelve of the themes"></a></p>
 
 The dock follows the theme too, attached to the edge or floating:
@@ -78,7 +78,7 @@ No. It is free, with no ads. Quick AI questions use your own key from the AI com
 
 <details><summary><b>Will I lose my taskbar?</b></summary>
 
-No. Windows' taskbar is only hidden while Headland's dock runs. Turn the dock off in Settings, Taskbar, and it is back. You can also use the island alone.
+No. Windows' taskbar is only hidden while StillCue's dock runs. Turn the dock off in Settings, Taskbar, and it is back. You can also use the island alone.
 
 </details>
 
@@ -90,19 +90,19 @@ No. Turn off tabs in Settings, Tabs, and extras in Settings, Extras. What is off
 
 <details><summary><b>Does it slow the PC down?</b></summary>
 
-It takes about 26 MB of memory at rest and hides itself in games and films.
+It takes about 30 MB of memory at rest and hides itself in games and films.
 
 </details>
 
 <details><summary><b>How do I update?</b></summary>
 
-Headland tells you when a new version is out, and one press installs it. Your settings and lists stay.
+StillCue tells you when a new version is out, and one press installs it. Your settings and lists stay. You can also press **Check for updates** in Settings. If you have version 1.3 or older, from the time it was called Headland, download the new installer from here once; the rest comes by itself.
 
 </details>
 
 <details><summary><b>How do I remove it?</b></summary>
 
-Windows Settings, Apps, Headland, Uninstall.
+Windows Settings, Apps, StillCue, Uninstall.
 
 </details>
 
@@ -112,7 +112,7 @@ No, only Windows 10 and 11. Your phone can send and receive files through its br
 
 </details>
 
-Something wrong, or an idea? [Open an issue](https://github.com/pikachu8240/Headland/issues/new/choose).
+Something wrong, or an idea? [Open an issue](https://github.com/pikachu8240/StillCue/issues/new/choose).
 
 ## Privacy and licence
 [What leaves the PC, feature by feature](docs/PRIVACY.md). The source code is private; this repository holds the downloads and the guide.
