@@ -1,4 +1,4 @@
-[Home](../README.md) · [Features](FEATURES.md) · [Themes](THEMES.md) · [Settings](SETTINGS.md) · [Reference](REFERENCE.md) · [Inside StillCue](ABOUT.md) · **Privacy** · [العربية](PRIVACY.ar.md)
+[Home](../README.md) · [Install](INSTALL.md) · [Features](FEATURES.md) · [Videos](VIDEOS.md) · [Themes](THEMES.md) · [Settings](SETTINGS.md) · [Reference](REFERENCE.md) · [About](ABOUT.md) · **Privacy** · [العربية](PRIVACY.ar.md)
 
 # What leaves the PC
 

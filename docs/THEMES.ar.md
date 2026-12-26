@@ -1,6 +1,6 @@
 <div dir="rtl">
 
-[الرئيسية](../README.ar.md) · [الميزات](FEATURES.ar.md) · **الثيمات** · [الإعدادات](SETTINGS.ar.md) · [المرجع](REFERENCE.ar.md) · [البرنامج من جوه](ABOUT.ar.md) · [الخصوصية](PRIVACY.ar.md) · [English](THEMES.md)
+[الرئيسية](../README.ar.md) · [التسطيب](INSTALL.ar.md) · [الميزات](FEATURES.ar.md) · [الفيديوهات](VIDEOS.ar.md) · **الثيمات** · [الإعدادات](SETTINGS.ar.md) · [المرجع](REFERENCE.ar.md) · [عن البرنامج](ABOUT.ar.md) · [الخصوصية](PRIVACY.ar.md) · [English](THEMES.md)
 
 # الثيمات
 77 ثيم جاهز، بيتغيروا بضغطة من (الإعدادات، المظهر والثيمات)، والجزيرة والبار بيتلونوا مع بعض.

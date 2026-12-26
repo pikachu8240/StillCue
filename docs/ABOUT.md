@@ -1,6 +1,6 @@
-[Home](../README.md) · [Features](FEATURES.md) · [Themes](THEMES.md) · [Settings](SETTINGS.md) · [Reference](REFERENCE.md) · **Inside StillCue** · [Privacy](PRIVACY.md) · [العربية](ABOUT.ar.md)
+[Home](../README.md) · [Install](INSTALL.md) · [Features](FEATURES.md) · [Videos](VIDEOS.md) · [Themes](THEMES.md) · [Settings](SETTINGS.md) · [Reference](REFERENCE.md) · **About** · [Privacy](PRIVACY.md) · [العربية](ABOUT.ar.md)
 
-# Inside StillCue
+# About StillCue
 StillCue is a program for Windows 10 and 11. It puts a small island at the top of the screen, like the one on an iPhone, and a dock at the bottom in place of the taskbar. The island shows what is happening now; rest the pointer on it and it opens into 28 tabs of everyday tools, in four groups: Home, My day, Tools and PC.
 
 It is for people who jump between many small programs all day: a clipboard manager, a screen recorder, a file converter, a to-do list, a volume mixer. Here they are one program with one look, in Arabic and English.
@@ -30,36 +30,23 @@ The last three were measured on one laptop with Windows 11. Yours will differ.
 ## What it may read
 The first window asks for five permissions, and all of them can stay off: notifications, the clipboard, the microphone for recordings, file names for search, and the names of the sites you visit for screen time. They can be changed at any time in Settings, Permissions. [What leaves the PC](PRIVACY.md) lists every online service.
 
-## How it is made
+## How the parts fit
 ```mermaid
 flowchart LR
-  Win["Windows"] --> S["Services: music, sound, files, notifications, battery"]
+  Win["Windows: music, sound, files, notifications, battery"] --> S["StillCue"]
   Net["Weather, wallpapers, updates (only when used)"] --> S
-  S --> H["Hub: what is going on now"]
-  H --> I["Island and its 28 tabs"]
-  H --> D["Dock"]
-  H --> K["Desktop cards"]
+  S --> I["Island and its 28 tabs"]
+  S --> D["Dock"]
+  S --> K["Desktop cards"]
   S <--> F["Your data, on this PC"]
-  G["Keeper: starts it again if it stops"] -.-> H
 ```
-| Part | What it does |
-|---|---|
-| The island | One window that changes between closed, popup and open |
-| The tabs | 28 pages. Each is only built when you first open it, so the program stays light |
-| The dock | Reads your pinned programs from Windows, and hides the taskbar only while it runs |
-| The services | Music, sound, notifications, files, calendar and the rest, working behind the tabs |
-| Your data | Kept in `%LOCALAPPDATA%\StillCue\data` on your PC. |
+Your data is kept in `%LOCALAPPDATA%\StillCue\data`. If StillCue ever stops by itself, it opens again and Windows' taskbar comes back meanwhile. Parts by others are listed in [NOTICES](../NOTICES.txt).
 
-It is written in Python with Qt 6 (PySide6), about 27,000 lines. FFmpeg handles film and sound, and Whisper turns speech into words on the PC. All parts by others are in [NOTICES](../NOTICES.txt).
-
-The source code is private. This repository holds the downloads, the guide and the issues.
+## What this repository is
+The place to download StillCue and to read about it. The program's source code is private and is not here. GitHub adds two files named "Source code" to every release by itself: they hold only these pages.
 
 ## How it is tested
-- 68 checks run the finished program on Windows, from opening every tab to converting real files.
-- 271 smaller tests cover single parts, and both kinds are run before a version goes out.
-- A test with a real pointer opens every tab and uses it the way a person would.
-- On a clean Windows, the version before is installed and replaced by the new one: it must open again by itself, with everything saved still there.
-- Each release has a `SHA256SUMS.txt`, and the program checks a new version against it before installing.
+Every version is tried on a real Windows PC before it is published: each page is opened and used, files are converted, and an installation over the version before must keep everything that was saved. Each release has a `SHA256SUMS.txt`, and the program checks a new version against it before installing.
 
 ## What it does not do, and what is not tried yet
 - The installer is not signed, so Windows shows a blue warning the first time.
@@ -68,4 +55,4 @@ The source code is private. This repository holds the downloads, the guide and t
 - It has not been tried yet on Windows 10, on two screens at once, or with a real Google account. If you try one of these, [tell us how it went](https://github.com/pikachu8240/StillCue/issues/new/choose).
 
 ## What comes next
-A signed installer or a Microsoft Store version, so that the warning goes away. For what has changed so far, see [the changelog](../CHANGELOG.md) and [how it was made](STAGES.md).
+A signed installer or a Microsoft Store version, so that the warning goes away. For what has changed so far, see [the changelog](../CHANGELOG.md).

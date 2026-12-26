@@ -1,28 +1,187 @@
-[Home](../README.md) · [Features](FEATURES.md) · [Themes](THEMES.md) · **Settings** · [Reference](REFERENCE.md) · [Inside StillCue](ABOUT.md) · [Privacy](PRIVACY.md) · [العربية](SETTINGS.ar.md)
+[Home](../README.md) · [Install](INSTALL.md) · [Features](FEATURES.md) · [Videos](VIDEOS.md) · [Themes](THEMES.md) · **Settings** · [Reference](REFERENCE.md) · [About](ABOUT.md) · [Privacy](PRIVACY.md) · [العربية](SETTINGS.ar.md)
 
 # Settings
 36 pages. Any feature can be turned off and any shortcut changed. Open them with the gear on the island.
 
-<table>
-<tr><td width="50%" valign="top"><img src="img/en/settings-general.jpg" alt="General and language"><br><b>General and language</b><br>Languages, starting with Windows, which screen, and what the closed island shows.</td><td width="50%" valign="top"><img src="img/en/settings-extras.jpg" alt="Extras"><br><b>Extras</b><br>A switch for each of the 29 extras.</td></tr>
-<tr><td width="50%" valign="top"><img src="img/en/settings-look.jpg" alt="Appearance and themes"><br><b>Appearance and themes</b><br>Themes in nine families, glass, colours, sizes, font, and the design of the island itself.</td><td width="50%" valign="top"><img src="img/en/settings-wall.jpg" alt="Windows wallpapers"><br><b>Windows wallpapers</b><br>Pictures or films, changing by themselves, and the lock screen.</td></tr>
-<tr><td width="50%" valign="top"><img src="img/en/settings-phone.jpg" alt="Phone link"><br><b>Phone link</b><br>Your tasks on the phone, whether the page stays open, and a new address.</td><td width="50%" valign="top"><img src="img/en/settings-access.jpg" alt="Permissions"><br><b>Permissions</b><br>Everything StillCue may read, in two groups, each with a switch.</td></tr>
-<tr><td width="50%" valign="top"><img src="img/en/settings-behaviour.jpg" alt="Behaviour"><br><b>Behaviour</b><br>How it opens and closes, speed, the mouse wheel, and every shortcut.</td><td width="50%" valign="top"><img src="img/en/settings-popups.jpg" alt="Popups"><br><b>Popups</b><br>Which ones show, and for how long.</td></tr>
-<tr><td width="50%" valign="top"><img src="img/en/settings-desk.jpg" alt="Desktop cards"><br><b>Desktop cards</b><br>Which cards show, putting them back in place, and your city.</td><td width="50%" valign="top"><img src="img/en/settings-dock.jpg" alt="Taskbar"><br><b>Taskbar</b><br>Shape, side, size, hiding by itself, and what is on it.</td></tr>
-<tr><td width="50%" valign="top"><img src="img/en/settings-tabs.jpg" alt="Tabs"><br><b>Tabs</b><br>Your uses, your groups (how many, their names, icons and pages), the order, and which are off.</td><td width="50%" valign="top"><img src="img/en/settings-gear.jpg" alt="Device batteries"><br><b>Device batteries</b><br>What is connected and its charge, where it shows, and the warning when it runs low.</td></tr>
-<tr><td width="50%" valign="top"><img src="img/en/settings-studio.jpg" alt="Make a theme"><br><b>Make a theme</b><br>Colours, colours from a picture, and the code to send.</td><td width="50%" valign="top"><img src="img/en/settings-command.jpg" alt="Orders"><br><b>Orders</b><br>Try one, the voice shortcut, and examples.</td></tr>
-<tr><td width="50%" valign="top"><img src="img/en/settings-rules.jpg" alt="Rules: when this, do that"><br><b>Rules: when this, do that</b><br>Your rules, and ready ones.</td><td width="50%" valign="top"><img src="img/en/settings-find.jpg" alt="Search"><br><b>Search</b><br>Where it looks, and inside files.</td></tr>
-<tr><td width="50%" valign="top"><img src="img/en/settings-layouts.jpg" alt="Window layouts"><br><b>Window layouts</b><br>The kept ones, and side by side.</td><td width="50%" valign="top"><img src="img/en/settings-peek.jpg" alt="Quick look"><br><b>Quick look</b><br>Its shortcut, and what it can show.</td></tr>
-<tr><td width="50%" valign="top"><img src="img/en/settings-ai.jpg" alt="AI"><br><b>AI</b><br>The service, your key, the model, and the assistants' buttons.</td><td width="50%" valign="top"><img src="img/en/settings-music.jpg" alt="Music"><br><b>Music</b><br>Lyrics, your songs folder, and the players' buttons.</td></tr>
-<tr><td width="50%" valign="top"><img src="img/en/settings-calendar.jpg" alt="Calendar"><br><b>Calendar</b><br>Your calendars, alerts, and the first day of the week.</td><td width="50%" valign="top"><img src="img/en/settings-sync.jpg" alt="Google account and Drive"><br><b>Google account and Drive</b><br>One sign-in for tasks, calendar and notes.</td></tr>
-<tr><td width="50%" valign="top"><img src="img/en/settings-clipboard.jpg" alt="Clipboard and shelf"><br><b>Clipboard and shelf</b><br>How many items, programs to leave out, copy or move.</td><td width="50%" valign="top"><img src="img/en/settings-notifications.jpg" alt="Notifications"><br><b>Notifications</b><br>On or off, and muted programs.</td></tr>
-<tr><td width="50%" valign="top"><img src="img/en/settings-capture.jpg" alt="Recording and tools"><br><b>Recording and tools</b><br>Sound, camera, frames a second, quality and what a minute takes, where files go, focus and break.</td><td width="50%" valign="top"><img src="img/en/settings-modes.jpg" alt="Modes"><br><b>Modes</b><br>What each one does, and when it starts by itself.</td></tr>
-<tr><td width="50%" valign="top"><img src="img/en/settings-prayer.jpg" alt="Prayer times"><br><b>Prayer times</b><br>City, method, alerts and the adhan.</td><td width="50%" valign="top"><img src="img/en/settings-brief.jpg" alt="My day"><br><b>My day</b><br>Whether it opens by itself, and from what hour.</td></tr>
-<tr><td width="50%" valign="top"><img src="img/en/settings-snips.jpg" alt="Text shortcuts"><br><b>Text shortcuts</b><br>The short word, and what it becomes.</td><td width="50%" valign="top"><img src="img/en/settings-words.jpg" alt="Translation and voice"><br><b>Translation and voice</b><br>Language and listening model.</td></tr>
-<tr><td width="50%" valign="top"><img src="img/en/settings-meet.jpg" alt="Meetings and captions"><br><b>Meetings and captions</b><br>Summaries, and whether recordings are kept.</td><td width="50%" valign="top"><img src="img/en/settings-live.jpg" alt="Matches and prices"><br><b>Matches and prices</b><br>Your team and currencies.</td></tr>
-<tr><td width="50%" valign="top"><img src="img/en/settings-power.jpg" alt="Power"><br><b>Power</b><br>Which buttons show, and the countdown.</td><td width="50%" valign="top"><img src="img/en/settings-move.jpg" alt="Move to a new PC"><br><b>Move to a new PC</b><br>Make the file, or bring it back.</td></tr>
-<tr><td width="50%" valign="top"><img src="img/en/settings-data.jpg" alt="Data and licences"><br><b>Data and licences</b><br>Where your data is, a copy of the settings, and clearing it.</td><td width="50%" valign="top"><img src="img/en/settings-update.jpg" alt="Updates"><br><b>Updates</b><br>Your version, and looking for a newer one.</td></tr>
-</table>
+## General and language
+Languages, starting with Windows, which screen, and what the closed island shows.
+
+<p><img src="img/en/settings-general.jpg" alt="General and language" width="78%"></p>
+
+## Extras
+A switch for each of the 29 extras.
+
+<p><img src="img/en/settings-extras.jpg" alt="Extras" width="78%"></p>
+
+## Appearance and themes
+Themes in nine families, glass, colours, sizes, font, and the design of the island itself.
+
+<p><img src="img/en/settings-look.jpg" alt="Appearance and themes" width="78%"></p>
+
+## Windows wallpapers
+Pictures or films, changing by themselves, and the lock screen.
+
+<p><img src="img/en/settings-wall.jpg" alt="Windows wallpapers" width="78%"></p>
+
+## Phone link
+Your tasks on the phone, whether the page stays open, and a new address.
+
+<p><img src="img/en/settings-phone.jpg" alt="Phone link" width="78%"></p>
+
+## Permissions
+Everything StillCue may read, in two groups, each with a switch.
+
+<p><img src="img/en/settings-access.jpg" alt="Permissions" width="78%"></p>
+
+## Behaviour
+How it opens and closes, speed, the mouse wheel, and every shortcut.
+
+<p><img src="img/en/settings-behaviour.jpg" alt="Behaviour" width="78%"></p>
+
+## Popups
+Which ones show, and for how long.
+
+<p><img src="img/en/settings-popups.jpg" alt="Popups" width="78%"></p>
+
+## Desktop cards
+Which cards show, putting them back in place, and your city.
+
+<p><img src="img/en/settings-desk.jpg" alt="Desktop cards" width="78%"></p>
+
+## Taskbar
+Shape, side, size, hiding by itself, and what is on it.
+
+<p><img src="img/en/settings-dock.jpg" alt="Taskbar" width="78%"></p>
+
+## Tabs
+Your uses, your groups (how many, their names, icons and pages), the order, and which are off.
+
+<p><img src="img/en/settings-tabs.jpg" alt="Tabs" width="78%"></p>
+
+## Device batteries
+What is connected and its charge, where it shows, and the warning when it runs low.
+
+<p><img src="img/en/settings-gear.jpg" alt="Device batteries" width="78%"></p>
+
+## Make a theme
+Colours, colours from a picture, and the code to send.
+
+<p><img src="img/en/settings-studio.jpg" alt="Make a theme" width="78%"></p>
+
+## Orders
+Try one, the voice shortcut, and examples.
+
+<p><img src="img/en/settings-command.jpg" alt="Orders" width="78%"></p>
+
+## Rules: when this, do that
+Your rules, and ready ones.
+
+<p><img src="img/en/settings-rules.jpg" alt="Rules: when this, do that" width="78%"></p>
+
+## Search
+Where it looks, and inside files.
+
+<p><img src="img/en/settings-find.jpg" alt="Search" width="78%"></p>
+
+## Window layouts
+The kept ones, and side by side.
+
+<p><img src="img/en/settings-layouts.jpg" alt="Window layouts" width="78%"></p>
+
+## Quick look
+Its shortcut, and what it can show.
+
+<p><img src="img/en/settings-peek.jpg" alt="Quick look" width="78%"></p>
+
+## AI
+The service, your key, the model, and the assistants' buttons.
+
+<p><img src="img/en/settings-ai.jpg" alt="AI" width="78%"></p>
+
+## Music
+Lyrics, your songs folder, and the players' buttons.
+
+<p><img src="img/en/settings-music.jpg" alt="Music" width="78%"></p>
+
+## Calendar
+Your calendars, alerts, and the first day of the week.
+
+<p><img src="img/en/settings-calendar.jpg" alt="Calendar" width="78%"></p>
+
+## Google account and Drive
+One sign-in for tasks, calendar and notes.
+
+<p><img src="img/en/settings-sync.jpg" alt="Google account and Drive" width="78%"></p>
+
+## Clipboard and shelf
+How many items, programs to leave out, copy or move.
+
+<p><img src="img/en/settings-clipboard.jpg" alt="Clipboard and shelf" width="78%"></p>
+
+## Notifications
+On or off, and muted programs.
+
+<p><img src="img/en/settings-notifications.jpg" alt="Notifications" width="78%"></p>
+
+## Recording and tools
+Sound, camera, frames a second, quality and what a minute takes, where files go, focus and break.
+
+<p><img src="img/en/settings-capture.jpg" alt="Recording and tools" width="78%"></p>
+
+## Modes
+What each one does, and when it starts by itself.
+
+<p><img src="img/en/settings-modes.jpg" alt="Modes" width="78%"></p>
+
+## Prayer times
+City, method, alerts and the adhan.
+
+<p><img src="img/en/settings-prayer.jpg" alt="Prayer times" width="78%"></p>
+
+## My day
+Whether it opens by itself, and from what hour.
+
+<p><img src="img/en/settings-brief.jpg" alt="My day" width="78%"></p>
+
+## Text shortcuts
+The short word, and what it becomes.
+
+<p><img src="img/en/settings-snips.jpg" alt="Text shortcuts" width="78%"></p>
+
+## Translation and voice
+Language and listening model.
+
+<p><img src="img/en/settings-words.jpg" alt="Translation and voice" width="78%"></p>
+
+## Meetings and captions
+Summaries, and whether recordings are kept.
+
+<p><img src="img/en/settings-meet.jpg" alt="Meetings and captions" width="78%"></p>
+
+## Matches and prices
+Your team and currencies.
+
+<p><img src="img/en/settings-live.jpg" alt="Matches and prices" width="78%"></p>
+
+## Power
+Which buttons show, and the countdown.
+
+<p><img src="img/en/settings-power.jpg" alt="Power" width="78%"></p>
+
+## Move to a new PC
+Make the file, or bring it back.
+
+<p><img src="img/en/settings-move.jpg" alt="Move to a new PC" width="78%"></p>
+
+## Data and licences
+Where your data is, a copy of the settings, and clearing it.
+
+<p><img src="img/en/settings-data.jpg" alt="Data and licences" width="78%"></p>
+
+## Updates
+Your version, and looking for a newer one.
+
+<p><img src="img/en/settings-update.jpg" alt="Updates" width="78%"></p>
 
 ## Every line in Settings
 The same list that the search inside Settings looks through.

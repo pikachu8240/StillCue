@@ -23,5 +23,5 @@ body:
     id: log
     attributes:
       label: سجل البرنامج / Log
-      description: "%LOCALAPPDATA%\\Marsa\\data\\stillcue.log. امسح منه أي حاجة خاصة. Remove anything private first."
+      description: "%LOCALAPPDATA%\\StillCue\\data\\stillcue.log. امسح منه أي حاجة خاصة. Remove anything private first."
       render: text

@@ -1,6 +1,6 @@
 <div dir="rtl">
 
-[الرئيسية](../README.ar.md) · [الميزات](FEATURES.ar.md) · [الثيمات](THEMES.ar.md) · [الإعدادات](SETTINGS.ar.md) · [المرجع](REFERENCE.ar.md) · [البرنامج من جوه](ABOUT.ar.md) · **الخصوصية** · [English](PRIVACY.md)
+[الرئيسية](../README.ar.md) · [التسطيب](INSTALL.ar.md) · [الميزات](FEATURES.ar.md) · [الفيديوهات](VIDEOS.ar.md) · [الثيمات](THEMES.ar.md) · [الإعدادات](SETTINGS.ar.md) · [المرجع](REFERENCE.ar.md) · [عن البرنامج](ABOUT.ar.md) · **الخصوصية** · [English](PRIVACY.md)
 
 # إيه اللي بيخرج من الجهاز
 مفيش حساب، ولا تتبع، ولا سيرفر بتاعنا. اللي بتحفظه بيفضل في <code dir="ltr">%LOCALAPPDATA%\StillCue\data</code>، والمفاتيح بيشفرها الويندوز لحسابك.

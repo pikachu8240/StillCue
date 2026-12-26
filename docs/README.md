@@ -1,11 +1,12 @@
-# The guide
+# The guide · الدليل
 
-| English | العربية |
-|---|---|
-| [All features](FEATURES.md) | [كل الميزات](FEATURES.ar.md) |
-| [Themes](THEMES.md) | [الثيمات](THEMES.ar.md) |
-| [Settings](SETTINGS.md) | [الإعدادات](SETTINGS.ar.md) |
-| [Reference: orders, rules, shortcuts, file kinds](REFERENCE.md) | [المرجع: الأوامر والقواعد والاختصارات وأنواع الملفات](REFERENCE.ar.md) |
-| [Inside StillCue](ABOUT.md) | [البرنامج من جوه](ABOUT.ar.md) |
-| [Privacy](PRIVACY.md) | [الخصوصية](PRIVACY.ar.md) |
-| [How it was made](STAGES.md) | |
+| English | العربية | What is in it |
+|---|---|---|
+| [Install](INSTALL.md) | [التسطيب](INSTALL.ar.md) | Every step with a picture, other ways, updating and removing |
+| [All features](FEATURES.md) | [كل الميزات](FEATURES.ar.md) | Each feature: what it does, how to use it, and its pictures |
+| [Videos](VIDEOS.md) | [الفيديوهات](VIDEOS.ar.md) | Twelve short films |
+| [Themes](THEMES.md) | [الثيمات](THEMES.ar.md) | All of the ready themes |
+| [Settings](SETTINGS.md) | [الإعدادات](SETTINGS.ar.md) | Every page and every line |
+| [Reference](REFERENCE.md) | [المرجع](REFERENCE.ar.md) | Orders, rules, shortcuts and kinds of files |
+| [About](ABOUT.md) | [عن البرنامج](ABOUT.ar.md) | Numbers, needs, and what is not tried yet |
+| [Privacy](PRIVACY.md) | [الخصوصية](PRIVACY.ar.md) | What leaves the PC, and to whom |

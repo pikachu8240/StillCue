@@ -1,4 +1,4 @@
-[Home](../README.md) · [Features](FEATURES.md) · **Themes** · [Settings](SETTINGS.md) · [Reference](REFERENCE.md) · [Inside StillCue](ABOUT.md) · [Privacy](PRIVACY.md) · [العربية](THEMES.ar.md)
+[Home](../README.md) · [Install](INSTALL.md) · [Features](FEATURES.md) · [Videos](VIDEOS.md) · **Themes** · [Settings](SETTINGS.md) · [Reference](REFERENCE.md) · [About](ABOUT.md) · [Privacy](PRIVACY.md) · [العربية](THEMES.ar.md)
 
 # Themes
 77 ready themes. One click in Settings, Appearance, and the island and the dock change together.

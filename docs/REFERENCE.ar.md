@@ -1,6 +1,6 @@
 <div dir="rtl">
 
-[الرئيسية](../README.ar.md) · [الميزات](FEATURES.ar.md) · [الثيمات](THEMES.ar.md) · [الإعدادات](SETTINGS.ar.md) · **المرجع** · [البرنامج من جوه](ABOUT.ar.md) · [الخصوصية](PRIVACY.ar.md) · [English](REFERENCE.md)
+[الرئيسية](../README.ar.md) · [التسطيب](INSTALL.ar.md) · [الميزات](FEATURES.ar.md) · [الفيديوهات](VIDEOS.ar.md) · [الثيمات](THEMES.ar.md) · [الإعدادات](SETTINGS.ar.md) · **المرجع** · [عن البرنامج](ABOUT.ar.md) · [الخصوصية](PRIVACY.ar.md) · [English](REFERENCE.md)
 
 # المرجع
 القوايم الكاملة اللي ورا الميزات: الاختصارات، والأوامر، والقواعد، وأنواع الملفات.
@@ -102,23 +102,23 @@
 ### التحويل
 | من | لـ |
 |---|---|
-| **صور:** `avif` `bmp` `gif` `heic` `heif` `ico` `jpeg` `jpg` `png` `tif` `tiff` `webp` | PNG، JPG، WebP، Smaller، ICO، PDF |
-| **فيديو:** `3gp` `avi` `flv` `m4v` `mkv` `mov` `mp4` `ts` `webm` `wmv` | MP4، Sound MP3، Smaller، GIF، WebM، No sound |
-| **صوت:** `aac` `amr` `flac` `m4a` `mp3` `ogg` `opus` `wav` `wma` | MP3، WAV، M4A، OGG، FLAC |
-| **PDF:** `pdf` | Word، PNG pages، JPG pages، Text، One file per page |
-| **CSV:** `csv` | Excel |
-| **Excel:** `xlsx` | CSV، PDF |
-| **مستندات:** `docx` `htm` `html` `md` `txt` | PDF، HTML، Text |
-| **ملفات أوفيس، وأوفيس متسطب:** `doc` `ppt` `pptx` `rtf` `xls` | PDF |
+| **صور:** <code dir="ltr">avif</code> <code dir="ltr">bmp</code> <code dir="ltr">gif</code> <code dir="ltr">heic</code> <code dir="ltr">heif</code> <code dir="ltr">ico</code> <code dir="ltr">jpeg</code> <code dir="ltr">jpg</code> <code dir="ltr">png</code> <code dir="ltr">tif</code> <code dir="ltr">tiff</code> <code dir="ltr">webp</code> | PNG، JPG، WebP، Smaller، ICO، PDF |
+| **فيديو:** <code dir="ltr">3gp</code> <code dir="ltr">avi</code> <code dir="ltr">flv</code> <code dir="ltr">m4v</code> <code dir="ltr">mkv</code> <code dir="ltr">mov</code> <code dir="ltr">mp4</code> <code dir="ltr">ts</code> <code dir="ltr">webm</code> <code dir="ltr">wmv</code> | MP4، Sound MP3، Smaller، GIF، WebM، No sound |
+| **صوت:** <code dir="ltr">aac</code> <code dir="ltr">amr</code> <code dir="ltr">flac</code> <code dir="ltr">m4a</code> <code dir="ltr">mp3</code> <code dir="ltr">ogg</code> <code dir="ltr">opus</code> <code dir="ltr">wav</code> <code dir="ltr">wma</code> | MP3، WAV، M4A، OGG، FLAC |
+| **PDF:** <code dir="ltr">pdf</code> | Word، PNG pages، JPG pages، Text، One file per page |
+| **CSV:** <code dir="ltr">csv</code> | Excel |
+| **Excel:** <code dir="ltr">xlsx</code> | CSV، PDF |
+| **مستندات:** <code dir="ltr">docx</code> <code dir="ltr">htm</code> <code dir="ltr">html</code> <code dir="ltr">md</code> <code dir="ltr">txt</code> | PDF، HTML، Text |
+| **ملفات أوفيس، وأوفيس متسطب:** <code dir="ltr">doc</code> <code dir="ltr">ppt</code> <code dir="ltr">pptx</code> <code dir="ltr">rtf</code> <code dir="ltr">xls</code> | PDF |
 
 ### النظرة السريعة
-- صور: `avif` `bmp` `gif` `heic` `heif` `ico` `jfif` `jpeg` `jpg` `png` `svg` `tif` `tiff` `webp`
-- فيديو: `3gp` `avi` `flv` `m4v` `mkv` `mov` `mp4` `ts` `webm` `wmv`
-- صوت: `aac` `flac` `m4a` `mp3` `ogg` `opus` `wav` `wma`
+- صور: <code dir="ltr">avif</code> <code dir="ltr">bmp</code> <code dir="ltr">gif</code> <code dir="ltr">heic</code> <code dir="ltr">heif</code> <code dir="ltr">ico</code> <code dir="ltr">jfif</code> <code dir="ltr">jpeg</code> <code dir="ltr">jpg</code> <code dir="ltr">png</code> <code dir="ltr">svg</code> <code dir="ltr">tif</code> <code dir="ltr">tiff</code> <code dir="ltr">webp</code>
+- فيديو: <code dir="ltr">3gp</code> <code dir="ltr">avi</code> <code dir="ltr">flv</code> <code dir="ltr">m4v</code> <code dir="ltr">mkv</code> <code dir="ltr">mov</code> <code dir="ltr">mp4</code> <code dir="ltr">ts</code> <code dir="ltr">webm</code> <code dir="ltr">wmv</code>
+- صوت: <code dir="ltr">aac</code> <code dir="ltr">flac</code> <code dir="ltr">m4a</code> <code dir="ltr">mp3</code> <code dir="ltr">ogg</code> <code dir="ltr">opus</code> <code dir="ltr">wav</code> <code dir="ltr">wma</code>
 - و PDF ووورد وإكسل وباوربوينت، ونصوص وكود، وملفات مضغوطة وفولدرات
 
 ### الكلام جوه الملفات
-`csv` `docm` `docx` `htm` `html` `md` `pdf` `pptm` `pptx` `rtf` `txt` `xlsm` `xlsx`.
+<code dir="ltr">csv</code> <code dir="ltr">docm</code> <code dir="ltr">docx</code> <code dir="ltr">htm</code> <code dir="ltr">html</code> <code dir="ltr">md</code> <code dir="ltr">pdf</code> <code dir="ltr">pptm</code> <code dir="ltr">pptx</code> <code dir="ltr">rtf</code> <code dir="ltr">txt</code> <code dir="ltr">xlsm</code> <code dir="ltr">xlsx</code>.
 
 <a id="times"></a>
 ## الميعاد بيتقال إزاي
