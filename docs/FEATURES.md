@@ -1,7 +1,7 @@
-[Home](../README.md) · **Features** · [Themes](THEMES.md) · [Settings](SETTINGS.md) · [Inside StillCue](ABOUT.md) · [Privacy](PRIVACY.md) · [العربية](FEATURES.ar.md)
+[Home](../README.md) · **Features** · [Themes](THEMES.md) · [Settings](SETTINGS.md) · [Reference](REFERENCE.md) · [Inside StillCue](ABOUT.md) · [Privacy](PRIVACY.md) · [العربية](FEATURES.ar.md)
 
 # Everything StillCue does
-The 54 features of StillCue 1.3, each with its picture. What you see in the pictures is made up.
+The 54 features of StillCue 1.3, with how each is used, how it works and whether it needs the internet. What you see in the pictures is made up.
 
 **The basics**
 
@@ -83,9 +83,21 @@ What you see all the time.
 Three steps, shown once. Nothing starts and nothing is read before them.
 
 - Pick a look and a language, whether it starts with Windows, and whether the dock replaces the taskbar.
-- What you use the PC for: study, work, design, games, everyday things, prayer times. It starts with the pages and extras that fit, and the rest is a switch away.
+- What you use the PC for: study, work, design, games, everyday things, prayer times. It starts with the pages and extras that fit, and the rest is a switch away. You can also make a use of your own.
 - Five permissions, each with its own switch, or allow them all at once.
 - "I have a file from my old PC" brings back your settings and lists.
+
+**How to use it**
+
+1. Install StillCue and open it. The three steps show by themselves.
+2. Pick the look and the languages, then what you use the PC for. You can pick more than one use, and make one of your own later in Settings, Tabs.
+3. Allow what you want, and press Start. Everything can be changed later in Settings.
+
+**How it works**
+
+Each use has a list of pages and extras that go with it. The ones you picked are joined together, the basics are added, and the rest is turned off. Nothing is read before the last step: the parts that read notifications or the clipboard only start after you say yes.
+
+**Internet:** not needed.
 
 <p><img src="img/en/welcome.jpg" alt="First start" width="49%">
 <img src="img/en/welcome-uses.jpg" alt="First start" width="49%">
@@ -97,13 +109,31 @@ Shows the most useful thing right now: the clock, the song, the next prayer, a m
 
 - Hides by itself in games and films, and becomes a thin line when a window is maximised.
 - Hangs from the edge or floats, on the main screen or wherever the pointer is.
+- Can wear a design of its own: 32 come with it, or any picture. Its darkness is yours to set.
+
+**How to use it**
+
+1. Rest the pointer on it to open it. It closes when the pointer leaves, and the pin keeps it open.
+2. Roll the mouse wheel on it to change the volume. Settings, Behaviour can give the wheel to brightness or songs.
+3. Right-click it for Settings, the other language, hiding it for an hour, or closing the program.
+
+**How it works**
+
+The island is one window that changes shape between three states: closed, showing a message, and open. It asks Windows which window is in front: a program that fills the whole screen hides the island, and a maximised window turns it into a thin line. Its pages are only made when it opens, and their memory is given back after it has been closed for a while.
+
+**Internet:** not needed.
 
 <p><img src="img/en/closed-clock.jpg" alt="The closed island" width="60%">
 <img src="img/en/closed-music.jpg" alt="The closed island" width="60%">
 <img src="img/en/closed-extras.jpg" alt="The closed island" width="60%">
 <img src="img/en/closed-focus.jpg" alt="The closed island" width="60%">
 <img src="img/en/closed-meeting.jpg" alt="The closed island" width="60%">
-<img src="img/en/closed-voice.jpg" alt="The closed island" width="60%"></p>
+<img src="img/en/closed-voice.jpg" alt="The closed island" width="60%">
+<img src="img/en/closed-record.jpg" alt="The closed island" width="60%">
+<img src="img/en/closed-design-1.jpg" alt="The closed island" width="60%">
+<img src="img/en/closed-design-2.jpg" alt="The closed island" width="60%">
+<img src="img/en/closed-design-3.jpg" alt="The closed island" width="60%">
+<img src="img/en/settings-look-more.jpg" alt="The closed island" width="88%"></p>
 
 <a id="f3"></a>
 ### 3. Popups
@@ -111,6 +141,18 @@ The island grows for two seconds to show a change, then shrinks back.
 
 - Volume, brightness, microphone, Caps Lock, charger, Wi-Fi, Bluetooth, notifications and reminders.
 - Takes the place of Windows' own volume bar. Each kind can be turned off.
+
+**How to use it**
+
+1. Change the volume, plug in the charger or join a Wi-Fi network, and it shows by itself.
+2. Rest the pointer on a message to keep it there. Click it to open what it is about.
+3. Choose the kinds and how long they stay in Settings, Popups.
+
+**How it works**
+
+StillCue compares the state of the PC several times a second and says only what changed. For the volume keys it answers in Windows' place, so that Windows' own bar has nothing to show. A change that you make inside StillCue itself shows no message.
+
+**Internet:** not needed.
 
 > Windows' own brightness bar still shows when you use the keyboard's brightness keys.
 
@@ -125,9 +167,21 @@ The island grows for two seconds to show a change, then shrinks back.
 Same look as the island: attached or floating, at the bottom, left or right.
 
 - Pinned programs come over from the Windows taskbar in the same order. Right-click to pin or close.
-- Start, search, network, sound, battery, keyboard language, clock and power. Each can be removed.
+- Start, search, network, sound, battery, keyboard language, clock and power. Each can be removed, and the battery can show its number.
 - The arrow opens the programs that sat beside the clock.
 - Windows' taskbar is only hidden while the dock runs, and comes back when you turn it off.
+
+**How to use it**
+
+1. Turn it on in the first window or in Settings, Taskbar.
+2. Click a program to open it or bring it forward. Rest the pointer on it for small live pictures of its windows.
+3. Right-click a program to pin or close it. Roll the wheel on the dock to change the volume.
+
+**How it works**
+
+It reads your pinned programs from Windows' taskbar and asks Windows for the list of open windows. The live pictures are drawn by Windows itself. Windows' taskbar is hidden, not changed, and it is put away again as soon as a program calls it back. A small helper program watches StillCue: if it ever stops by itself, the helper shows Windows' taskbar again and restarts StillCue.
+
+**Internet:** not needed.
 
 <p><img src="img/en/dock.jpg" alt="The dock" width="88%">
 <img src="img/en/dock-hover.jpg" alt="The dock" width="88%">
@@ -143,9 +197,22 @@ See and control whatever is playing, from any program or browser.
 
 - Cover, title, play, pause and seek, plus shuffle and repeat where the player allows it.
 - Timed lyrics when there are some, and a volume slider for each program.
-- Plays the songs on your own PC without another player.
+- On the closed island: the cover, the words as they are sung, and a button to pause.
+- Plays the songs on your own PC without another player. Volume, your songs and the lyrics can each be hidden.
 
-> Players such as VLC and Winamp give only the title, play, pause and skip.
+**How to use it**
+
+1. Play a song in any program, then open the Music tab.
+2. Press the bar or the buttons to control it, or the button on the closed island. The mixer has a volume for each program.
+3. For your own songs, choose their folder in Settings, Music, and press Play all.
+
+**How it works**
+
+Windows keeps one list of everything that plays sound and film, and StillCue reads and controls through it, which is why it works with browsers too. Players that stay off that list, such as Anghami, VLC and Winamp, are read from their window's title and controlled with the media keys; the cover and length are then found by name. For those the time is counted from the start of a song, so one that was already playing shows no time and its words without timing, until the next song. Lyrics are found by the song's name and singer, and the line being sung follows the song's time.
+
+**Internet:** For lyrics (LRCLIB), and covers that the player does not give (Apple's music search).
+
+> Anghami, VLC and Winamp tell Windows only the title. The cover, length and words are then found by name, and there is no seeking.
 
 <p><img src="img/en/music.jpg" alt="Music" width="49%">
 <img src="img/en/music-songs.jpg" alt="Music" width="49%">
@@ -159,6 +226,18 @@ One box for programs, windows, files and sums.
 - Finds words inside the files that Windows indexes.
 - Works out sums such as `18% * 2450`. Click the answer to copy it.
 
+**How to use it**
+
+1. Press `Alt+Space` and start typing.
+2. Move with the arrow keys and press Enter. The buttons above the results show one kind only.
+3. Type a sum such as `15% of 200` or `12*(3+4)^2`, and click the answer to copy it.
+
+**How it works**
+
+Programs come from the Start menu. File names come from Windows' own index first, then from StillCue's own list, which a small separate program renews every 6 hours at the lowest priority and never on battery. Sums are worked out on the PC. With an empty box, you see the last files you opened.
+
+**Internet:** not needed.
+
 > The list of files outside the indexed folders is renewed every 6 hours.
 
 <p><img src="img/en/search-find.jpg" alt="Search" width="49%">
@@ -171,16 +250,41 @@ The programs you open every day, on one page.
 - Chosen from the programs installed on your PC.
 - A click opens the program, or brings its window forward.
 
+**How to use it**
+
+1. Open the tab and press Add an app.
+2. Pick from the programs on your PC.
+3. Click one to open it, or right-click it to take it away.
+
+**How it works**
+
+The list is the same one the Start menu has. If the program is already open, its window comes forward instead of a second copy opening.
+
+**Internet:** not needed.
+
 <p><img src="img/en/apps.jpg" alt="My apps" width="88%"></p>
 
 <a id="f8"></a>
 ### 8. AI
 Buttons for Claude, ChatGPT and Gemini, and quick questions answered inside the island.
 
+- The question box has its own switch; off, the page holds only your assistants.
 - Add Copilot, Perplexity, DeepSeek, Grok, NotebookLM or any other site.
 - Quick questions use your own API key for Claude, Gemini, OpenAI or a compatible service.
 
-> Without a key, the question opens on the assistant's own site. A monthly subscription does not work inside the island.
+**How to use it**
+
+1. Click an assistant to open it. The buttons are for the assistants installed on your PC, and you can add any site or program.
+2. For answers inside the island, turn on the question box in Settings, AI, choose Claude, Gemini, OpenAI or a compatible service, and paste your key.
+3. Type a question and press Enter. The answer appears as it is written.
+
+**How it works**
+
+Your question goes straight from your PC to the service you chose, with your own key; there is no server of ours in between. The key is encrypted by Windows for your account. Without a key, StillCue copies your question and opens your assistant's program, so that you can paste it there. The box is off until you turn it on or add a key.
+
+**Internet:** Yes, to the service you choose.
+
+> Without a key, the question is copied and the assistant opens, for you to paste it. A monthly subscription does not work inside the island.
 
 <p><img src="img/en/ai.jpg" alt="AI" width="49%">
 <img src="img/en/ai-answer.jpg" alt="AI" width="49%"></p>
@@ -192,6 +296,18 @@ The month, the day you pick, and reminders typed the way you say them.
 - Understands "in an hour", "tomorrow at 5 pm", "Thursday 7 in the evening".
 - Adds, changes and deletes in Google Calendar once you sign in.
 - Shows Google, Outlook or Apple calendars from an `ics` link, and tells you before an appointment.
+
+**How to use it**
+
+1. Pick a day in the month, then type a reminder such as "call mum tomorrow at 5 pm".
+2. Click an appointment to change or delete it.
+3. To see Google, Outlook or Apple, sign in with Google, or paste the calendar's `ics` link in Settings, Calendar.
+
+**How it works**
+
+The time is read out of your sentence on the PC, in Arabic and English. Linked calendars are fetched every 15 minutes. Reminders show at their time, and appointments also some minutes earlier (10, unless you change it). In the last 15 minutes before an appointment, the closed island counts down to it.
+
+**Internet:** Only for online calendars.
 
 > Changes go to Google Calendar only. Outlook and Apple are for reading.
 
@@ -205,6 +321,18 @@ Type a task, press Enter, tick it off.
 - Write a day in the task, such as "hand in the project Thursday", and it becomes the due date.
 - A star for what matters. With a Google account they show in Google Tasks on your phone.
 
+**How to use it**
+
+1. Type a task and press Enter. Add a day, such as "Thursday", for a due date.
+2. Tick it when it is done, or press the star if it matters.
+3. The buttons on top show today's, the important or all tasks.
+
+**How it works**
+
+The list is a small file on your PC. Each task carries the time of its last change, so when two PCs are linked, the newest change of each task wins and nothing is lost.
+
+**Internet:** Only with Google or Drive.
+
 <p><img src="img/en/todo.jpg" alt="To-do" width="88%"></p>
 
 <a id="f11"></a>
@@ -213,6 +341,18 @@ Saved while you type.
 
 - Headings, bold, bullets, tick boxes and pictures, with search, pins and colours.
 - With Drive, a `notes.txt` with all your notes can be read on the phone.
+
+**How to use it**
+
+1. Press New note and write.
+2. Use the row of buttons for headings, bold, bullets, tick boxes and pictures.
+3. Pin a note to keep it on top, or give it a colour.
+
+**How it works**
+
+Every change is saved a moment after you stop typing. Pictures are made smaller and kept inside the note itself, so they move with it to another PC. Arabic notes start from the right and English ones from the left by themselves.
+
+**Internet:** Only with Google or Drive.
 
 > That file is for reading: changes made on the phone do not come back.
 
@@ -225,26 +365,63 @@ Your words scroll under the camera while you record or present.
 - Paste, press play, and set the speed and size.
 - Pause or start over with one press.
 
+**How to use it**
+
+1. Paste your words and press Play.
+2. Set the speed and size while it rolls.
+3. Press Pause, or From the start, at any time.
+
+**How it works**
+
+The words roll at the top of the screen, just under a laptop's camera, so your eyes stay near the lens. The island is left out of screenshots and recordings while it rolls, so people do not see your words.
+
+**Internet:** not needed.
+
 <p><img src="img/en/prompter.jpg" alt="Teleprompter" width="88%"></p>
 
 <a id="f13"></a>
 ### 13. Widgets
 Small cards for what you look at all day.
 
-- Weather for five days, a focus timer with breaks, and a timer from 5 to 60 minutes.
+- Weather for five days, a focus timer with breaks, a stopwatch, and a timer from 5 to 60 minutes.
 - Free space, keep awake, and a countdown to an important day.
+
+**How to use it**
+
+1. Pick your city once for the weather.
+2. Press Start focus: 25 minutes of work, then a 5 minute break. Both can be changed in Settings, Recording and tools.
+3. Use the timer, the stopwatch, or the countdown to a day you are waiting for.
+
+**How it works**
+
+The weather is asked for every 20 minutes for the city you chose, never your real place. The timers use the PC's clock, so they stay right even if the PC was busy. While one runs, the closed island shows what is left. Keep awake asks Windows not to sleep or turn the screen off.
+
+**Internet:** Only for the weather (Open-Meteo).
 
 <p><img src="img/en/widgets.jpg" alt="Widgets" width="88%"></p>
 
 <a id="f14"></a>
 ### 14. Wallpapers
-One click and it is on your desktop.
+One click and it is on your desktop, or on the island.
 
-- 20 of our own, drawn on your PC at the size of your screen, without the internet.
-- 18 sections with over 110 subjects: nature, mosques and history, animals, football, anime, cars, heroes and more, or your own pictures.
+- 32 of our own, drawn on your PC at the size of your screen, without the internet.
+- 18 sections with over 140 subjects: nature, mosques and history, animals, football, anime, cars, 48 heroes and more, or your own pictures.
+- Pictures of 2560 pixels and wider come first, marked 2K or 4K.
 - A box that finds any wallpaper by name, in English or Arabic.
 - Changes every hour, day or week, on the lock screen too.
 - Moving `MP4` wallpapers that pause when a window covers them or on battery.
+
+**How to use it**
+
+1. Slide the row of sections with its arrows or the wheel, or type a name in the box.
+2. Rest the pointer on a picture: the upper part puts it on the desktop, the lower part on the island.
+3. In Settings, Windows wallpapers, choose how often it changes, the lock screen, or a film.
+
+**How it works**
+
+The section Our own is drawn by the program at the exact size of your screen. The others are fetched when you open them, first those of 2560 pixels and wider, marked 2K or 4K. Arabic words are translated first, because the pictures there have English names. A film is played by Windows on the graphics card in a small separate program between the wallpaper and the icons.
+
+**Internet:** For online pictures (Bing, Wallhaven).
 
 > A film takes about 130 MB of memory while it plays. The lock screen takes pictures only.
 
@@ -255,9 +432,22 @@ One click and it is on your desktop.
 ### 15. Capture and record
 Everything you do with the screen, in one row.
 
-- Capture an area or the whole screen. It is copied and saved.
+- Capture an area or the whole screen. It is copied and saved with every pixel of the screen.
 - Record at up to 120 frames a second, with the PC's sound, the microphone and your camera in a corner.
+- Pause and go on, see how much a minute takes, and choose where to save at the end.
 - Copy text off the screen, pick a colour, make a QR code.
+
+**How to use it**
+
+1. Press `Ctrl+PrtSc` and drag over the part you want. The picture is copied and saved.
+2. Press `Ctrl+Shift+R` to record. The closed island has buttons to pause and to finish, and then it asks where to save.
+3. Press `Ctrl+Shift+T` and drag over words to copy them, or use Pick colour and Make a QR code in the tab.
+
+**How it works**
+
+StillCue tries the ways your PC can record, once, and uses the fastest, on the graphics card where it can. The screen, the PC's sound and the microphone are recorded apart and put together at the end as an `MP4`; stretches between pauses become one film. The size of a minute is worked out from your screen, speed and quality, and after your first recording from what it really took. Screenshots are `PNG` with every pixel of the screen, nothing lost. Words are read by Windows' own text reader, so Arabic needs Windows' Arabic language pack. Pictures go to Pictures and films to Videos, or a folder you choose.
+
+**Internet:** not needed.
 
 > Protected films such as Netflix come out black. With a glass theme the island and dock stay out of captures.
 
@@ -272,6 +462,18 @@ Drop a file and pick a kind. All of it happens on your PC.
 - **Film and sound:** `MP4`, `WebM`, `GIF`, `MP3`, `WAV`, `M4A`, `OGG`, `FLAC`; makes films smaller; trims the start and end.
 - **Documents:** `PDF` to Word, pictures or text; merge and split; Word, Excel and PowerPoint to `PDF`; `CSV` to Excel and back.
 
+**How to use it**
+
+1. Open Capture and convert, and drop one or more files.
+2. Pick the kind under Turn into.
+3. The new file appears beside the old one. For a film, Cut a part has a start and an end.
+
+**How it works**
+
+FFmpeg handles film and sound, and Office, when it is installed, makes the best Word and PDF files. Without it, StillCue uses a simpler layout of its own. The new file always gets a free name, so nothing is written over. [Every kind it can turn into another](REFERENCE.md#files).
+
+**Internet:** not needed.
+
 > PowerPoint and old formats such as `doc` need Office installed. The original file is never touched.
 
 <p><img src="img/en/tools-convert.jpg" alt="Convert and trim files" width="88%"></p>
@@ -283,6 +485,18 @@ A place to leave files while you move between programs.
 - Drop files on the island, then drag them out into any folder, program or email.
 - Copy or move, pick several, right-click to open or convert. Kept after a restart.
 
+**How to use it**
+
+1. Drag files onto the island and let go.
+2. Go to the other program and drag them out of the island.
+3. Choose copy or move at the bottom of the tab.
+
+**How it works**
+
+The shelf keeps a copy of what you drop, unless you turn that off in Settings, so the file is still there if the original is deleted. Clear only empties the list and never deletes your files.
+
+**Internet:** not needed.
+
 <p><img src="img/en/shelf.jpg" alt="File shelf" width="88%"></p>
 
 <a id="f18"></a>
@@ -291,6 +505,18 @@ Processor, memory, graphics card, disk and network, and the programs behind them
 
 - Sort by memory or processor, and end a program that hangs.
 - Temperature, where the PC reports it.
+
+**How to use it**
+
+1. Open the tab to see the load of each part and the programs behind it.
+2. Sort by memory or processor.
+3. Press the X beside a program to end it, then say yes.
+
+**How it works**
+
+The numbers come from Windows and are only measured while you are looking. A program is first asked to close, and ended if it is still there after three seconds. Windows' own parts are protected and cannot be ended from here.
+
+**Internet:** not needed.
 
 > Fan speed is not shown, and many laptops do not tell the processor's heat without administrator rights.
 
@@ -303,7 +529,19 @@ How long you were at the PC, and in which programs and sites.
 - Today by the hour, the last 7 days and the average. It stops counting after 3 minutes away.
 - A daily limit for any program or site, with a reminder when it is used up.
 
-> Private browsing is not counted. The limit reminds; it does not block.
+**How to use it**
+
+1. Open the tab to see today and the last 7 days.
+2. Click a program or a site to give it a daily limit.
+3. Turn on site names in Settings, Tabs, if you want websites too.
+
+**How it works**
+
+StillCue counts the seconds of the program in front, and stops when nobody has touched the PC for 3 minutes. For websites it compares the window's title with the browser's history on your PC and keeps only the site's name, such as youtube.com. When a limit is reached it tells you, again every 10 minutes, and can minimise the program if you ask for that in Settings.
+
+**Internet:** not needed.
+
+> Private browsing is not counted. The limit reminds, and can minimise the program if you ask for that.
 
 <p><img src="img/en/screentime.jpg" alt="Screen time" width="88%"></p>
 
@@ -314,6 +552,18 @@ Everything you copied. Click an item to paste it where you were.
 - Search, filter and pin; the last 200 items, up to 1000.
 - Passwords copied from password managers are left out, and saving can be paused for an hour.
 - Pinned text can follow you to your other PCs.
+
+**How to use it**
+
+1. Allow it in the first window or in Settings, Clipboard and shelf.
+2. Copy as usual. Open the tab and click an item to paste it where you were.
+3. Pin what you use often. Press Pause for an hour before something private.
+
+**How it works**
+
+Windows tells StillCue when something is copied. Password managers mark what they copy as secret, and those items are skipped. You can also name programs to leave out. Everything stays in a file on your PC, and the oldest items go when the number you chose is reached. Pinned items stay.
+
+**Internet:** Only for pinned words on your other PCs.
 
 > Pinned pictures and files stay on the same PC.
 
@@ -327,6 +577,18 @@ Every program's notifications in one list.
 - Reply from the island. Where a notification has no reply box, it opens the chat and pastes your answer.
 - Clearing here clears them in Windows too, and a right-click mutes a program.
 
+**How to use it**
+
+1. Allow it in the first window or in Settings, Notifications.
+2. Click a notification to open its message, or press the arrow to reply.
+3. Right-click one to mute its program.
+
+**How it works**
+
+Windows has a service that lets a program read the notification list with your permission. Where Windows refuses it, StillCue reads the same list from Windows' own file without changing it. A reply is handed to the program that sent the message; where that program has no reply box, StillCue opens the chat and pastes your words, and you press Enter.
+
+**Internet:** not needed.
+
 > Where there is no reply box, look at the message before you press send.
 
 <p><img src="img/en/notifications.jpg" alt="Notifications" width="88%"></p>
@@ -338,6 +600,19 @@ What you change every day, in one place.
 - Volume and output, brightness for every screen, and screen warmth.
 - Wi-Fi, Bluetooth, hotspot, airplane mode, microphone, dark mode, night light and keep awake.
 - Performance: save power, balanced or best.
+- Casting, nearby sharing, projecting and accessibility open Windows' own pages.
+
+**How to use it**
+
+1. Click a tile to turn it on or off. The small arrow has more, such as the list of Wi-Fi networks.
+2. Drag the bars for volume and brightness.
+3. Choose the sound device or the power mode from their lists.
+
+**How it works**
+
+Each tile uses the same Windows controls as the system's own settings. A laptop's screen is dimmed through Windows, and outside screens through their cable, if the screen allows it. Eye comfort changes the colours of the graphics card and needs nothing installed. Casting, nearby sharing and accessibility open Windows' own pages.
+
+**Internet:** not needed.
 
 <p><img src="img/en/controls.jpg" alt="Quick controls" width="88%"></p>
 
@@ -346,7 +621,20 @@ What you change every day, in one place.
 Lock, sleep, screen off, restart, shut down and sign out.
 
 - Counts 5 seconds before shutting down; a second press cancels.
+- Hibernate can be added in Settings, Power.
 - Shut down, restart or sleep after 15 to 120 minutes, with a warning a minute before.
+
+**How to use it**
+
+1. Press a button. Shutting down and restarting count 5 seconds first.
+2. Press the same button again to cancel.
+3. Use Later to choose a number of minutes.
+
+**How it works**
+
+It asks Windows to shut down in the ordinary way, so every program can still ask about unsaved work. A planned shutdown warns you a minute before, and again at 30 and 10 seconds, and a click on the message cancels it.
+
+**Internet:** not needed.
 
 > It never forces programs shut, so unsaved work is asked about first.
 
@@ -364,6 +652,18 @@ Tells you about a strange program, or one that eats the processor.
 - Says why it is suspicious: a random name, an odd place, no signature, or hidden.
 - End it, open its folder, scan it with Windows Security, or say it is yours.
 
+**How to use it**
+
+1. Leave it on. It speaks only when it has a reason.
+2. Click the warning to see why, then end the program, open its folder or scan it.
+3. Press It is mine for a program you know, and it will not be mentioned again.
+
+**How it works**
+
+Every 20 seconds it looks at the running programs. It warns about a strange one only when two signs come together, such as a random name, an odd folder, no company signature, or a hidden place. It also tells you when a program takes more than a quarter of the processor for over two minutes.
+
+**Internet:** not needed.
+
 > It does not replace an antivirus. It tells you; it does not remove viruses.
 
 <p><img src="img/en/care.jpg" alt="PC guard" width="88%"></p>
@@ -374,6 +674,18 @@ Temporary files, your biggest files, and what starts with Windows.
 
 - Deletes only old temporary files, and empties the Recycle Bin after Windows asks you.
 - Your 40 biggest files, and a switch for each program that starts with Windows.
+
+**How to use it**
+
+1. Open PC care and choose Clean.
+2. Press Clean for the temporary files, or Empty for the Recycle Bin.
+3. Look at Big files, and turn off what you do not need in Startup.
+
+**How it works**
+
+Only files in your temporary folder that nobody touched for a day are removed, and files in use are left alone. Big files are looked for in Downloads, Desktop, Videos and Documents, from 200 MB up, and go to the Recycle Bin, so they can come back. The startup switches are the same ones as in Windows' Task Manager.
+
+**Internet:** not needed.
 
 <p><img src="img/en/care-clean.jpg" alt="Clean-up" width="49%">
 <img src="img/en/care-big.jpg" alt="Clean-up" width="49%">
@@ -386,14 +698,37 @@ Work, study, play and wind down. One press sets up the PC, another puts it back.
 - Each opens its programs and sets sound, brightness and performance.
 - It can also silence popups, start the focus timer and warm the screen.
 
+**How to use it**
+
+1. Open Settings, Modes, and choose the programs, sound, brightness and power of each mode.
+2. Press the mode in its tab. Press it again to go back.
+
+**How it works**
+
+Before a mode starts, StillCue writes down how the PC was: volume, brightness, power, messages and the rest. When the mode ends, whatever it changed goes back to that. Its programs open one after the other, so the PC does not stall, and they are not closed for you.
+
+**Internet:** not needed.
+
 <p><img src="img/en/modes.jpg" alt="Modes" width="88%"></p>
 
 <a id="f27"></a>
 ### 27. Prayer times
 A countdown to the next prayer, with an alert before it and at its time.
 
-- Worked out on your PC from your city, with five methods and the Hijri date.
+- Worked out on your PC from your city or village, with five methods and the Hijri date.
 - Use your own adhan file.
+
+**How to use it**
+
+1. Pick your city.
+2. Choose the method and how early to be told in Settings, Prayer times.
+3. Choose a sound file there if you want the adhan.
+
+**How it works**
+
+The times are worked out on your PC from the sun's position over your city, with the angles that each authority uses, so no website is asked. Your city or village is looked up online once. The Hijri date is calculated, and can be moved by a day to match your country.
+
+**Internet:** not needed.
 
 > No adhan sound comes with the program.
 
@@ -407,6 +742,17 @@ A countdown to the next prayer, with an alert before it and at its time.
 - Arabic and English, and it finds out which by itself.
 - Uses the AI you linked for a better translation.
 
+**How to use it**
+
+1. Press `Ctrl+Shift+Y` and drag over the words.
+2. Or type or paste them in the tab.
+
+**How it works**
+
+Windows' text reader turns the picture into words on your PC, and only those words are sent. The language is known from the letters: Arabic goes to English and everything else to Arabic. With an AI key linked, the translation comes from it, and it appears while it is written.
+
+**Internet:** Yes (your AI, or MyMemory).
+
 > Without an AI, the words go to MyMemory, a free service. Do not send it anything secret.
 
 <p><img src="img/en/translate.jpg" alt="Translate anything" width="88%"></p>
@@ -418,6 +764,19 @@ Scan the code, then send photos, files and words both ways.
 - No app on the phone, and no internet needed.
 - What arrives shows in the list, and words are copied at once.
 
+**How to use it**
+
+1. Open the tab, press Start, and point the phone's camera at the code.
+2. On the phone's page, choose photos and files, or write words.
+3. To send to the phone, drop a file on the tab. It shows on the phone's page.
+4. The first time, Windows may ask about the firewall. Allow StillCue on private networks, or the phone cannot open the page.
+
+**How it works**
+
+The PC becomes a small website that only your own network can reach. Its address holds a long random word that changes each time, so nobody can guess it. Files arrive in Downloads, in a folder named StillCue Phone, up to 8 GB each. The page closes by itself after 15 minutes without use.
+
+**Internet:** not needed.
+
 > Both must be on the same Wi-Fi. It is not encrypted, so use it on a network you trust.
 
 <p><img src="img/en/phone.jpg" alt="Phone link" width="49%">
@@ -428,6 +787,18 @@ Scan the code, then send photos, files and words both ways.
 `Ctrl+Shift+U`, speak, and it is typed in any program.
 
 - Arabic and English. Your voice never leaves the PC.
+
+**How to use it**
+
+1. Download the listening program once from Settings, Translation and voice.
+2. Click where you want to write and press `Ctrl+Shift+U`.
+3. Speak, up to 3 minutes, and press it again.
+
+**How it works**
+
+Your voice is recorded to a temporary file, and Whisper, a speech model that runs on your PC, turns it into words. The words are pasted where you were, and the clipboard gets back what it held. There are two models: a fast one (190 MB) and a more exact, slower one (574 MB).
+
+**Internet:** Once, to download the listening model.
 
 > Needs one download of about 200 MB. The words come when you finish, not one by one.
 
@@ -441,6 +812,18 @@ Opens after any screenshot.
 - Arrow, box, marker, pen, words and crop.
 - Hiding removes the data from the picture for good.
 
+**How to use it**
+
+1. Take a screenshot, and the drawing window opens.
+2. Choose a tool: arrow `A`, box `R`, marker `H`, pen `P`, words `T`, hide `B`, crop `C`.
+3. Copy the picture or save it.
+
+**How it works**
+
+The marks are drawn on a copy, so the first screenshot stays as it was. Hide replaces that part with large squares of mixed colour. The details under it are gone from the picture, not covered, so nobody can bring them back.
+
+**Internet:** not needed.
+
 <p><img src="img/en/draw.jpg" alt="Draw on pictures" width="88%"></p>
 
 <a id="f32"></a>
@@ -448,6 +831,18 @@ Opens after any screenshot.
 See yourself and check the microphone before a meeting.
 
 - Camera and microphone are on only while the window is open. Nothing is recorded.
+
+**How to use it**
+
+1. Open Capture and convert, and press Mirror.
+2. Speak, and watch the microphone's bar move.
+3. Close the window when you are ready.
+
+**How it works**
+
+The picture comes straight from the camera and the bar shows how loud the microphone is. Both are let go the moment the window closes, so your meeting program can use them. Nothing is written to the disk.
+
+**Internet:** not needed.
 
 > The person in this picture is drawn.
 
@@ -459,6 +854,17 @@ Your team's last and next match, and the score while it is played.
 
 - Pick your team once. The score shows on the closed island.
 
+**How to use it**
+
+1. Search for your team in the tab or in Settings, Matches and prices.
+2. Leave it. On match day the score shows on the closed island.
+
+**How it works**
+
+The list of matches is renewed every 6 hours. While your team plays, the score is asked for about every 90 seconds, and a message shows when a goal goes in and at full time. Only the team's number is sent.
+
+**Internet:** Yes (TheSportsDB).
+
 > The score may be a few minutes late; it comes from a free service.
 
 <p><img src="img/en/live.jpg" alt="Matches" width="88%"></p>
@@ -468,6 +874,17 @@ Your team's last and next match, and the score while it is played.
 Exchange rates and gold by the gram, renewed every hour, on the same tab as the matches.
 
 - Gold of 24, 21 and 18 carats; dollar, euro, riyal and others.
+
+**How to use it**
+
+1. Choose your own currency and the ones to show in Settings, Matches and prices.
+2. Open the Matches tab to see them.
+
+**How it works**
+
+The price of an ounce of gold is fetched, divided into grams and worked out for 24, 21 and 18 carats in your currency. Prices are kept for an hour. Without the internet you see the last ones.
+
+**Internet:** Yes (ExchangeRate-API, gold-api.com).
 
 > This is the world price. Shops and banks differ.
 
@@ -480,6 +897,17 @@ Tells you when a new version is out, and installs it with one press.
 - **Check for updates** is in Settings and in the menu beside the clock.
 - One press downloads the new version, checks that the file is whole, installs it and opens the program again.
 - It also looks by itself once a day. Your settings and lists stay.
+
+**How to use it**
+
+1. Press Check for updates in Settings, Updates, or in the menu beside the clock.
+2. Read what is new, then press Download and install.
+
+**How it works**
+
+Once a day it asks GitHub for the newest version number and sends nothing about you. The downloaded file is compared with the fingerprint (`SHA-256`) published beside it, and a file that does not match is refused. The installer then closes StillCue, replaces it and opens it again.
+
+**Internet:** Yes (GitHub).
 
 <p><img src="img/en/settings-update.jpg" alt="Updates from inside" width="88%"></p>
 
@@ -495,6 +923,18 @@ A mode starts on its own, and puts everything back when its time ends.
 - Between two hours, on the days you pick.
 - While a program is open.
 
+**How to use it**
+
+1. Open Settings, Modes, and choose a mode.
+2. Turn on a Wi-Fi network, two hours and their days, or a program.
+3. For a network or a program, join it or open it first, then pick it.
+
+**How it works**
+
+Every 5 seconds StillCue looks whether the reason is there. The mode starts once when the reason appears, and ends when it goes. If you turn the mode off yourself, it waits until the reason comes again.
+
+**Internet:** not needed.
+
 <p><img src="img/en/settings-modes.jpg" alt="Modes by themselves" width="88%"></p>
 
 <a id="f37"></a>
@@ -503,6 +943,17 @@ The first time you use the PC in the morning: your day on one page.
 
 - Weather, appointments, tasks and late ones, prayers, and your team's match.
 - Opens by itself once a day, or from its tab at any time.
+
+**How to use it**
+
+1. Use the PC in the morning, and the page opens by itself.
+2. Choose the hour your day starts, or turn off opening by itself, in Settings, My day.
+
+**How it works**
+
+It collects what StillCue already knows: weather, appointments, open and late tasks, prayers, your team's match and yesterday's screen time. It opens once a day, only when somebody is at the PC, and never over a film or a game.
+
+**Internet:** For the weather and online calendars.
 
 <p><img src="img/en/brief.jpg" alt="My day" width="49%">
 <img src="img/en/settings-brief.jpg" alt="My day" width="49%"></p>
@@ -513,6 +964,17 @@ Type a short word in any program and it becomes your address or a whole reply.
 
 - Takes today's date, the time, and several lines.
 - Works in Arabic and English.
+
+**How to use it**
+
+1. Open Settings, Text shortcuts, and add a short word and the long text.
+2. Type the short word in any program. A word made only of letters changes after a space; one with a digit or a sign, such as `adr1`, changes at once.
+
+**How it works**
+
+Windows tells StillCue which keys were pressed, and the last 40 letters are kept in memory to compare them with your short words. When one matches, it is deleted and the long text is typed in its place. Long or many-line texts are pasted, so a chat does not send each line by itself.
+
+**Internet:** not needed.
 
 > It looks at the last few letters you typed. They stay in memory and are never saved or sent.
 
@@ -526,6 +988,18 @@ Records you and the others in Zoom, Meet or any program, and writes it down.
 - A summary, decisions and your tasks, added to your list with one press.
 - The sound is deleted afterwards unless you keep it.
 
+**How to use it**
+
+1. Open the Meetings tab and press Record a meeting.
+2. Press Stop and write it when it ends, and carry on with your work.
+3. Read the conversation, then add the tasks to your list or save it as a file.
+
+**How it works**
+
+Your microphone and the PC's sound are recorded apart, which is how your words and theirs are told apart. What the microphone hears from the speakers is not written twice. Whisper writes the words on your PC. Only the written words go to your AI for the summary. A meeting can last up to 5 hours, and one that was cut off by a restart is kept.
+
+**Internet:** Only for the summary (your AI).
+
 > The summary needs an AI key; without one, copy the words into any assistant. Tell people before you record them.
 
 <p><img src="img/en/speech.jpg" alt="Meetings" width="49%">
@@ -538,6 +1012,18 @@ The words of any film, written under it.
 - In the same language, translated to Arabic or English, or both.
 - Gives a film with the words on it, or an `SRT` file.
 
+**How to use it**
+
+1. Open the Meetings tab, then Captions, and drop a film.
+2. Choose the same language, Arabic, English or two lines.
+3. Choose a film with the words on it, or only an `SRT` file.
+
+**How it works**
+
+FFmpeg takes the sound out of the film, and Whisper finds the words and the time of each sentence. Long sentences are cut into lines of about 42 letters, two at most. The words are then drawn into a copy of the film. It takes from a third of the film's length to its whole length.
+
+**Internet:** Only for a translation.
+
 > Dialects come out less exact than formal speech, so read it before you publish.
 
 <p><img src="img/en/speech-captions.jpg" alt="Captions" width="88%"></p>
@@ -548,6 +1034,18 @@ All your settings and lists in one file, back with one press.
 
 - Settings, modes, shortcuts, tasks, notes and meetings.
 - A list of your programs too, which it can install on the new PC.
+
+**How to use it**
+
+1. On the old PC: Settings, Move to a new PC, and save the file.
+2. On the new PC: install StillCue and choose I have a file from my old PC.
+3. If you want, let it install your programs too.
+
+**How it works**
+
+It is a `ZIP` file with your settings and lists. Bringing it in replaces the settings and joins the lists, so tasks that are already on the new PC stay. The programs are installed by Windows' own installer, winget, in a window that you see and can stop.
+
+**Internet:** Only to install your programs again.
 
 > AI keys, the Google account and the clipboard are left out. The file is not encrypted: keep it private.
 
@@ -564,6 +1062,17 @@ Type a word, such as brightness or theme, and the results show while you type.
 - A click opens the page and lights up the line.
 - Understands Arabic and English, and words that mean the same. `Ctrl+F` goes to it.
 
+**How to use it**
+
+1. Open Settings and start typing, or press `Ctrl+F`.
+2. Click a result, and its page opens with the line lit up.
+
+**How it works**
+
+The program carries a list of every line in Settings in both languages, so the search is instant and opens no page. It knows words that mean the same, such as theme, colour and look, and ignores Arabic vowel marks and the forms of alef.
+
+**Internet:** not needed.
+
 <p><img src="img/en/settings-search.jpg" alt="Search in Settings" width="88%"></p>
 
 <a id="f43"></a>
@@ -573,6 +1082,18 @@ The clock, the weather, your tasks, the next prayer and today's appointments, on
 - They stay behind the windows, and in sight after `Win+D`.
 - Drag a card anywhere and it remembers the place. Tick a task right on it.
 - Right-click to take one away.
+
+**How to use it**
+
+1. Turn cards on in Settings, Desktop cards.
+2. Drag each one where you want it.
+3. Tick a task on its card, or right-click a card to take it away.
+
+**How it works**
+
+Each card is a small window kept just above the desktop and behind every other window. Its place is saved for you, and Put them back in place returns all of them to the side of the main screen.
+
+**Internet:** For the weather and online calendars.
 
 > Off until you turn a card on in Settings, Desktop cards.
 
@@ -585,6 +1106,18 @@ The phone link's page shows your to-do list: tick a task, or write a new one.
 - The day is read from the words, as in "call the bank tomorrow".
 - It can stay open with the same address, to keep on the phone's home screen.
 
+**How to use it**
+
+1. Turn on Tasks on the phone in Settings, Phone link.
+2. Scan the code, then tick tasks or write a new one on the phone.
+3. For everyday use, turn on Keep the page open, and add it to the phone's home screen.
+
+**How it works**
+
+It is the same page as the phone link, with your list on it. The phone shows open tasks, the pressing ones first, and what was finished in the last day. What you change there is changed on the PC at once. With Keep the page open, the address stays the same, and New address shuts out any phone that had the old one.
+
+**Internet:** not needed.
+
 > Phone and PC must be on the same Wi-Fi, with the PC on. It is not encrypted, so use it at home.
 
 <p><img src="img/en/phone-page.jpg" alt="Your tasks on the phone" width="88%"></p>
@@ -595,6 +1128,18 @@ One button for tasks, calendar and notes.
 
 - The first time, it walks you through Google's own setup, picks up the file as soon as it is downloaded, and goes on to the sign-in.
 - Your password is typed on Google's page. StillCue only sees the Drive files it made.
+
+**How to use it**
+
+1. Open Settings, Google account and Drive, and follow the guided steps once.
+2. Sign in on Google's own page in your browser.
+3. Choose what to link: tasks, calendar and notes.
+
+**How it works**
+
+Google asks for an identity file that you make in your own Google account, and StillCue picks it up from Downloads. The browser then hands the program a key, not your password, and Windows encrypts it. Lists are matched every 5 minutes and a few seconds after you change something. Signing out tells Google to cancel the key.
+
+**Internet:** Yes (Google).
 
 > The setup takes about five minutes, once. It has not been tried with a real account yet.
 
@@ -612,6 +1157,18 @@ Connect your headphones or phone, and the island tells you how much charge is le
 - A word at 20% and again at 10%.
 - Choose where it shows, and for which devices.
 
+**How to use it**
+
+1. Connect the device by Bluetooth, or a phone by cable.
+2. Unlock an iPhone on a cable, or it will not answer.
+3. Choose where the number shows in Settings, Device batteries.
+
+**How it works**
+
+Many devices tell Windows how full their battery is, and StillCue reads that number the moment something connects, and every 20 seconds after that. A phone on a cable is asked directly. You are told once at 20% and once at 10%.
+
+**Internet:** not needed.
+
 > The number comes from Windows. Some headphones do not send theirs; those show only their name.
 
 <p><img src="img/en/closed-gear.jpg" alt="Headphone and phone battery" width="60%">
@@ -627,6 +1184,18 @@ Type or say: volume 30, open Spotify and remind me at 6. It is all done, one aft
 - Sound, brightness, Wi-Fi, Bluetooth, programs, timers, tasks, reminders, dark mode, power and windows.
 - Arabic and English, worked out on your PC.
 
+**How to use it**
+
+1. Press `Alt+Space` and type the order, in one line, with "and" between its parts.
+2. Read what it understood under the box, and press Enter.
+3. To say it, press `Ctrl+Alt+K`, speak, and press it again.
+
+**How it works**
+
+The line is cut into steps, and each step is matched to one of the things StillCue can do. That happens on your PC, without an AI. A program's name is found even when you write it in Arabic letters. Nothing on the list deletes, sends or buys anything, and shutting down always counts down first. [Every order](REFERENCE.md#orders).
+
+**Internet:** Only if you ask the AI to help.
+
 > Speaking needs the listening model, one download of about 200 MB. With an AI key linked, harder sentences work too.
 
 <p><img src="img/en/search-order.jpg" alt="One order for many things" width="49%">
@@ -640,6 +1209,18 @@ When my headphones connect, play music. When the battery is below 20, lower the 
 - Starts from a device, the charger, the battery, a program, a Wi-Fi network, an hour, or a while away from the PC.
 - Try a rule with one press, or pause it without deleting it.
 
+**How to use it**
+
+1. Open Settings, Rules.
+2. Write one, such as "when the headphones connect, play music", or press a ready one.
+3. Press Try, then leave it on, or pause it.
+
+**How it works**
+
+Every few seconds StillCue checks what your rules wait for. A rule answers a change, not the way things already are, so nothing happens only because the program has just started. The same rule waits at least 10 seconds before it can run again. [Everything a rule can wait for and do](REFERENCE.md#rules).
+
+**Internet:** not needed.
+
 > Off until you turn it on.
 
 <p><img src="img/en/settings-rules.jpg" alt="Rules: when this, do that" width="88%"></p>
@@ -650,6 +1231,18 @@ One box for programs, files, tasks, notes, appointments, meetings, copied words 
 
 - Reads Word, Excel, PowerPoint, PDF and text files, and shows the line.
 - Buttons above the results narrow them down.
+
+**How to use it**
+
+1. Press `Alt+Space` and type a word.
+2. Press Inside files above the results to see only those.
+3. Turn that search on in Settings, Search, the first time.
+
+**How it works**
+
+A small separate program at the lowest priority reads your documents and keeps their words in an index on your PC, newest first, up to 30,000 files of 25 MB each. Files that OneDrive has not downloaded are skipped. Turning it off deletes the index.
+
+**Internet:** not needed.
 
 > The search inside files is off until you turn it on. Its index stays on your PC.
 
@@ -663,6 +1256,18 @@ Arrange your windows once and keep that under a name. One press brings every pro
 - Or set what is open side by side: halves, one big, thirds, quarters.
 - One button puts them back as they were.
 
+**How to use it**
+
+1. Arrange your windows, open the tab, type a name and press Keep.
+2. Press the name to bring everything back.
+3. Or press halves, one big, thirds or quarters for what is open now.
+
+**How it works**
+
+The place of each window is kept as a share of its screen, not in pixels, so it also fits a screen of another size. Programs that are closed are opened, and each window is put in its place as it appears. The places from before are kept, so one press undoes it.
+
+**Internet:** not needed.
+
 > Off until you turn it on.
 
 <p><img src="img/en/layouts.jpg" alt="Window layouts" width="49%">
@@ -674,6 +1279,17 @@ A notification with a code gets a button with that code. One press copies it.
 
 - Tells a code from a price or a card number.
 - The code is kept out of the clipboard history, ours and Windows'.
+
+**How to use it**
+
+1. Allow notifications.
+2. When a code arrives, press the button with the number on it, then paste.
+
+**How it works**
+
+The words of the notification are read on your PC. A number counts as a code only when it has the right length and words such as code, verify or رمز are near it. Prices, card endings and order numbers are left out. The code is copied with Windows' sign for "keep this out of the history".
+
+**Internet:** not needed.
 
 > For notifications that reach the PC, and only if you let StillCue read them.
 
@@ -687,6 +1303,18 @@ Choose a file in any folder and press `Ctrl+Space` to see it without opening it.
 - Move with the arrow keys and the look follows. `Esc` closes it.
 - The shortcut only works inside a folder, so other programs keep theirs.
 
+**How to use it**
+
+1. Click a file once in a folder and press `Ctrl+Space`.
+2. Move to the next file with the arrow keys.
+3. Press `Esc` or the shortcut again to close it.
+
+**How it works**
+
+StillCue asks File Explorer which file is chosen and shows it in a window that never takes the keyboard, so the arrows still move in the folder. Word, Excel and PowerPoint files are read without Office. A PDF shows its first 30 pages.
+
+**Internet:** not needed.
+
 > Off until you turn it on.
 
 <p><img src="img/en/peek-sunset.jpg" alt="Quick look" width="49%">
@@ -699,6 +1327,18 @@ Pick the colours, see them on the island at once, and send the theme to a friend
 - Colours out of any picture, or a surprise.
 - Words stay readable whatever you pick.
 
+**How to use it**
+
+1. Open Settings, Make a theme.
+2. Pick the colours, take them from a picture, or press surprise.
+3. Give it a name and save it, or copy its code for a friend.
+
+**How it works**
+
+A theme is five colours and a name. StillCue measures the contrast between the words and their background, and moves a colour just far enough to be read. The code begins with `SC1-` and carries a check, so a letter lost on the way is noticed.
+
+**Internet:** not needed.
+
 > Off until you turn it on.
 
 <p><img src="img/en/settings-studio.jpg" alt="Make your own theme" width="88%"></p>
@@ -708,6 +1348,20 @@ Pick the colours, see them on the island at once, and send the theme to a friend
 29 extras on one page. What you turn off leaves the island and Settings and stops working, until you want it back.
 
 - Show all of them, the new ones, those that are on, or those that are off.
+- What you turn on shows itself at once, and the tab Your features holds everything that is on, ready to press.
 - A new install starts with the basics that fit your use. An update leaves what you had on as it was.
 
-<p><img src="img/en/settings-extras.jpg" alt="A switch for everything" width="88%"></p>
+**How to use it**
+
+1. Open Settings, Extras.
+2. Use each feature's switch, or the buttons on top to see only what is on or off.
+
+**How it works**
+
+A switch does more than hide a feature: it stops its work, takes its tab off the island and its pages out of Settings. Only the parts that changed are made again, so a switch answers at once. Your lists and choices are kept for when you turn it on again.
+
+**Internet:** not needed.
+
+<p><img src="img/en/settings-extras.jpg" alt="A switch for everything" width="49%">
+<img src="img/en/mine.jpg" alt="A switch for everything" width="49%">
+<img src="img/en/settings-tabs-more.jpg" alt="A switch for everything" width="49%"></p>

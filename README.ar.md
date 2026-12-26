@@ -8,23 +8,23 @@
 
 <p align="center"><a href="https://github.com/pikachu8240/StillCue/releases/latest/download/StillCue_Setup.exe"><img src="docs/img/get-ar.png" height="52" alt="حمل لويندوز"></a></p>
 
-<p align="center"><a href="docs/FEATURES.ar.md">كل الميزات</a> · <a href="docs/THEMES.ar.md">الثيمات</a> · <a href="docs/SETTINGS.ar.md">الإعدادات</a> · <a href="docs/ABOUT.ar.md">البرنامج من جوه</a> · <a href="CHANGELOG.md">الجديد</a></p>
+<p align="center"><a href="docs/FEATURES.ar.md">كل الميزات</a> · <a href="docs/THEMES.ar.md">الثيمات</a> · <a href="docs/SETTINGS.ar.md">الإعدادات</a> · <a href="docs/REFERENCE.ar.md">المرجع</a> · <a href="docs/ABOUT.ar.md">البرنامج من جوه</a> · <a href="CHANGELOG.md">الجديد</a></p>
 
 <p align="center"><img src="docs/img/film-ar.webp" width="900" alt="ستيل كيو وهو شغال"><br><sub>جولة دقيقة، بمحتوى متألف. <a href="https://github.com/pikachu8240/StillCue/raw/main/docs/film-ar.mp4">حملها فيديو</a></sub></p>
 
 ## إيه ده؟
-ستيل كيو بيحط جزيرة صغيرة فوق شاشة الويندوز، وبار تحت. الجزيرة بتعرض أهم حاجة دلوقتي: الأغنية، أو الصلاة الجاية، أو ماتش، أو مؤقت. حط الماوس عليها تفتح على 27 تاب فيهم أدوات كل يوم، فتستغنى عن برامج صغيرة كتير.
+ستيل كيو بيحط جزيرة صغيرة فوق شاشة الويندوز، وبار تحت. الجزيرة بتعرض أهم حاجة دلوقتي: الأغنية، أو الصلاة الجاية، أو ماتش، أو مؤقت. حط الماوس عليها تفتح على 28 تاب فيهم أدوات كل يوم، فتستغنى عن برامج صغيرة كتير.
 
 | | |
 |---|---|
 | **54 ميزة** | موسيقى وبحث وذكاء اصطناعي وحافظة وملاحظات وتسجيل وتحويل ملفات ومواقيت صلاة وكابشن [وغيرهم](docs/FEATURES.ar.md) |
-| **45 ثيم** | زجاج وغامق وفاتح وملون، أو [ألوانك أنت](docs/THEMES.ar.md). والكلام مقروء في كلهم |
+| **77 ثيم** | زجاج وغامق وفاتح وملون، أو [ألوانك أنت](docs/THEMES.ar.md). والكلام مقروء في كلهم |
 | **لغتين** | عربي وإنجليزي، وتقدر تخلي الجزيرة بلغة والإعدادات بلغة |
 | **خفيف** | حوالي 30 ميجا من الذاكرة وهو ساكت |
 | **خاص** | من غير حساب ولا تتبع. والصوت بيتكتب على جهازك |
 
 ## التسطيب
-1. [حمل `StillCue_Setup.exe`](https://github.com/pikachu8240/StillCue/releases/latest/download/StillCue_Setup.exe) (87 ميجا) وافتحه. ويندوز 10 أو 11، نسخة 64-bit، من غير صلاحيات مدير.
+1. [حمل `StillCue_Setup.exe`](https://github.com/pikachu8240/StillCue/releases/latest/download/StillCue_Setup.exe) (81 ميجا) وافتحه. ويندوز 10 أو 11، نسخة 64-bit، من غير صلاحيات مدير.
 2. لو الويندوز ظهر شاشة زرقا، اضغط **More info** وبعدها **Run anyway**. [بتظهر ليه](#blue).
 3. اختار الشكل واللغة، واللي ستيل كيو يقدر يقراه. كل حاجة بيسأل عليها ممكن تفضل مقفولة.
 
@@ -49,7 +49,7 @@
 - **البرنامج نفسه:** [البحث في الإعدادات](docs/FEATURES.ar.md#f42)، [كروت سطح المكتب](docs/FEATURES.ar.md#f43)، [المهام على الموبايل](docs/FEATURES.ar.md#f44)، [الدخول بحساب جوجل](docs/FEATURES.ar.md#f45)
 - **جديد في 1.3:** [بطارية السماعة والموبايل](docs/FEATURES.ar.md#f46)، [أمر واحد يعمل كل حاجة](docs/FEATURES.ar.md#f47)، [قواعد: لما كذا اعمل كذا](docs/FEATURES.ar.md#f48)، [البحث في كل حاجة](docs/FEATURES.ar.md#f49)، [ترتيب الشبابيك](docs/FEATURES.ar.md#f50)، [نسخ كود التأكيد](docs/FEATURES.ar.md#f51)، [النظرة السريعة](docs/FEATURES.ar.md#f52)، [اعمل ثيم بنفسك](docs/FEATURES.ar.md#f53)، [مفتاح لكل ميزة](docs/FEATURES.ar.md#f54)
 
-## 45 ثيم
+## 77 ثيم
 <p align="center"><a href="docs/THEMES.ar.md"><img src="docs/img/themes.jpg" alt="12 ثيم منهم"></a></p>
 
 والبار بيمشي مع الثيم، ملزوق في الحافة أو عايم:
@@ -126,6 +126,6 @@
 ## الخصوصية والرخصة
 [إيه اللي بيخرج من الجهاز، ميزة بميزة](docs/PRIVACY.ar.md). الكود خاص، والريبو ده فيه التحميل والشرح.
 
-© 2026 Ahmed Hallawa. الاستخدام مجاني، والتفاصيل في [LICENSE](LICENSE). والأجزاء اللي من ناس تانية في [NOTICES](NOTICES.txt).
+عمله [Ahmed Hallawa](https://www.linkedin.com/in/ahmedhallawa82). © 2026، كل الحقوق محفوظة. الاستخدام مجاني، والتفاصيل في [LICENSE](LICENSE). والأجزاء اللي من ناس تانية في [NOTICES](NOTICES.txt).
 
 </div>

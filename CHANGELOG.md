@@ -22,6 +22,25 @@ Second build, after more than an hour of real use on a laptop:
 - **Themes reach everything after the screen has slept**: the dock held on to a screen that Windows had taken away, and later changes stopped there.
 - A message that arrives while the translation page is open is no longer an error.
 - **The program file is `StillCue.exe` now**, with its name, maker, version and icon in its details. Windows showed the first name and could keep an old icon. An update changes it by itself.
+- **A feature you turn on shows itself**: the island opens on its page, or says how to use it. Each one has a line with its place and shortcut on the Extras page, and a button that takes you there.
+- **A new tab, Your features**: everything that is on, in one place, ready to press; what is off is under it and turns on from there too.
+- **The Music page follows programs that tell Windows little**, Anghami among them: the song, its singer, cover, time and words show, and play, pause, next and back work. A song shows on the closed island too, with a button to pause it and its words as they are sung.
+- **Recording can pause and go on**, says how much a minute takes at each quality and speed, and asks where to save when it ends. It is safe on the disk before the question, so closing it loses nothing.
+- **Wallpapers**: the row of sections slides, with arrows. 32 more heroes, pictures of 2560 pixels and wider wherever there are any, marked 2K or 4K, and each can go on the desktop or on the island.
+- **A design for the island itself**: 32 of our own, or any picture, on the closed island too, with its own dimming.
+- **32 more themes**, in two new families, Well known and Egypt, and more heroes and light ones: 77 ready ones in all.
+- **Groups of tabs are yours**: how many, up to eight, their names, icons, order and what is in each. **Uses are yours too**: name one, pick its tabs and features, and one press turns exactly those on.
+- **Any city, town, village or province in the world** is found, in Arabic or English, also when it is spelled another way.
+- **The battery's number beside its icon** on the dock, with a switch. A phone, headphones or the charger show within a second or two of being connected.
+- **Windows' own taskbar stays away** when a program calls it back: it is put away as it appears.
+- **Settings keep to one language** when the island speaks the other: rules, modes and the new pages took a few words from the island.
+- **One icon for programs that run from a folder of their version** (Anghami, Discord): the dock showed the pin and the open window apart.
+- **"Keep awake" typed as an order in Arabic («امنع السكون») put the PC to sleep** instead. It keeps it awake now, and every order in the guide is tried by a test.
+- **Permissions** are in two clear groups, with how many are allowed on top.
+- **The question box in the AI page has a switch** (Settings, AI). Off, the page holds only your assistants, larger. It starts off, and turns on by itself once you add a key.
+- **The Music page shows what you want of it**: volume and the mixer, your own songs, and the lyrics each have a switch, and what is off leaves the page.
+- **Licences and components** is a clear list now: what each part does here, its licence and its page.
+- **The first name is gone everywhere**: the folder of saved data is `%LOCALAPPDATA%\StillCue` now, and an update moves it with everything in it. Screen time shows StillCue once, with the hours it had under the older name. The files in Drive and the list in Google Tasks get the present name too.
 - **No icon on the taskbar while it runs**, neither on the dock nor on Windows' own. Settings, Taskbar brings it back.
 - **Starts with Windows again** when something has taken it off the list. It only remembered that it had been put there.
 - Settings stay where they were scrolled when a switch, a theme or a colour changes.
@@ -43,6 +62,7 @@ The numbers begin again here: 1.2.1 is newer than 1.4.
 - **Desktop cards**: the clock, the weather, your tasks, the next prayer and today's appointments on the desktop, behind the windows. Drag them, tick a task, right-click to take one away.
 - **Your tasks on the phone**: the phone's page now shows them; tick them or write new ones. It can stay open with the same address, to keep on the phone's home screen.
 - **Google sign-in, guided**: the button walks through the one-time setup, picks up Google's file by itself as soon as it is downloaded, and goes straight on to the sign-in.
+- The first message, "move the mouse to the island to open it", kept the island shut while it showed. The island opens now.
 - Sample cards of the gradient and hero themes were blank in Settings; they show now.
 - Building the same version again reaches the copies of its earlier build through Updates.
 - The version number left the top of the window; it is in Settings > Updates.

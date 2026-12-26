@@ -1,7 +1,7 @@
-[Home](../README.md) · [Features](FEATURES.md) · **Themes** · [Settings](SETTINGS.md) · [Inside StillCue](ABOUT.md) · [Privacy](PRIVACY.md) · [العربية](THEMES.ar.md)
+[Home](../README.md) · [Features](FEATURES.md) · **Themes** · [Settings](SETTINGS.md) · [Reference](REFERENCE.md) · [Inside StillCue](ABOUT.md) · [Privacy](PRIVACY.md) · [العربية](THEMES.ar.md)
 
 # Themes
-45 ready themes. One click in Settings, Appearance, and the island and the dock change together.
+77 ready themes. One click in Settings, Appearance, and the island and the dock change together.
 
 - **Your own colours:** pick the background, the text and the accent.
 - **From the wallpaper:** StillCue takes its colours from your Windows wallpaper.
@@ -40,10 +40,30 @@
 <table>
 <tr><td width="33%" align="center"><img src="img/themes/iron.jpg" alt="Iron"><br>Iron</td><td width="33%" align="center"><img src="img/themes/spider.jpg" alt="Spider"><br>Spider</td><td width="33%" align="center"><img src="img/themes/thunder.jpg" alt="Thunder"><br>Thunder</td></tr>
 <tr><td width="33%" align="center"><img src="img/themes/bat.jpg" alt="Night hero"><br>Night hero</td><td width="33%" align="center"><img src="img/themes/gamma.jpg" alt="Gamma"><br>Gamma</td><td width="33%" align="center"><img src="img/themes/shield.jpg" alt="Shield"><br>Shield</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/claws.jpg" alt="Claws"><br>Claws</td><td width="33%" align="center"><img src="img/themes/merc.jpg" alt="Red ninja"><br>Red ninja</td><td width="33%" align="center"><img src="img/themes/panther.jpg" alt="Panther"><br>Panther</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/sorcerer.jpg" alt="Sorcerer"><br>Sorcerer</td><td width="33%" align="center"><img src="img/themes/flash.jpg" alt="Speed"><br>Speed</td><td width="33%" align="center"><img src="img/themes/sky-hero.jpg" alt="Sky hero"><br>Sky hero</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/king-sea.jpg" alt="Sea king"><br>Sea king</td><td width="33%" align="center"><img src="img/themes/trickster.jpg" alt="Trickster"><br>Trickster</td><td width="33%" align="center"><img src="img/themes/ring.jpg" alt="Green ring"><br>Green ring</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/warrior.jpg" alt="Warrior"><br>Warrior</td></tr>
 </table>
 
 ## Light
 <table>
 <tr><td width="33%" align="center"><img src="img/themes/light.jpg" alt="Light"><br>Light</td><td width="33%" align="center"><img src="img/themes/cream.jpg" alt="Cream"><br>Cream</td><td width="33%" align="center"><img src="img/themes/mint.jpg" alt="Mint"><br>Mint</td></tr>
 <tr><td width="33%" align="center"><img src="img/themes/sky.jpg" alt="Sky"><br>Sky</td><td width="33%" align="center"><img src="img/themes/blossom.jpg" alt="Blossom"><br>Blossom</td><td width="33%" align="center"><img src="img/themes/lilac.jpg" alt="Lilac"><br>Lilac</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/paper.jpg" alt="Paper"><br>Paper</td><td width="33%" align="center"><img src="img/themes/peach.jpg" alt="Peach"><br>Peach</td><td width="33%" align="center"><img src="img/themes/lemon.jpg" alt="Lemon"><br>Lemon</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/ice.jpg" alt="Ice"><br>Ice</td></tr>
+</table>
+
+## Well known
+<table>
+<tr><td width="33%" align="center"><img src="img/themes/dracula.jpg" alt="Dracula"><br>Dracula</td><td width="33%" align="center"><img src="img/themes/nord.jpg" alt="Nord"><br>Nord</td><td width="33%" align="center"><img src="img/themes/gruvbox.jpg" alt="Gruvbox"><br>Gruvbox</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/mocha.jpg" alt="Catppuccin"><br>Catppuccin</td><td width="33%" align="center"><img src="img/themes/tokyo.jpg" alt="Tokyo Night"><br>Tokyo Night</td><td width="33%" align="center"><img src="img/themes/pine.jpg" alt="Rosé Pine"><br>Rosé Pine</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/solar.jpg" alt="Solarized"><br>Solarized</td><td width="33%" align="center"><img src="img/themes/ever.jpg" alt="Everforest"><br>Everforest</td><td width="33%" align="center"><img src="img/themes/onedark.jpg" alt="One Dark"><br>One Dark</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/kanagawa.jpg" alt="Kanagawa"><br>Kanagawa</td><td width="33%" align="center"><img src="img/themes/monokai.jpg" alt="Monokai"><br>Monokai</td><td width="33%" align="center"><img src="img/themes/synth.jpg" alt="Synthwave"><br>Synthwave</td></tr>
+</table>
+
+## Egypt
+<table>
+<tr><td width="33%" align="center"><img src="img/themes/giza.jpg" alt="Pyramids"><br>Pyramids</td><td width="33%" align="center"><img src="img/themes/redsea.jpg" alt="Red Sea"><br>Red Sea</td><td width="33%" align="center"><img src="img/themes/khan.jpg" alt="Khan el-Khalili"><br>Khan el-Khalili</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/siwa.jpg" alt="Siwa"><br>Siwa</td><td width="33%" align="center"><img src="img/themes/corniche.jpg" alt="Corniche at night"><br>Corniche at night</td><td width="33%" align="center"><img src="img/themes/papyrus.jpg" alt="Papyrus"><br>Papyrus</td></tr>
 </table>

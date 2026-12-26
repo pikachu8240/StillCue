@@ -6,23 +6,23 @@
 
 <p align="center"><a href="https://github.com/pikachu8240/StillCue/releases/latest/download/StillCue_Setup.exe"><img src="docs/img/get-en.png" height="52" alt="Download for Windows"></a></p>
 
-<p align="center"><a href="docs/FEATURES.md">All features</a> · <a href="docs/THEMES.md">Themes</a> · <a href="docs/SETTINGS.md">Settings</a> · <a href="docs/ABOUT.md">Inside StillCue</a> · <a href="CHANGELOG.md">What is new</a></p>
+<p align="center"><a href="docs/FEATURES.md">All features</a> · <a href="docs/THEMES.md">Themes</a> · <a href="docs/SETTINGS.md">Settings</a> · <a href="docs/REFERENCE.md">Reference</a> · <a href="docs/ABOUT.md">Inside StillCue</a> · <a href="CHANGELOG.md">What is new</a></p>
 
 <p align="center"><img src="docs/img/film-en.webp" width="900" alt="StillCue at work"><br><sub>A one-minute tour, with made-up content. <a href="https://github.com/pikachu8240/StillCue/raw/main/docs/film-en.mp4">Download it as a video</a></sub></p>
 
 ## What is it?
-StillCue puts a small living island at the top of your Windows screen, and a dock at the bottom. The island shows what matters now: the song, the next prayer, a match, a timer. Rest the pointer on it and it opens into 27 tabs of everyday tools, so you need fewer small programs.
+StillCue puts a small living island at the top of your Windows screen, and a dock at the bottom. The island shows what matters now: the song, the next prayer, a match, a timer. Rest the pointer on it and it opens into 28 tabs of everyday tools, so you need fewer small programs.
 
 | | |
 |---|---|
 | **54 features** | Music, search, AI, clipboard, notes, recording, file conversion, prayer times, captions and [more](docs/FEATURES.md) |
-| **45 themes** | Glass, dark, light and colourful, or [your own colours](docs/THEMES.md). Words stay readable on every one |
+| **77 themes** | Glass, dark, light and colourful, or [your own colours](docs/THEMES.md). Words stay readable on every one |
 | **2 languages** | Arabic and English, chosen separately for the island and the settings |
 | **Light** | About 30 MB of memory at rest |
 | **Private** | No account, no tracking. Speech is written down on your own PC |
 
 ## Install
-1. [Download `StillCue_Setup.exe`](https://github.com/pikachu8240/StillCue/releases/latest/download/StillCue_Setup.exe) (87 MB) and open it. Windows 10 or 11, 64-bit, no administrator rights.
+1. [Download `StillCue_Setup.exe`](https://github.com/pikachu8240/StillCue/releases/latest/download/StillCue_Setup.exe) (81 MB) and open it. Windows 10 or 11, 64-bit, no administrator rights.
 2. If Windows shows a blue window, choose **More info**, then **Run anyway**. [Why it appears](#blue).
 3. Pick a look and a language, and what StillCue may read. Everything it asks for can stay off.
 
@@ -47,7 +47,7 @@ Then rest the pointer on the island at the top of the screen.
 - **The program itself:** [Search in Settings](docs/FEATURES.md#f42), [Desktop cards](docs/FEATURES.md#f43), [Your tasks on the phone](docs/FEATURES.md#f44), [Google sign-in](docs/FEATURES.md#f45)
 - **New in 1.3:** [Headphone and phone battery](docs/FEATURES.md#f46), [One order for many things](docs/FEATURES.md#f47), [Rules: when this, do that](docs/FEATURES.md#f48), [Search everything](docs/FEATURES.md#f49), [Window layouts](docs/FEATURES.md#f50), [Copy a sign-in code](docs/FEATURES.md#f51), [Quick look](docs/FEATURES.md#f52), [Make your own theme](docs/FEATURES.md#f53), [A switch for everything](docs/FEATURES.md#f54)
 
-## 45 themes
+## 77 themes
 <p align="center"><a href="docs/THEMES.md"><img src="docs/img/themes.jpg" alt="Twelve of the themes"></a></p>
 
 The dock follows the theme too, attached to the edge or floating:
@@ -124,4 +124,4 @@ Something wrong, or an idea? [Open an issue](https://github.com/pikachu8240/Stil
 ## Privacy and licence
 [What leaves the PC, feature by feature](docs/PRIVACY.md). The source code is private; this repository holds the downloads and the guide.
 
-© 2026 Ahmed Hallawa. Free to use; see [LICENSE](LICENSE). Parts by others are listed in [NOTICES](NOTICES.txt).
+Made by [Ahmed Hallawa](https://www.linkedin.com/in/ahmedhallawa82). © 2026, all rights reserved. Free to use; see [LICENSE](LICENSE). Parts by others are listed in [NOTICES](NOTICES.txt).

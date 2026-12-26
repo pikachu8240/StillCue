@@ -1,13 +1,15 @@
-[Home](../README.md) · [Features](FEATURES.md) · [Themes](THEMES.md) · [Settings](SETTINGS.md) · [Inside StillCue](ABOUT.md) · **Privacy** · [العربية](PRIVACY.ar.md)
+[Home](../README.md) · [Features](FEATURES.md) · [Themes](THEMES.md) · [Settings](SETTINGS.md) · [Reference](REFERENCE.md) · [Inside StillCue](ABOUT.md) · **Privacy** · [العربية](PRIVACY.ar.md)
 
 # What leaves the PC
 
-There is no account, no tracking and no server of ours. What you save stays in `%LOCALAPPDATA%\Marsa\data`; keys are encrypted by Windows
+There is no account, no tracking and no server of ours. What you save stays in `%LOCALAPPDATA%\StillCue\data`; keys are encrypted by Windows
 for your user.
 
 | Feature | Sent to | What |
 |---|---|---|
-| Weather | Open-Meteo | The city you picked |
+| Weather | Open-Meteo | The place of the city you picked |
+| Looking for your city | Open-Meteo, OpenStreetMap | The name you type |
+| Song covers and times | Apple music search | Song and singer, when the player gives no cover |
 | Song words | LRCLIB | Song and singer |
 | Wallpapers | Bing, Wallhaven | The section you open, or the words you look for |
 | Assistant, translation with AI | The AI you linked | What you write or translate |

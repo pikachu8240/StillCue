@@ -1,9 +1,9 @@
 <div dir="rtl">
 
-[الرئيسية](../README.ar.md) · [الميزات](FEATURES.ar.md) · **الثيمات** · [الإعدادات](SETTINGS.ar.md) · [البرنامج من جوه](ABOUT.ar.md) · [الخصوصية](PRIVACY.ar.md) · [English](THEMES.md)
+[الرئيسية](../README.ar.md) · [الميزات](FEATURES.ar.md) · **الثيمات** · [الإعدادات](SETTINGS.ar.md) · [المرجع](REFERENCE.ar.md) · [البرنامج من جوه](ABOUT.ar.md) · [الخصوصية](PRIVACY.ar.md) · [English](THEMES.md)
 
 # الثيمات
-45 ثيم جاهز، بيتغيروا بضغطة من (الإعدادات، المظهر والثيمات)، والجزيرة والبار بيتلونوا مع بعض.
+77 ثيم جاهز، بيتغيروا بضغطة من (الإعدادات، المظهر والثيمات)، والجزيرة والبار بيتلونوا مع بعض.
 
 - **ألوانك أنت:** اختار لون الخلفية والكلام واللون المميز.
 - **لون الخلفية:** ستيل كيو ياخد ألوانه من خلفية الويندوز.
@@ -42,12 +42,32 @@
 <table>
 <tr><td width="33%" align="center"><img src="img/themes/iron.jpg" alt="حديدي"><br>حديدي</td><td width="33%" align="center"><img src="img/themes/spider.jpg" alt="عنكبوت"><br>عنكبوت</td><td width="33%" align="center"><img src="img/themes/thunder.jpg" alt="رعد"><br>رعد</td></tr>
 <tr><td width="33%" align="center"><img src="img/themes/bat.jpg" alt="خفاش"><br>خفاش</td><td width="33%" align="center"><img src="img/themes/gamma.jpg" alt="جاما"><br>جاما</td><td width="33%" align="center"><img src="img/themes/shield.jpg" alt="الدرع"><br>الدرع</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/claws.jpg" alt="مخالب"><br>مخالب</td><td width="33%" align="center"><img src="img/themes/merc.jpg" alt="نينجا أحمر"><br>نينجا أحمر</td><td width="33%" align="center"><img src="img/themes/panther.jpg" alt="الفهد"><br>الفهد</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/sorcerer.jpg" alt="الساحر"><br>الساحر</td><td width="33%" align="center"><img src="img/themes/flash.jpg" alt="السرعة"><br>السرعة</td><td width="33%" align="center"><img src="img/themes/sky-hero.jpg" alt="بطل السما"><br>بطل السما</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/king-sea.jpg" alt="ملك البحر"><br>ملك البحر</td><td width="33%" align="center"><img src="img/themes/trickster.jpg" alt="المهرج"><br>المهرج</td><td width="33%" align="center"><img src="img/themes/ring.jpg" alt="الخاتم الأخضر"><br>الخاتم الأخضر</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/warrior.jpg" alt="المحاربة"><br>المحاربة</td></tr>
 </table>
 
 ## فاتح
 <table>
 <tr><td width="33%" align="center"><img src="img/themes/light.jpg" alt="فاتح"><br>فاتح</td><td width="33%" align="center"><img src="img/themes/cream.jpg" alt="كريمي"><br>كريمي</td><td width="33%" align="center"><img src="img/themes/mint.jpg" alt="نعناع"><br>نعناع</td></tr>
 <tr><td width="33%" align="center"><img src="img/themes/sky.jpg" alt="سما"><br>سما</td><td width="33%" align="center"><img src="img/themes/blossom.jpg" alt="زهر"><br>زهر</td><td width="33%" align="center"><img src="img/themes/lilac.jpg" alt="ليلك"><br>ليلك</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/paper.jpg" alt="ورق"><br>ورق</td><td width="33%" align="center"><img src="img/themes/peach.jpg" alt="خوخ"><br>خوخ</td><td width="33%" align="center"><img src="img/themes/lemon.jpg" alt="ليمون"><br>ليمون</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/ice.jpg" alt="تلج"><br>تلج</td></tr>
+</table>
+
+## مشهورة
+<table>
+<tr><td width="33%" align="center"><img src="img/themes/dracula.jpg" alt="دراكولا"><br>دراكولا</td><td width="33%" align="center"><img src="img/themes/nord.jpg" alt="نورد"><br>نورد</td><td width="33%" align="center"><img src="img/themes/gruvbox.jpg" alt="جروف بوكس"><br>جروف بوكس</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/mocha.jpg" alt="كابتشينو"><br>كابتشينو</td><td width="33%" align="center"><img src="img/themes/tokyo.jpg" alt="ليل طوكيو"><br>ليل طوكيو</td><td width="33%" align="center"><img src="img/themes/pine.jpg" alt="ورد وصنوبر"><br>ورد وصنوبر</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/solar.jpg" alt="سولارايزد"><br>سولارايزد</td><td width="33%" align="center"><img src="img/themes/ever.jpg" alt="إيفر فورست"><br>إيفر فورست</td><td width="33%" align="center"><img src="img/themes/onedark.jpg" alt="وان دارك"><br>وان دارك</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/kanagawa.jpg" alt="كاناجاوا"><br>كاناجاوا</td><td width="33%" align="center"><img src="img/themes/monokai.jpg" alt="مونوكاي"><br>مونوكاي</td><td width="33%" align="center"><img src="img/themes/synth.jpg" alt="سينث ويف"><br>سينث ويف</td></tr>
+</table>
+
+## مصري
+<table>
+<tr><td width="33%" align="center"><img src="img/themes/giza.jpg" alt="الأهرامات"><br>الأهرامات</td><td width="33%" align="center"><img src="img/themes/redsea.jpg" alt="البحر الأحمر"><br>البحر الأحمر</td><td width="33%" align="center"><img src="img/themes/khan.jpg" alt="خان الخليلي"><br>خان الخليلي</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/siwa.jpg" alt="سيوة"><br>سيوة</td><td width="33%" align="center"><img src="img/themes/corniche.jpg" alt="كورنيش بالليل"><br>كورنيش بالليل</td><td width="33%" align="center"><img src="img/themes/papyrus.jpg" alt="بردي"><br>بردي</td></tr>
 </table>
 
 </div>
