@@ -1,14 +1,14 @@
 [Home](../README.md) · [Install](INSTALL.md) · [Features](FEATURES.md) · [Videos](VIDEOS.md) · [Themes](THEMES.md) · [Settings](SETTINGS.md) · [Reference](REFERENCE.md) · **About** · [Privacy](PRIVACY.md) · [العربية](ABOUT.ar.md)
 
 # About StillCue
-StillCue is a program for Windows 10 and 11. It puts a small island at the top of the screen, like the one on an iPhone, and a dock at the bottom in place of the taskbar. The island shows what is happening now; rest the pointer on it and it opens into 28 tabs of everyday tools, in four groups: Home, My day, Tools and PC.
+StillCue is a program for Windows 10 and 11. It puts a small island at the top of the screen, like the one on an iPhone, and a dock at the bottom in place of the taskbar. The island shows what is happening now; rest the pointer on it and it opens into 29 tabs of everyday tools, in four groups: Home, My day, Tools and PC.
 
 It is for people who jump between many small programs all day: a clipboard manager, a screen recorder, a file converter, a to-do list, a volume mixer. Here they are one program with one look, in Arabic and English.
 
 ## In numbers
 | | |
 |---|---|
-| Features | 54, in 28 tabs (four groups), the closed island and the dock |
+| Features | 55, in 29 tabs (four groups), the closed island and the dock |
 | Themes | 77 ready, plus your own colours or your wallpaper's |
 | Settings | 36 pages, with a search box; every tab and extra can be turned off |
 | Languages | Arabic and English, chosen separately for the island and the settings |
@@ -35,7 +35,7 @@ The first window asks for five permissions, and all of them can stay off: notifi
 flowchart LR
   Win["Windows: music, sound, files, notifications, battery"] --> S["StillCue"]
   Net["Weather, wallpapers, updates (only when used)"] --> S
-  S --> I["Island and its 28 tabs"]
+  S --> I["Island and its 29 tabs"]
   S --> D["Dock"]
   S --> K["Desktop cards"]
   S <--> F["Your data, on this PC"]

@@ -9,7 +9,7 @@ Languages, starting with Windows, which screen, and what the closed island shows
 <p><img src="img/en/settings-general.webp" alt="General and language" width="78%"></p>
 
 ## Extras
-A switch for each of the 29 extras.
+A switch for each of the 30 extras.
 
 <p><img src="img/en/settings-extras.webp" alt="Extras" width="78%"></p>
 
@@ -208,7 +208,7 @@ The same list that the search inside Settings looks through.
 
 </details>
 
-<details><summary><b>Extras</b> (31)</summary>
+<details><summary><b>Extras</b> (32)</summary>
 
 - **Headphone and phone battery**: Their charge on the island and the dock as soon as they connect.
 - **Copy sign-in codes**: A message with a code gets a button to copy it.
@@ -235,6 +235,7 @@ The same list that the search inside Settings looks through.
 - **Modes by themselves**: A mode starts on a Wi-Fi network, at an hour, or when a program opens.
 - **Phone link**: Photos, files, words and your tasks with a QR code on the same Wi-Fi.
 - **Tasks on the phone**: See and tick your tasks on the phone. Works with the phone link.
+- **Data usage**: How much internet you used today, this week and this month, and on which network.
 - **PC guard**: Tells you about a strange program, or one that eats the processor.
 - **Clean-up**: Temporary files, big files, and what starts with Windows.
 - **Move to a new PC**: All your settings and lists in one file, back with one press.
@@ -335,7 +336,7 @@ The same list that the search inside Settings looks through.
 
 </details>
 
-<details><summary><b>Taskbar</b> (26)</summary>
+<details><summary><b>Taskbar</b> (27)</summary>
 
 - **Use StillCue's taskbar**: Windows' own hides, and returns when you turn this off or quit.
 - **Programs pinned on Windows' taskbar**: Bring them here in the same order. What is pinned here stays.
@@ -362,11 +363,12 @@ The same list that the search inside Settings looks through.
 - **Clock and date**
 - **Power**
 - **Hidden programs (the arrow beside the clock)**
+- **How hidden programs show**
 - **Show desktop**
 
 </details>
 
-<details><summary><b>Tabs</b> (36)</summary>
+<details><summary><b>Tabs</b> (37)</summary>
 
 - **How tabs look**: How many groups, their names, icons and pages: all of it is yours to change here.
 - **Music**
@@ -395,6 +397,7 @@ The same list that the search inside Settings looks through.
 - **Task manager**
 - **PC care**
 - **Screen time**
+- **Data usage**
 - **Wallpapers**
 - **Power**
 - **You have 4 groups**: Up to 8. An empty group does not show on the island.
@@ -487,7 +490,7 @@ The same list that the search inside Settings looks through.
 - **Lyrics in the closed island**
 - **Volume, and the volume of each program**
 - **Songs on this PC**: A button that opens your own songs and plays them without another program.
-- **Songs folder**: Windows' Music folder
+- **Songs folder**: Music, Downloads and the desktop
 - **No music program is installed**: As soon as you install one it shows here by itself.
 
 </details>
@@ -653,7 +656,7 @@ The same list that the search inside Settings looks through.
 - **Translation**: The words you translate, to the AI you linked or to MyMemory
 - **Matches and prices**: Your team, to TheSportsDB. Prices from ExchangeRate-API and gold-api.com; nothing is sent
 - **Updates**: Asking GitHub for the newest version, once a day
-- **StillCue 1.3**: Made by Ahmed Hallawa. © 2026, all rights reserved.
+- **StillCue 1.3.1**: Made by Ahmed Hallawa. © 2026, all rights reserved.
 - **Terms**: For personal use. No warranty; not to be sold or published under another name.
 - **Licences and components**: The open components the program is built on: what each one does, and its licence.
 
@@ -661,7 +664,7 @@ The same list that the search inside Settings looks through.
 
 <details><summary><b>Updates</b> (3)</summary>
 
-- **StillCue 1.3**: Press to see if a newer version is out.
+- **StillCue 1.3.1**: Press to see if a newer version is out.
 - **Look by itself every day**: It only asks GitHub for the newest number, and sends nothing about you.
 - **All versions**
 

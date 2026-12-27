@@ -3,7 +3,7 @@
 [Home](../README.md) · [Install](INSTALL.md) · **Features** · [Videos](VIDEOS.md) · [Themes](THEMES.md) · [Settings](SETTINGS.md) · [Reference](REFERENCE.md) · [About](ABOUT.md) · [Privacy](PRIVACY.md) · [العربية](FEATURES.ar.md)
 
 # Everything StillCue does
-54 features, one at a time: what it does, how to use it, whether it needs the internet, and what each picture shows. The content of the pictures is made up.
+55 features, one at a time: what it does, how to use it, whether it needs the internet, and what each picture shows. The content of the pictures is made up.
 
 **The basics**
 
@@ -75,7 +75,8 @@
 [51. Copy a sign-in code](#f51) ·
 [52. Quick look](#f52) ·
 [53. Make your own theme](#f53) ·
-[54. A switch for everything](#f54)
+[54. A switch for everything](#f54) ·
+[55. Data usage](#f55)
 
 ---
 
@@ -221,6 +222,8 @@ StillCue compares the state of the PC several times a second and says only what 
 
 <p><img src="img/en/dock-hover.webp" alt="The dock" width="86%"><br><sub>What is under the pointer grows.</sub></p>
 
+<p><img src="img/en/dock-tray.webp" alt="The dock" width="86%"><br><sub>The arrow opens the hidden programs as icons.</sub></p>
+
 <p><img src="img/en/dock-floating.webp" alt="The dock" width="86%"><br><sub>The dock, floating.</sub></p>
 
 **Internet:** not needed.
@@ -247,7 +250,7 @@ Rest the pointer on the island and it opens. Any tab can be moved or turned off 
 
 **What it does**
 
-- Cover, title, play, pause and seek, plus shuffle and repeat where the player allows it.
+- Cover, title, play, pause and seek, shuffle where the player allows it, and repeat for nearly all.
 - Timed lyrics when there are some, and a volume slider for each program.
 - On the closed island: the cover, the words as they are sung, and a button to pause.
 - Plays the songs on your own PC without another player. Volume, your songs and the lyrics can each be hidden.
@@ -256,7 +259,7 @@ Rest the pointer on the island and it opens. Any tab can be moved or turned off 
 
 1. Play a song in any program, then open the Music tab.
 2. Press the bar or the buttons to control it, or the button on the closed island. The mixer has a volume for each program.
-3. For your own songs, choose their folder in Settings, Music, and press Play all.
+3. Your own songs are found in Music, Downloads and on the desktop, or in a folder you choose in Settings, Music. Press Play all.
 
 <p><img src="img/en/music-songs.webp" alt="Music" width="86%"><br><sub>The songs on your own PC.</sub></p>
 
@@ -264,11 +267,11 @@ Rest the pointer on the island and it opens. Any tab can be moved or turned off 
 
 **Internet:** For lyrics (LRCLIB), and covers that the player does not give (Apple's music search).
 
-> Good to know: Anghami, VLC and Winamp tell Windows only the title. The cover, length and words are then found by name, and there is no seeking.
+> Good to know: VLC and Winamp tell Windows only the title. The cover, length and words are then found by name, and there is no seeking. Browsers allow no shuffle.
 
 <details><summary>How it works</summary>
 
-Windows keeps one list of everything that plays sound and film, and StillCue reads and controls through it, which is why it works with browsers too. Players that stay off that list, such as Anghami, VLC and Winamp, are read from their window's title and controlled with the media keys; the cover and length are then found by name. For those the time is counted from the start of a song, so one that was already playing shows no time and its words without timing, until the next song. Lyrics are found by the song's name and singer, and the line being sung follows the song's time.
+Windows keeps one list of everything that plays sound and film, and StillCue reads and controls through it, which is why it works with browsers too. Anghami stays off that list, so StillCue reads its own small player and presses its buttons, as a screen reader would: time, repeat, shuffle and moving in the song. VLC and Winamp are read from their window's title and controlled with the media keys; the cover and length are then found by name. For those the time is counted from the start of a song, so one that was already playing shows no time and its words without timing, until the next song. Lyrics are found by the song's name and singer, and the line being sung follows the song's time.
 
 </details>
 
@@ -1468,7 +1471,7 @@ Each has its switch in Settings, Extras.
 
 <a id="f46"></a>
 ### 46. Headphone and phone battery
-**Connect your headphones or phone, and the island tells you how much charge is left. The number stays in sight on the island and the dock.**
+**Connect your headphones or phone, and the island tells you how much charge is left. Headphones stay in sight on the island and the dock, the phone on the dock.**
 
 <p><img src="img/en/closed-gear.webp" alt="Headphone and phone battery" width="72%"><br><sub>The charge stays in sight on the island.</sub></p>
 
@@ -1715,7 +1718,7 @@ A theme is five colours and a name. StillCue measures the contrast between the w
 
 <a id="f54"></a>
 ### 54. A switch for everything
-**29 extras on one page. What you turn off leaves the island and Settings and stops working, until you want it back.**
+**30 extras on one page. What you turn off leaves the island and Settings and stops working, until you want it back.**
 
 <p><img src="img/en/settings-extras.webp" alt="A switch for everything" width="86%"><br><sub>The switches, each with what it does and where to find it.</sub></p>
 
@@ -1739,6 +1742,35 @@ A theme is five colours and a name. StillCue measures the contrast between the w
 <details><summary>How it works</summary>
 
 A switch does more than hide a feature: it stops its work, takes its tab off the island and its pages out of Settings. Only the parts that changed are made again, so a switch answers at once. Your lists and choices are kept for when you turn it on again.
+
+</details>
+
+<p><sub><a href="#top">Back to the list</a></sub></p>
+
+<a id="f55"></a>
+### 55. Data usage
+**New in 1.3.1: how much internet you used today, in the last 7 days and this month, and on which network.**
+
+<p><img src="img/en/usage.webp" alt="Data usage" width="86%"></p>
+
+**What it does**
+
+- What came down and what went up, with a bar for each day.
+- The numbers are Windows' own record, so the days before StillCue was installed are there too.
+- Today's total also shows in the Widgets tab.
+
+**How to use it**
+
+1. Open the PC part of the island, then Data usage.
+2. Choose today, 7 days or this month.
+
+**Internet:** not needed.
+
+> Good to know: This counts one PC. Phones and other devices on the same router are not in it, so the number is below what your home plan shows.
+
+<details><summary>How it works</summary>
+
+Windows counts what passes through each network and keeps it for 60 days. StillCue asks for that record when the page opens, and again every half minute while it is open. Nothing is measured in the background, and nothing is sent anywhere.
 
 </details>
 

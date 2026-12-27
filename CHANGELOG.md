@@ -2,6 +2,22 @@
 
 The newest is on top. The numbers began again at 1.2.1, after 1.4.
 
+## 1.3.1 - 2026-12-27
+- **Data usage**: a new page in the PC part shows how much internet this PC used today, in the last 7 days and this month, what came down and what went up, and on which network. The numbers are Windows' own record, so the days before this update are there too. Today's total is also on the Widgets page.
+- **Close one window**: right-click a program on the dock and close only the window you want. With more than one open, each can be picked by name; closing all of them stays as its own line.
+- **The phone's battery keeps up**: the number comes straight from the phone and changes with it. Before, it could stay for hours at what it was when the phone connected.
+- **A tidier closed island**: it is only as wide as what is on it, with no empty side beside the clock. The phone's charge is on the dock only; Settings > Device batteries brings it back up.
+- **Hidden programs open as icons**: the arrow on the dock shows a small square of icons above it, five in a row, with the same pictures and order as beside Windows' clock, in place of a long list with names. Rest on an icon for its name.
+- **Right-click an icon** to open it, take it out, or choose which ones show. Pressing the arrow again, anywhere else, or Escape closes it.
+- **Windows' own icons are there too**: Bluetooth while it is on, removing a drive safely while one is in, and sticky keys while they are used.
+- **More of them open the right window**: programs from the Store, and those whose icon belongs to a helper without a window, such as NVIDIA and Windows Security.
+- The list with names is still there: Settings, Taskbar, "How hidden programs show".
+- **Anghami's own buttons**: next, back, repeat, shuffle and moving inside the song now work from the Music page, with the song's real time and length, also while Anghami is minimised or closed beside the clock. It tells Windows none of this, so StillCue reads and presses its small player.
+- **Repeat works with players that have none**, browsers among them: the song goes back to its start until you press it again. Where shuffle is not possible, the button says so.
+- **Songs on this PC are found in Downloads and on the desktop too**, not only in the Music folder.
+- **The player's buttons**: repeat and shuffle are larger and clear, repeating one song has its own icon, and no words cover the button beside.
+- Fixed: searching the words inside PDF files could close the program, and it then started again by itself.
+
 ## 1.3 - 2026-12-26
 Eight new features. Each has its own switch in Settings > Extras; most wait there until you want them.
 - **Headphone and phone battery**: connect one and the island shows its charge, which stays in sight on the island and the dock, with a word when it runs low.

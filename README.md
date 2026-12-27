@@ -9,13 +9,13 @@
 <p align="center"><a href="docs/INSTALL.md">How to install</a> · <a href="docs/FEATURES.md">All features</a> · <a href="docs/VIDEOS.md">Videos</a> · <a href="docs/THEMES.md">Themes</a> · <a href="docs/SETTINGS.md">Settings</a> · <a href="docs/PRIVACY.md">Privacy</a> · <a href="CHANGELOG.md">What is new</a></p>
 
 ## What is it?
-StillCue puts a small living island at the top of your Windows screen, and a dock at the bottom. The island shows what matters now: the song, the next prayer, a match, a timer. Rest the pointer on it and it opens into 28 tabs of everyday tools, so you need fewer small programs.
+StillCue puts a small living island at the top of your Windows screen, and a dock at the bottom. The island shows what matters now: the song, the next prayer, a match, a timer. Rest the pointer on it and it opens into 29 tabs of everyday tools, so you need fewer small programs.
 
 <p align="center"><img src="docs/img/videos/film-en.webp" width="900" alt="StillCue at work"><br><sub>A one-minute tour, with made-up content. <a href="docs/VIDEOS.md">All the videos</a></sub></p>
 
 | | |
 |---|---|
-| **54 features** | Each with its own switch: turn on what you need |
+| **55 features** | Each with its own switch: turn on what you need |
 | **77 themes** | Or your own colours. Words stay readable on every one |
 | **2 languages** | Arabic and English, chosen separately for the island and the settings |
 | **Light** | About 30 MB of memory at rest |
@@ -40,7 +40,7 @@ Eleven subjects. Each one has a short film, and every feature its own picture an
 | **[Wallpapers and themes](#look)** | Wallpapers, Make your own theme |
 | **[Your day](#day)** | My day, Calendar and reminders, To-do, Notes, Prayer times, Widgets, Matches, Currencies and gold, Google sign-in |
 | **[Words and voice](#words)** | Translate anything, Meetings, Captions, Voice typing, Text shortcuts |
-| **[Your PC](#pc)** | Quick controls, Clipboard, Window layouts, Rules: when this, do that, Modes, Modes by themselves, Task manager, Screen time, PC guard, Clean-up, Power |
+| **[Your PC](#pc)** | Quick controls, Clipboard, Window layouts, Data usage, Rules: when this, do that, Modes, Modes by themselves, Task manager, Screen time, PC guard, Clean-up, Power |
 | **[The dock and the desktop](#dock)** | The dock, Desktop cards |
 | **[Your phone](#phone)** | Phone link, Your tasks on the phone |
 | **[Yours to change](#yours)** | A switch for everything, Search in Settings, First start, Updates from inside, Move to a new PC |
@@ -87,7 +87,7 @@ A small strip at the top of the screen. It shows one thing, the one that matters
 
 **Also here.** Press a name to see it:
 
-<details><summary><b>Headphone and phone battery</b>: Connect your headphones or phone, and the island tells you how much charge is left. The number stays in sight on the island and the dock.</summary>
+<details><summary><b>Headphone and phone battery</b>: Connect your headphones or phone, and the island tells you how much charge is left. Headphones stay in sight on the island and the dock, the phone on the dock.</summary>
 
 <p><a href="docs/img/en/hud-gear.webp"><img src="docs/img/en/hud-gear.webp" alt="Headphone and phone battery" width="72%"></a></p>
 
@@ -126,7 +126,7 @@ It works with the player you already have, in a program or in the browser.
 ### Music
 See and control whatever is playing, from any program or browser.
 
-- Cover, title, play, pause and seek, plus shuffle and repeat where the player allows it.
+- Cover, title, play, pause and seek, shuffle where the player allows it, and repeat for nearly all.
 - Timed lyrics when there are some, and a volume slider for each program.
 - On the closed island: the cover, the words as they are sung, and a button to pause.
 - Plays the songs on your own PC without another player. Volume, your songs and the lyrics can each be hidden.
@@ -598,6 +598,23 @@ Arrange your windows once and keep that under a name. One press brings every pro
 <table><tr>
 <td width="44%" valign="top">
 
+### Data usage
+New in 1.3.1: how much internet you used today, in the last 7 days and this month, and on which network.
+
+- What came down and what went up, with a bar for each day.
+- The numbers are Windows' own record, so the days before StillCue was installed are there too.
+- Today's total also shows in the Widgets tab.
+
+<a href="docs/FEATURES.md#f55">More about it</a>
+
+</td>
+<td width="56%" valign="top"><a href="docs/img/en/usage.webp"><img src="docs/img/en/usage.webp" alt="Data usage" width="100%"></a></td>
+</tr></table>
+
+<table><tr>
+<td width="56%" valign="top"><a href="docs/img/en/settings-rules.webp"><img src="docs/img/en/settings-rules.webp" alt="Rules: when this, do that" width="100%"></a></td>
+<td width="44%" valign="top">
+
 ### Rules: when this, do that
 When my headphones connect, play music. When the battery is below 20, lower the brightness.
 
@@ -608,7 +625,6 @@ When my headphones connect, play music. When the battery is below 20, lower the 
 <a href="docs/FEATURES.md#f48">More about it</a>
 
 </td>
-<td width="56%" valign="top"><a href="docs/img/en/settings-rules.webp"><img src="docs/img/en/settings-rules.webp" alt="Rules: when this, do that" width="100%"></a></td>
 </tr></table>
 
 **Also here.** Press a name to see it:
@@ -773,7 +789,7 @@ Nothing here is forced on you. Each feature has a switch, and the pages are in t
 ### A switch for everything
 <p align="center"><a href="docs/img/en/settings-extras.webp"><img src="docs/img/en/settings-extras.webp" alt="A switch for everything" width="88%"></a></p>
 
-> 29 extras on one page. What you turn off leaves the island and Settings and stops working, until you want it back.
+> 30 extras on one page. What you turn off leaves the island and Settings and stops working, until you want it back.
 
 - Show all of them, the new ones, those that are on, or those that are off.
 - What you turn on shows itself at once, and the tab Your features holds everything that is on, ready to press.
@@ -881,7 +897,7 @@ It takes about 30 MB of memory at rest and hides itself in games and films.
 
 <details><summary><b>How do I update?</b></summary>
 
-StillCue tells you when a new version is out, and one press installs it. Your settings and lists stay. You can also press **Check for updates** in Settings. If yours is older than 1.3, or says 1.4, download the installer from here once; the rest comes by itself.
+StillCue tells you when a new version is out, and one press installs it. Your settings and lists stay. You can also press **Check for updates** in Settings. If yours is older than 1.3, download the installer from here once; the rest comes by itself.
 
 </details>
 
