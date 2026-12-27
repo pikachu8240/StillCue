@@ -495,9 +495,10 @@ The same list that the search inside Settings looks through.
 
 </details>
 
-<details><summary><b>Calendar</b> (4)</summary>
+<details><summary><b>Calendar</b> (5)</summary>
 
 - **Google Calendar**: The easy way: sign in with Google, and your events show here and can be edited. The other way is a read-only link: your calendar's settings, then "Secret address in iCal format".
+- **A dot under holidays and seasons**: Egypt's holidays, Ramadan, the two Eids and more. Press a day to read its name. Islamic dates follow Umm al-Qura; the moon's sighting can differ by a day.
 - **Countdown in the island for the last 15 minutes**
 - **Alert before an event**
 - **Week starts**
@@ -592,6 +593,19 @@ The same list that the search inside Settings looks through.
 
 </details>
 
+<details><summary><b>Text shortcuts</b> (8)</summary>
+
+- **1. Make a shortcut below**: A short word with no space, such as adr1, and the long text beside it.
+- **2. Type it in any program**: WhatsApp, mail, Word, the browser. StillCue's window can stay closed.
+- **3. It turns by itself**: adr1 is wiped and your whole address is written in its place.
+- **hi1**: Hello, I hope you are well.
+- **thx1**: Thank you, I look forward to your reply.
+- **ok1**: Got it, I will get back to you soon.
+- **d1**: {date}
+- **t1**: {time}
+
+</details>
+
 <details><summary><b>Translation and voice</b> (6)</summary>
 
 - **Translate from the screen**: Press it and drag over the words, also inside a picture or film.
@@ -656,7 +670,7 @@ The same list that the search inside Settings looks through.
 - **Translation**: The words you translate, to the AI you linked or to MyMemory
 - **Matches and prices**: Your team, to TheSportsDB. Prices from ExchangeRate-API and gold-api.com; nothing is sent
 - **Updates**: Asking GitHub for the newest version, once a day
-- **StillCue 1.3.1**: Made by Ahmed Hallawa. © 2026, all rights reserved.
+- **StillCue 1.3.2**: Made by Ahmed Hallawa. © 2026, all rights reserved.
 - **Terms**: For personal use. No warranty; not to be sold or published under another name.
 - **Licences and components**: The open components the program is built on: what each one does, and its licence.
 
@@ -664,7 +678,7 @@ The same list that the search inside Settings looks through.
 
 <details><summary><b>Updates</b> (3)</summary>
 
-- **StillCue 1.3.1**: Press to see if a newer version is out.
+- **StillCue 1.3.2**: Press to see if a newer version is out.
 - **Look by itself every day**: It only asks GitHub for the newest number, and sends nothing about you.
 - **All versions**
 

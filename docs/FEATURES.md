@@ -383,8 +383,9 @@ Your question goes straight from your PC to the service you chose, with your own
 **How to use it**
 
 1. Pick a day in the month, then type a reminder such as "call mum tomorrow at 5 pm".
-2. Click an appointment to change or delete it.
-3. To see Google, Outlook or Apple, sign in with Google, or paste the calendar's `ics` link in Settings, Calendar.
+2. A gold dot marks a holiday or season; press the day to read its name.
+3. Click an appointment to change or delete it.
+4. To see Google, Outlook or Apple, sign in with Google, or paste the calendar's `ics` link in Settings, Calendar.
 
 <p><img src="img/en/calendar-new.webp" alt="Calendar and reminders" width="86%"><br><sub>Adding an appointment.</sub></p>
 
@@ -519,7 +520,7 @@ The weather is asked for every 20 minutes for the city you chose, never your rea
 **What it does**
 
 - 32 of our own, drawn on your PC at the size of your screen, without the internet.
-- 18 sections with over 140 subjects: nature, mosques and history, animals, football, anime, cars, 48 heroes and more, or your own pictures.
+- 18 sections with over 140 subjects: nature, mosques and history, animals, football, anime, cars, 41 heroes and more, or your own pictures.
 - Pictures of 2560 pixels and wider come first, marked 2K or 4K.
 - A box that finds any wallpaper by name, in English or Arabic.
 - Changes every hour, day or week, on the lock screen too.
@@ -1749,20 +1750,20 @@ A switch does more than hide a feature: it stops its work, takes its tab off the
 
 <a id="f55"></a>
 ### 55. Data usage
-**New in 1.3.1: how much internet you used today, in the last 7 days and this month, and on which network.**
+**How much internet you used today, in the last 7 days, this month, this year and in all, and on which network.**
 
 <p><img src="img/en/usage.webp" alt="Data usage" width="86%"></p>
 
 **What it does**
 
-- What came down and what went up, with a bar for each day.
-- The numbers are Windows' own record, so the days before StillCue was installed are there too.
+- What came down and what went up, with a bar for each day or month.
+- The last 60 days come from Windows' own record, so days before StillCue was installed are there too; StillCue keeps what comes after.
 - Today's total also shows in the Widgets tab.
 
 **How to use it**
 
 1. Open the PC part of the island, then Data usage.
-2. Choose today, 7 days or this month.
+2. Choose today, 7 days, the month, the year, or all of it.
 
 **Internet:** not needed.
 
@@ -1770,7 +1771,7 @@ A switch does more than hide a feature: it stops its work, takes its tab off the
 
 <details><summary>How it works</summary>
 
-Windows counts what passes through each network and keeps it for 60 days. StillCue asks for that record when the page opens, and again every half minute while it is open. Nothing is measured in the background, and nothing is sent anywhere.
+Windows counts what passes through each network and keeps it for 60 days. StillCue reads that record when the page opens, and once every six hours so that days older than 60 stay, in a file on your PC. Nothing is sent anywhere.
 
 </details>
 

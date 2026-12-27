@@ -16,10 +16,18 @@ StillCue puts a small living island at the top of your Windows screen, and a doc
 | | |
 |---|---|
 | **55 features** | Each with its own switch: turn on what you need |
-| **77 themes** | Or your own colours. Words stay readable on every one |
+| **78 themes** | Or your own colours. Words stay readable on every one |
 | **2 languages** | Arabic and English, chosen separately for the island and the settings |
 | **Light** | About 30 MB of memory at rest |
 | **Private** | No account, no tracking. Speech is written down on your own PC |
+
+## New in 1.3.2
+- **The closed island follows the song's words**: wider for a long line, narrower for a short one.
+- **Holidays and seasons in the calendar**: a gold dot under Ramadan, the two Eids, Egypt's holidays and more. Press the day for its name.
+- **Data usage for a year and for all time**, on each network.
+- **A smaller opened island**, a deep black theme, round hints and menus, modest wallpapers, and text shortcuts that explain themselves.
+
+[Every change, version by version](CHANGELOG.md).
 
 ## Install in three steps
 1. **Download** [`StillCue_Setup.exe`](https://github.com/pikachu8240/StillCue/releases/latest/download/StillCue_Setup.exe) (81 MB) and open it. Windows 10 or 11, 64-bit.
@@ -321,7 +329,7 @@ Change the desktop, the island and the dock together, or each one alone.
 > One click and it is on your desktop, or on the island.
 
 - 32 of our own, drawn on your PC at the size of your screen, without the internet.
-- 18 sections with over 140 subjects: nature, mosques and history, animals, football, anime, cars, 48 heroes and more, or your own pictures.
+- 18 sections with over 140 subjects: nature, mosques and history, animals, football, anime, cars, 41 heroes and more, or your own pictures.
 - Pictures of 2560 pixels and wider come first, marked 2K or 4K.
 - A box that finds any wallpaper by name, in English or Arabic.
 - Changes every hour, day or week, on the lock screen too.
@@ -339,7 +347,7 @@ Change the desktop, the island and the dock together, or each one alone.
 
 <a href="docs/FEATURES.md#f53">More about it</a>
 
-### 77 ready themes
+### 78 ready themes
 Twelve of them are here. The rest are on [their own page](docs/THEMES.md).
 
 <p align="center"><a href="docs/THEMES.md"><img src="docs/img/themes.webp" width="88%" alt="Twelve of the themes"></a></p>
@@ -599,10 +607,10 @@ Arrange your windows once and keep that under a name. One press brings every pro
 <td width="44%" valign="top">
 
 ### Data usage
-New in 1.3.1: how much internet you used today, in the last 7 days and this month, and on which network.
+How much internet you used today, in the last 7 days, this month, this year and in all, and on which network.
 
-- What came down and what went up, with a bar for each day.
-- The numbers are Windows' own record, so the days before StillCue was installed are there too.
+- What came down and what went up, with a bar for each day or month.
+- The last 60 days come from Windows' own record, so days before StillCue was installed are there too; StillCue keeps what comes after.
 - Today's total also shows in the Widgets tab.
 
 <a href="docs/FEATURES.md#f55">More about it</a>
@@ -862,6 +870,13 @@ Nothing here is forced on you. Each feature has a switch, and the pages are in t
 | <code dir="ltr">Ctrl+Space</code> | Quick look, inside a folder |
 
 If another program already uses one, change it in Settings, Behaviour.
+
+### Text shortcuts: your own, as many as you like
+1. In Settings, **Text shortcuts**, write a short word and the long text it stands for, or add a ready one.
+2. Type the short word in any program.
+3. It turns into the long text by itself. One made of letters waits for a space.
+
+They are an extra: turn them on in Settings, Extras.
 
 <a id="questions"></a>
 ## Questions

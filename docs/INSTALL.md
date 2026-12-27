@@ -95,11 +95,24 @@ StillCue looks for a new version once a day and tells you. One press downloads i
 
 <a id="move"></a>
 ## Move to a new PC
-1. On the old PC: Settings, Move to a new PC, and save the file.
+StillCue packs what you made into one file, and reads it back on the other PC. Nothing goes over the internet: you carry the file yourself, on a flash drive or in your own cloud folder.
+
+| Goes in the file | Stays behind |
+|---|---|
+| Settings, look and layout | AI keys |
+| Tasks, notes, reminders, meetings | Your Google sign-in |
+| Modes, rules, text shortcuts | The clipboard history |
+| A list of your programs | The programs themselves and your files |
+
+1. On the old PC: Settings, **Move to a new PC**, and save the file.
 2. Take the file to the new PC and install StillCue there.
-3. In the first window press **I have a file from my old PC**.
+3. In the first window press **I have a file from my old PC** and choose it.
+4. It can then install the programs on your list. Choose the ones you want.
+5. Sign in to Google and type your AI keys again, if you use them.
 
 The file is not encrypted, so keep it to yourself.
+
+<p><img src="img/en/settings-move.webp" alt="Move to a new PC" width="78%"></p>
 
 <a id="remove"></a>
 ## Remove it

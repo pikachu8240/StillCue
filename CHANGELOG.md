@@ -2,6 +2,16 @@
 
 The newest is on top. The numbers began again at 1.2.1, after 1.4.
 
+## 1.3.2 - 2026-12-27
+- **The closed island follows the song's words**: a long line makes it wider, a short one narrower, instead of cutting the line with dots.
+- **The opened island is smaller** (720 x 304 in place of 780 x 330). A size you chose yourself stays. Settings, Look changes it.
+- **Holidays and seasons in the calendar**: a gold dot under Egypt's holidays, the start of Ramadan, the two Eids, the Prophet's birthday, Easter, Sham el-Nessim and more. Press the day to read its name. Settings, Calendar turns it off.
+- **Data usage for a year and for all time**: Windows remembers 60 days, so StillCue now writes the numbers down and they stay. Nothing older than the first 60 days can be shown.
+- **A deep black theme**, among the dark ones (78 themes).
+- **Modest wallpapers**: pictures tagged as women, swimwear and the like are left out of every search, and the subjects that were only about them are gone (41 heroes).
+- **Hints and menus have round corners** in the theme's colours, not white square boxes.
+- **Text shortcuts explain themselves**: how they work in three steps, and ready ones added with one press.
+
 ## 1.3.1 - 2026-12-27
 - **Data usage**: a new page in the PC part shows how much internet this PC used today, in the last 7 days and this month, what came down and what went up, and on which network. The numbers are Windows' own record, so the days before this update are there too. Today's total is also on the Widgets page.
 - **Close one window**: right-click a program on the dock and close only the window you want. With more than one open, each can be picked by name; closing all of them stays as its own line.

@@ -3,7 +3,7 @@
 [الرئيسية](../README.ar.md) · [التسطيب](INSTALL.ar.md) · [الميزات](FEATURES.ar.md) · [الفيديوهات](VIDEOS.ar.md) · **الثيمات** · [الإعدادات](SETTINGS.ar.md) · [المرجع](REFERENCE.ar.md) · [عن البرنامج](ABOUT.ar.md) · [الخصوصية](PRIVACY.ar.md) · [English](THEMES.md)
 
 # الثيمات
-77 ثيم جاهز، بيتغيروا بضغطة من (الإعدادات، المظهر والثيمات)، والجزيرة والبار بيتلونوا مع بعض.
+78 ثيم جاهز، بيتغيروا بضغطة من (الإعدادات، المظهر والثيمات)، والجزيرة والبار بيتلونوا مع بعض.
 
 - **ألوانك أنت:** اختار لون الخلفية والكلام واللون المميز.
 - **لون الخلفية:** ستيل كيو ياخد ألوانه من خلفية الويندوز.
@@ -11,10 +11,10 @@
 
 ## غامق
 <table>
-<tr><td width="33%" align="center"><img src="img/themes/stillcue.webp" alt="ستيل كيو"><br>ستيل كيو</td><td width="33%" align="center"><img src="img/themes/lantern.webp" alt="فانوس"><br>فانوس</td><td width="33%" align="center"><img src="img/themes/sea.webp" alt="بحر"><br>بحر</td></tr>
-<tr><td width="33%" align="center"><img src="img/themes/graphite.webp" alt="جرافيت"><br>جرافيت</td><td width="33%" align="center"><img src="img/themes/mono.webp" alt="أبيض وأسود"><br>أبيض وأسود</td><td width="33%" align="center"><img src="img/themes/carbon.webp" alt="كربون"><br>كربون</td></tr>
-<tr><td width="33%" align="center"><img src="img/themes/midnight.webp" alt="نص الليل"><br>نص الليل</td><td width="33%" align="center"><img src="img/themes/coffee.webp" alt="قهوة"><br>قهوة</td><td width="33%" align="center"><img src="img/themes/terminal.webp" alt="ترمنال"><br>ترمنال</td></tr>
-<tr><td width="33%" align="center"><img src="img/themes/slate.webp" alt="أردواز"><br>أردواز</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/stillcue.webp" alt="ستيل كيو"><br>ستيل كيو</td><td width="33%" align="center"><img src="img/themes/black.webp" alt="أسود داكن"><br>أسود داكن</td><td width="33%" align="center"><img src="img/themes/lantern.webp" alt="فانوس"><br>فانوس</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/sea.webp" alt="بحر"><br>بحر</td><td width="33%" align="center"><img src="img/themes/graphite.webp" alt="جرافيت"><br>جرافيت</td><td width="33%" align="center"><img src="img/themes/mono.webp" alt="أبيض وأسود"><br>أبيض وأسود</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/carbon.webp" alt="كربون"><br>كربون</td><td width="33%" align="center"><img src="img/themes/midnight.webp" alt="نص الليل"><br>نص الليل</td><td width="33%" align="center"><img src="img/themes/coffee.webp" alt="قهوة"><br>قهوة</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/terminal.webp" alt="ترمنال"><br>ترمنال</td><td width="33%" align="center"><img src="img/themes/slate.webp" alt="أردواز"><br>أردواز</td></tr>
 </table>
 
 ## زجاج
@@ -69,5 +69,12 @@
 <tr><td width="33%" align="center"><img src="img/themes/giza.webp" alt="الأهرامات"><br>الأهرامات</td><td width="33%" align="center"><img src="img/themes/redsea.webp" alt="البحر الأحمر"><br>البحر الأحمر</td><td width="33%" align="center"><img src="img/themes/khan.webp" alt="خان الخليلي"><br>خان الخليلي</td></tr>
 <tr><td width="33%" align="center"><img src="img/themes/siwa.webp" alt="سيوة"><br>سيوة</td><td width="33%" align="center"><img src="img/themes/corniche.webp" alt="كورنيش بالليل"><br>كورنيش بالليل</td><td width="33%" align="center"><img src="img/themes/papyrus.webp" alt="بردي"><br>بردي</td></tr>
 </table>
+
+## اعمل الثيم بتاعك
+1. من (الإعدادات، المظهر والثيمات) اختار أقرب ثيم لذوقك.
+2. افتح صانع الثيمات واختار لون الخلفية والكارت والكلام واللون المميز. البرنامج بيتأكد إن الكلام مقروء.
+3. سميه واحفظه، وتقدر تبعت كود الثيم لحد تاني.
+
+صانع الثيمات إضافة: شغله من (الإعدادات، الإضافات).
 
 </div>

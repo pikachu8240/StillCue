@@ -1,7 +1,7 @@
 [Home](../README.md) · [Install](INSTALL.md) · [Features](FEATURES.md) · [Videos](VIDEOS.md) · **Themes** · [Settings](SETTINGS.md) · [Reference](REFERENCE.md) · [About](ABOUT.md) · [Privacy](PRIVACY.md) · [العربية](THEMES.ar.md)
 
 # Themes
-77 ready themes. One click in Settings, Appearance, and the island and the dock change together.
+78 ready themes. One click in Settings, Appearance, and the island and the dock change together.
 
 - **Your own colours:** pick the background, the text and the accent.
 - **From the wallpaper:** StillCue takes its colours from your Windows wallpaper.
@@ -9,10 +9,10 @@
 
 ## Dark
 <table>
-<tr><td width="33%" align="center"><img src="img/themes/stillcue.webp" alt="StillCue"><br>StillCue</td><td width="33%" align="center"><img src="img/themes/lantern.webp" alt="Lantern"><br>Lantern</td><td width="33%" align="center"><img src="img/themes/sea.webp" alt="Sea"><br>Sea</td></tr>
-<tr><td width="33%" align="center"><img src="img/themes/graphite.webp" alt="Graphite"><br>Graphite</td><td width="33%" align="center"><img src="img/themes/mono.webp" alt="Mono"><br>Mono</td><td width="33%" align="center"><img src="img/themes/carbon.webp" alt="Carbon"><br>Carbon</td></tr>
-<tr><td width="33%" align="center"><img src="img/themes/midnight.webp" alt="Midnight"><br>Midnight</td><td width="33%" align="center"><img src="img/themes/coffee.webp" alt="Coffee"><br>Coffee</td><td width="33%" align="center"><img src="img/themes/terminal.webp" alt="Terminal"><br>Terminal</td></tr>
-<tr><td width="33%" align="center"><img src="img/themes/slate.webp" alt="Slate"><br>Slate</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/stillcue.webp" alt="StillCue"><br>StillCue</td><td width="33%" align="center"><img src="img/themes/black.webp" alt="Deep black"><br>Deep black</td><td width="33%" align="center"><img src="img/themes/lantern.webp" alt="Lantern"><br>Lantern</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/sea.webp" alt="Sea"><br>Sea</td><td width="33%" align="center"><img src="img/themes/graphite.webp" alt="Graphite"><br>Graphite</td><td width="33%" align="center"><img src="img/themes/mono.webp" alt="Mono"><br>Mono</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/carbon.webp" alt="Carbon"><br>Carbon</td><td width="33%" align="center"><img src="img/themes/midnight.webp" alt="Midnight"><br>Midnight</td><td width="33%" align="center"><img src="img/themes/coffee.webp" alt="Coffee"><br>Coffee</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/terminal.webp" alt="Terminal"><br>Terminal</td><td width="33%" align="center"><img src="img/themes/slate.webp" alt="Slate"><br>Slate</td></tr>
 </table>
 
 ## Glass
@@ -67,3 +67,10 @@
 <tr><td width="33%" align="center"><img src="img/themes/giza.webp" alt="Pyramids"><br>Pyramids</td><td width="33%" align="center"><img src="img/themes/redsea.webp" alt="Red Sea"><br>Red Sea</td><td width="33%" align="center"><img src="img/themes/khan.webp" alt="Khan el-Khalili"><br>Khan el-Khalili</td></tr>
 <tr><td width="33%" align="center"><img src="img/themes/siwa.webp" alt="Siwa"><br>Siwa</td><td width="33%" align="center"><img src="img/themes/corniche.webp" alt="Corniche at night"><br>Corniche at night</td><td width="33%" align="center"><img src="img/themes/papyrus.webp" alt="Papyrus"><br>Papyrus</td></tr>
 </table>
+
+## Make your own theme
+1. In Settings, Appearance and themes, start from the theme closest to your taste.
+2. Open the theme maker and choose the background, card, words and accent colours. It keeps the words readable.
+3. Name it and save. You can send its share code to someone else.
+
+The theme maker is an extra: turn it on in Settings, Extras.

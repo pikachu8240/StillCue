@@ -9,7 +9,7 @@ It is for people who jump between many small programs all day: a clipboard manag
 | | |
 |---|---|
 | Features | 55, in 29 tabs (four groups), the closed island and the dock |
-| Themes | 77 ready, plus your own colours or your wallpaper's |
+| Themes | 78 ready, plus your own colours or your wallpaper's |
 | Settings | 36 pages, with a search box; every tab and extra can be turned off |
 | Languages | Arabic and English, chosen separately for the island and the settings |
 | Shortcuts | 9, all of which can be changed |
