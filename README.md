@@ -1,6 +1,6 @@
 <p align="center"><b>English</b> · <a href="README.ar.md">العربية</a></p>
 
-<p align="center"><img src="docs/img/header-en.jpg" alt="StillCue: a living island and dock for Windows"></p>
+<p align="center"><img src="docs/img/header-en.webp" alt="StillCue: a living island and dock for Windows"></p>
 
 <p align="center"><a href="https://github.com/pikachu8240/StillCue/releases/latest"><img src="https://img.shields.io/github/v/release/pikachu8240/StillCue?display_name=release&label=version&color=4fa9ad" alt="version"></a> <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-3d5566" alt="Windows 10 and 11"> <img src="https://img.shields.io/badge/languages-English%20%7C%20%D8%B9%D8%B1%D8%A8%D9%8A-7bb8a8" alt="English and Arabic"> <img src="https://img.shields.io/badge/price-free-d98f4e" alt="free"></p>
 
@@ -54,7 +54,7 @@ A small strip at the top of the screen. It shows one thing, the one that matters
 <p align="center"><img src="docs/img/videos/island-en.webp" width="820" alt="The island"></p>
 
 ### The closed island
-<p align="center"><a href="docs/img/en/closed-music.jpg"><img src="docs/img/en/closed-music.jpg" alt="The closed island" width="76%"></a></p>
+<p align="center"><a href="docs/img/en/closed-music.webp"><img src="docs/img/en/closed-music.webp" alt="The closed island" width="76%"></a></p>
 
 > Shows the most useful thing right now: the clock, the song, the next prayer, a match, the focus timer or a running meeting.
 
@@ -65,7 +65,7 @@ A small strip at the top of the screen. It shows one thing, the one that matters
 <a href="docs/FEATURES.md#f2">More about it</a>
 
 ### Popups
-<p align="center"><a href="docs/img/en/hud-volume.jpg"><img src="docs/img/en/hud-volume.jpg" alt="Popups" width="76%"></a></p>
+<p align="center"><a href="docs/img/en/hud-volume.webp"><img src="docs/img/en/hud-volume.webp" alt="Popups" width="76%"></a></p>
 
 > The island grows for two seconds to show a change, then shrinks back.
 
@@ -75,7 +75,7 @@ A small strip at the top of the screen. It shows one thing, the one that matters
 <a href="docs/FEATURES.md#f3">More about it</a>
 
 ### Notifications
-<p align="center"><a href="docs/img/en/notifications.jpg"><img src="docs/img/en/notifications.jpg" alt="Notifications" width="88%"></a></p>
+<p align="center"><a href="docs/img/en/notifications.webp"><img src="docs/img/en/notifications.webp" alt="Notifications" width="88%"></a></p>
 
 > Every program's notifications in one list.
 
@@ -89,7 +89,7 @@ A small strip at the top of the screen. It shows one thing, the one that matters
 
 <details><summary><b>Headphone and phone battery</b>: Connect your headphones or phone, and the island tells you how much charge is left. The number stays in sight on the island and the dock.</summary>
 
-<p><a href="docs/img/en/hud-gear.jpg"><img src="docs/img/en/hud-gear.jpg" alt="Headphone and phone battery" width="72%"></a></p>
+<p><a href="docs/img/en/hud-gear.webp"><img src="docs/img/en/hud-gear.webp" alt="Headphone and phone battery" width="72%"></a></p>
 
 - Over Bluetooth or a cable; mice and keyboards too.
 - A word at 20% and again at 10%.
@@ -101,7 +101,7 @@ A small strip at the top of the screen. It shows one thing, the one that matters
 
 <details><summary><b>Copy a sign-in code</b>: A notification with a code gets a button with that code. One press copies it.</summary>
 
-<p><a href="docs/img/en/hud-code.jpg"><img src="docs/img/en/hud-code.jpg" alt="Copy a sign-in code" width="72%"></a></p>
+<p><a href="docs/img/en/hud-code.webp"><img src="docs/img/en/hud-code.webp" alt="Copy a sign-in code" width="72%"></a></p>
 
 - Tells a code from a price or a card number.
 - The code is kept out of the clipboard history, ours and Windows'.
@@ -120,7 +120,7 @@ It works with the player you already have, in a program or in the browser.
 <p align="center"><img src="docs/img/videos/music-en.webp" width="820" alt="Music"></p>
 
 <table><tr>
-<td width="56%" valign="top"><a href="docs/img/en/music.jpg"><img src="docs/img/en/music.jpg" alt="Music" width="100%"></a></td>
+<td width="56%" valign="top"><a href="docs/img/en/music.webp"><img src="docs/img/en/music.webp" alt="Music" width="100%"></a></td>
 <td width="44%" valign="top">
 
 ### Music
@@ -152,7 +152,7 @@ One box for programs, windows, files and sums.
 2. Move with the arrow keys and press Enter. The buttons above the results show one kind only.
 3. Type a sum such as `15% of 200` or `12*(3+4)^2`, and click the answer to copy it.
 
-<p align="center"><a href="docs/img/en/search-sum.jpg"><img src="docs/img/en/search-sum.jpg" alt="Search" width="82%"></a></p>
+<p align="center"><a href="docs/img/en/search-sum.webp"><img src="docs/img/en/search-sum.webp" alt="Search" width="82%"></a></p>
 
 <a href="docs/FEATURES.md#f6">More about it</a>
 
@@ -163,7 +163,7 @@ Type or say: volume 30, open Spotify and remind me at 6. It is all done, one aft
 2. Read what it understood under the box, and press Enter.
 3. To say it, press `Ctrl+Alt+K`, speak, and press it again.
 
-<p align="center"><a href="docs/img/en/search-order.jpg"><img src="docs/img/en/search-order.jpg" alt="One order for many things" width="82%"></a></p>
+<p align="center"><a href="docs/img/en/search-order.webp"><img src="docs/img/en/search-order.webp" alt="One order for many things" width="82%"></a></p>
 
 <a href="docs/FEATURES.md#f47">More about it</a>
 
@@ -174,7 +174,7 @@ One box for programs, files, tasks, notes, appointments, meetings, copied words 
 2. Press Inside files above the results to see only those.
 3. Turn that search on in Settings, Search, the first time.
 
-<p align="center"><a href="docs/img/en/search-all.jpg"><img src="docs/img/en/search-all.jpg" alt="Search everything" width="82%"></a></p>
+<p align="center"><a href="docs/img/en/search-all.webp"><img src="docs/img/en/search-all.webp" alt="Search everything" width="82%"></a></p>
 
 <a href="docs/FEATURES.md#f49">More about it</a>
 
@@ -182,7 +182,7 @@ One box for programs, files, tasks, notes, appointments, meetings, copied words 
 
 <details><summary><b>AI</b>: Buttons for Claude, ChatGPT and Gemini, and quick questions answered inside the island.</summary>
 
-<p><a href="docs/img/en/ai-answer.jpg"><img src="docs/img/en/ai-answer.jpg" alt="AI" width="80%"></a></p>
+<p><a href="docs/img/en/ai-answer.webp"><img src="docs/img/en/ai-answer.webp" alt="AI" width="80%"></a></p>
 
 - The question box has its own switch; off, the page holds only your assistants.
 - Add Copilot, Perplexity, DeepSeek, Grok, NotebookLM or any other site.
@@ -194,7 +194,7 @@ One box for programs, files, tasks, notes, appointments, meetings, copied words 
 
 <details><summary><b>My apps</b>: The programs you open every day, on one page.</summary>
 
-<p><a href="docs/img/en/apps.jpg"><img src="docs/img/en/apps.jpg" alt="My apps" width="80%"></a></p>
+<p><a href="docs/img/en/apps.webp"><img src="docs/img/en/apps.webp" alt="My apps" width="80%"></a></p>
 
 - Chosen from the programs installed on your PC.
 - A click opens the program, or brings its window forward.
@@ -205,7 +205,7 @@ One box for programs, files, tasks, notes, appointments, meetings, copied words 
 
 <details><summary><b>Quick look</b>: Choose a file in any folder and press <code dir="ltr">Ctrl+Space</code> to see it without opening it.</summary>
 
-<p><a href="docs/img/en/peek-sunset.jpg"><img src="docs/img/en/peek-sunset.jpg" alt="Quick look" width="80%"></a></p>
+<p><a href="docs/img/en/peek-sunset.webp"><img src="docs/img/en/peek-sunset.webp" alt="Quick look" width="80%"></a></p>
 
 - Pictures, films, sound, PDF, Word, Excel, PowerPoint, text, code, zip files and folders.
 - Move with the arrow keys and the look follows. `Esc` closes it.
@@ -225,7 +225,7 @@ Capture it, record it, draw on it, and turn a file into another kind. All of it 
 <p align="center"><img src="docs/img/videos/record-en.webp" width="820" alt="Screen, recording and files"></p>
 
 <table><tr>
-<td width="56%" valign="top"><a href="docs/img/en/tools.jpg"><img src="docs/img/en/tools.jpg" alt="Capture and record" width="100%"></a></td>
+<td width="56%" valign="top"><a href="docs/img/en/tools.webp"><img src="docs/img/en/tools.webp" alt="Capture and record" width="100%"></a></td>
 <td width="44%" valign="top">
 
 ### Capture and record
@@ -254,11 +254,11 @@ Drop a file and pick a kind. All of it happens on your PC.
 <a href="docs/FEATURES.md#f16">More about it</a>
 
 </td>
-<td width="56%" valign="top"><a href="docs/img/en/tools-convert.jpg"><img src="docs/img/en/tools-convert.jpg" alt="Convert and trim files" width="100%"></a></td>
+<td width="56%" valign="top"><a href="docs/img/en/tools-convert.webp"><img src="docs/img/en/tools-convert.webp" alt="Convert and trim files" width="100%"></a></td>
 </tr></table>
 
 <table><tr>
-<td width="56%" valign="top"><a href="docs/img/en/draw.jpg"><img src="docs/img/en/draw.jpg" alt="Draw on pictures" width="100%"></a></td>
+<td width="56%" valign="top"><a href="docs/img/en/draw.webp"><img src="docs/img/en/draw.webp" alt="Draw on pictures" width="100%"></a></td>
 <td width="44%" valign="top">
 
 ### Draw on pictures
@@ -276,7 +276,7 @@ Opens after any screenshot.
 
 <details><summary><b>File shelf</b>: A place to leave files while you move between programs.</summary>
 
-<p><a href="docs/img/en/shelf.jpg"><img src="docs/img/en/shelf.jpg" alt="File shelf" width="80%"></a></p>
+<p><a href="docs/img/en/shelf.webp"><img src="docs/img/en/shelf.webp" alt="File shelf" width="80%"></a></p>
 
 - Drop files on the island, then drag them out into any folder, program or email.
 - Copy or move, pick several, right-click to open or convert. Kept after a restart.
@@ -287,7 +287,7 @@ Opens after any screenshot.
 
 <details><summary><b>Mirror</b>: See yourself and check the microphone before a meeting.</summary>
 
-<p><a href="docs/img/en/mirror.jpg"><img src="docs/img/en/mirror.jpg" alt="Mirror" width="80%"></a></p>
+<p><a href="docs/img/en/mirror.webp"><img src="docs/img/en/mirror.webp" alt="Mirror" width="80%"></a></p>
 
 - Camera and microphone are on only while the window is open. Nothing is recorded.
 
@@ -297,7 +297,7 @@ Opens after any screenshot.
 
 <details><summary><b>Teleprompter</b>: Your words scroll under the camera while you record or present.</summary>
 
-<p><a href="docs/img/en/prompter.jpg"><img src="docs/img/en/prompter.jpg" alt="Teleprompter" width="80%"></a></p>
+<p><a href="docs/img/en/prompter.webp"><img src="docs/img/en/prompter.webp" alt="Teleprompter" width="80%"></a></p>
 
 - Paste, press play, and set the speed and size.
 - Pause or start over with one press.
@@ -316,7 +316,7 @@ Change the desktop, the island and the dock together, or each one alone.
 <p align="center"><img src="docs/img/videos/look-en.webp" width="820" alt="Wallpapers and themes"></p>
 
 ### Wallpapers
-<p align="center"><a href="docs/img/en/wallpapers.jpg"><img src="docs/img/en/wallpapers.jpg" alt="Wallpapers" width="88%"></a></p>
+<p align="center"><a href="docs/img/en/wallpapers.webp"><img src="docs/img/en/wallpapers.webp" alt="Wallpapers" width="88%"></a></p>
 
 > One click and it is on your desktop, or on the island.
 
@@ -330,7 +330,7 @@ Change the desktop, the island and the dock together, or each one alone.
 <a href="docs/FEATURES.md#f14">More about it</a>
 
 ### Make your own theme
-<p align="center"><a href="docs/img/en/settings-studio.jpg"><img src="docs/img/en/settings-studio.jpg" alt="Make your own theme" width="88%"></a></p>
+<p align="center"><a href="docs/img/en/settings-studio.webp"><img src="docs/img/en/settings-studio.webp" alt="Make your own theme" width="88%"></a></p>
 
 > Pick the colours, see them on the island at once, and send the theme to a friend as a short code.
 
@@ -342,7 +342,7 @@ Change the desktop, the island and the dock together, or each one alone.
 ### 77 ready themes
 Twelve of them are here. The rest are on [their own page](docs/THEMES.md).
 
-<p align="center"><a href="docs/THEMES.md"><img src="docs/img/themes.jpg" width="88%" alt="Twelve of the themes"></a></p>
+<p align="center"><a href="docs/THEMES.md"><img src="docs/img/themes.webp" width="88%" alt="Twelve of the themes"></a></p>
 
 
 ---
@@ -354,7 +354,7 @@ Appointments, tasks, notes and prayers, typed the way you say them.
 <p align="center"><img src="docs/img/videos/day-en.webp" width="820" alt="Your day"></p>
 
 <table><tr>
-<td width="56%" valign="top"><a href="docs/img/en/brief.jpg"><img src="docs/img/en/brief.jpg" alt="My day" width="100%"></a></td>
+<td width="56%" valign="top"><a href="docs/img/en/brief.webp"><img src="docs/img/en/brief.webp" alt="My day" width="100%"></a></td>
 <td width="44%" valign="top">
 
 ### My day
@@ -381,11 +381,11 @@ The month, the day you pick, and reminders typed the way you say them.
 <a href="docs/FEATURES.md#f9">More about it</a>
 
 </td>
-<td width="56%" valign="top"><a href="docs/img/en/calendar-new.jpg"><img src="docs/img/en/calendar-new.jpg" alt="Calendar and reminders" width="100%"></a></td>
+<td width="56%" valign="top"><a href="docs/img/en/calendar-new.webp"><img src="docs/img/en/calendar-new.webp" alt="Calendar and reminders" width="100%"></a></td>
 </tr></table>
 
 <table><tr>
-<td width="56%" valign="top"><a href="docs/img/en/todo.jpg"><img src="docs/img/en/todo.jpg" alt="To-do" width="100%"></a></td>
+<td width="56%" valign="top"><a href="docs/img/en/todo.webp"><img src="docs/img/en/todo.webp" alt="To-do" width="100%"></a></td>
 <td width="44%" valign="top">
 
 ### To-do
@@ -411,11 +411,11 @@ Saved while you type.
 <a href="docs/FEATURES.md#f11">More about it</a>
 
 </td>
-<td width="56%" valign="top"><a href="docs/img/en/notes.jpg"><img src="docs/img/en/notes.jpg" alt="Notes" width="100%"></a></td>
+<td width="56%" valign="top"><a href="docs/img/en/notes.webp"><img src="docs/img/en/notes.webp" alt="Notes" width="100%"></a></td>
 </tr></table>
 
 <table><tr>
-<td width="56%" valign="top"><a href="docs/img/en/prayer.jpg"><img src="docs/img/en/prayer.jpg" alt="Prayer times" width="100%"></a></td>
+<td width="56%" valign="top"><a href="docs/img/en/prayer.webp"><img src="docs/img/en/prayer.webp" alt="Prayer times" width="100%"></a></td>
 <td width="44%" valign="top">
 
 ### Prayer times
@@ -433,7 +433,7 @@ A countdown to the next prayer, with an alert before it and at its time.
 
 <details><summary><b>Widgets</b>: Small cards for what you look at all day.</summary>
 
-<p><a href="docs/img/en/widgets.jpg"><img src="docs/img/en/widgets.jpg" alt="Widgets" width="80%"></a></p>
+<p><a href="docs/img/en/widgets.webp"><img src="docs/img/en/widgets.webp" alt="Widgets" width="80%"></a></p>
 
 - Weather for five days, a focus timer with breaks, a stopwatch, and a timer from 5 to 60 minutes.
 - Free space, keep awake, and a countdown to an important day.
@@ -444,7 +444,7 @@ A countdown to the next prayer, with an alert before it and at its time.
 
 <details><summary><b>Matches</b>: Your team's last and next match, and the score while it is played.</summary>
 
-<p><a href="docs/img/en/live.jpg"><img src="docs/img/en/live.jpg" alt="Matches" width="80%"></a></p>
+<p><a href="docs/img/en/live.webp"><img src="docs/img/en/live.webp" alt="Matches" width="80%"></a></p>
 
 - Pick your team once. The score shows on the closed island.
 
@@ -454,7 +454,7 @@ A countdown to the next prayer, with an alert before it and at its time.
 
 <details><summary><b>Currencies and gold</b>: Exchange rates and gold by the gram, renewed every hour, on the same tab as the matches.</summary>
 
-<p><a href="docs/img/en/settings-live.jpg"><img src="docs/img/en/settings-live.jpg" alt="Currencies and gold" width="80%"></a></p>
+<p><a href="docs/img/en/settings-live.webp"><img src="docs/img/en/settings-live.webp" alt="Currencies and gold" width="80%"></a></p>
 
 - Gold of 24, 21 and 18 carats; dollar, euro, riyal and others.
 
@@ -464,7 +464,7 @@ A countdown to the next prayer, with an alert before it and at its time.
 
 <details><summary><b>Google sign-in</b>: One button for tasks, calendar and notes.</summary>
 
-<p><a href="docs/img/en/settings-google-guide.jpg"><img src="docs/img/en/settings-google-guide.jpg" alt="Google sign-in" width="80%"></a></p>
+<p><a href="docs/img/en/settings-google-guide.webp"><img src="docs/img/en/settings-google-guide.webp" alt="Google sign-in" width="80%"></a></p>
 
 - The first time, it walks you through Google's own setup, picks up the file as soon as it is downloaded, and goes on to the sign-in.
 - Your password is typed on Google's page. StillCue only sees the Drive files it made.
@@ -488,7 +488,7 @@ Translate it, say it, or have it written down for you.
 1. Press `Ctrl+Shift+Y` and drag over the words.
 2. Or type or paste them in the tab.
 
-<p align="center"><a href="docs/img/en/translate.jpg"><img src="docs/img/en/translate.jpg" alt="Translate anything" width="82%"></a></p>
+<p align="center"><a href="docs/img/en/translate.webp"><img src="docs/img/en/translate.webp" alt="Translate anything" width="82%"></a></p>
 
 <a href="docs/FEATURES.md#f28">More about it</a>
 
@@ -499,7 +499,7 @@ Records you and the others in Zoom, Meet or any program, and writes it down.
 2. Press Stop and write it when it ends, and carry on with your work.
 3. Read the conversation, then add the tasks to your list or save it as a file.
 
-<p align="center"><a href="docs/img/en/speech-open.jpg"><img src="docs/img/en/speech-open.jpg" alt="Meetings" width="82%"></a></p>
+<p align="center"><a href="docs/img/en/speech-open.webp"><img src="docs/img/en/speech-open.webp" alt="Meetings" width="82%"></a></p>
 
 <a href="docs/FEATURES.md#f39">More about it</a>
 
@@ -510,7 +510,7 @@ The words of any film, written under it.
 2. Choose the same language, Arabic, English or two lines.
 3. Choose a film with the words on it, or only an `SRT` file.
 
-<p align="center"><a href="docs/img/en/speech-captions.jpg"><img src="docs/img/en/speech-captions.jpg" alt="Captions" width="82%"></a></p>
+<p align="center"><a href="docs/img/en/speech-captions.webp"><img src="docs/img/en/speech-captions.webp" alt="Captions" width="82%"></a></p>
 
 <a href="docs/FEATURES.md#f40">More about it</a>
 
@@ -518,7 +518,7 @@ The words of any film, written under it.
 
 <details><summary><b>Voice typing</b>: <code dir="ltr">Ctrl+Shift+U</code>, speak, and it is typed in any program.</summary>
 
-<p><a href="docs/img/en/closed-voice.jpg"><img src="docs/img/en/closed-voice.jpg" alt="Voice typing" width="72%"></a></p>
+<p><a href="docs/img/en/closed-voice.webp"><img src="docs/img/en/closed-voice.webp" alt="Voice typing" width="72%"></a></p>
 
 - Arabic and English. Your voice never leaves the PC.
 
@@ -528,7 +528,7 @@ The words of any film, written under it.
 
 <details><summary><b>Text shortcuts</b>: Type a short word in any program and it becomes your address or a whole reply.</summary>
 
-<p><a href="docs/img/en/settings-snips.jpg"><img src="docs/img/en/settings-snips.jpg" alt="Text shortcuts" width="80%"></a></p>
+<p><a href="docs/img/en/settings-snips.webp"><img src="docs/img/en/settings-snips.webp" alt="Text shortcuts" width="80%"></a></p>
 
 - Takes today's date, the time, and several lines.
 - Works in Arabic and English.
@@ -547,7 +547,7 @@ The switches you use every day, your windows in order, and who is using the proc
 <p align="center"><img src="docs/img/videos/pc-en.webp" width="820" alt="Your PC"></p>
 
 <table><tr>
-<td width="56%" valign="top"><a href="docs/img/en/controls.jpg"><img src="docs/img/en/controls.jpg" alt="Quick controls" width="100%"></a></td>
+<td width="56%" valign="top"><a href="docs/img/en/controls.webp"><img src="docs/img/en/controls.webp" alt="Quick controls" width="100%"></a></td>
 <td width="44%" valign="top">
 
 ### Quick controls
@@ -576,11 +576,11 @@ Everything you copied. Click an item to paste it where you were.
 <a href="docs/FEATURES.md#f20">More about it</a>
 
 </td>
-<td width="56%" valign="top"><a href="docs/img/en/clipboard.jpg"><img src="docs/img/en/clipboard.jpg" alt="Clipboard" width="100%"></a></td>
+<td width="56%" valign="top"><a href="docs/img/en/clipboard.webp"><img src="docs/img/en/clipboard.webp" alt="Clipboard" width="100%"></a></td>
 </tr></table>
 
 <table><tr>
-<td width="56%" valign="top"><a href="docs/img/en/layouts.jpg"><img src="docs/img/en/layouts.jpg" alt="Window layouts" width="100%"></a></td>
+<td width="56%" valign="top"><a href="docs/img/en/layouts.webp"><img src="docs/img/en/layouts.webp" alt="Window layouts" width="100%"></a></td>
 <td width="44%" valign="top">
 
 ### Window layouts
@@ -608,14 +608,14 @@ When my headphones connect, play music. When the battery is below 20, lower the 
 <a href="docs/FEATURES.md#f48">More about it</a>
 
 </td>
-<td width="56%" valign="top"><a href="docs/img/en/settings-rules.jpg"><img src="docs/img/en/settings-rules.jpg" alt="Rules: when this, do that" width="100%"></a></td>
+<td width="56%" valign="top"><a href="docs/img/en/settings-rules.webp"><img src="docs/img/en/settings-rules.webp" alt="Rules: when this, do that" width="100%"></a></td>
 </tr></table>
 
 **Also here.** Press a name to see it:
 
 <details><summary><b>Modes</b>: Work, study, play and wind down. One press sets up the PC, another puts it back.</summary>
 
-<p><a href="docs/img/en/modes.jpg"><img src="docs/img/en/modes.jpg" alt="Modes" width="80%"></a></p>
+<p><a href="docs/img/en/modes.webp"><img src="docs/img/en/modes.webp" alt="Modes" width="80%"></a></p>
 
 - Each opens its programs and sets sound, brightness and performance.
 - It can also silence popups, start the focus timer and warm the screen.
@@ -626,7 +626,7 @@ When my headphones connect, play music. When the battery is below 20, lower the 
 
 <details><summary><b>Modes by themselves</b>: A mode starts on its own, and puts everything back when its time ends.</summary>
 
-<p><a href="docs/img/en/settings-modes.jpg"><img src="docs/img/en/settings-modes.jpg" alt="Modes by themselves" width="80%"></a></p>
+<p><a href="docs/img/en/settings-modes.webp"><img src="docs/img/en/settings-modes.webp" alt="Modes by themselves" width="80%"></a></p>
 
 - On a Wi-Fi network, such as the one at work.
 - Between two hours, on the days you pick.
@@ -638,7 +638,7 @@ When my headphones connect, play music. When the battery is below 20, lower the 
 
 <details><summary><b>Task manager</b>: Processor, memory, graphics card, disk and network, and the programs behind them.</summary>
 
-<p><a href="docs/img/en/system.jpg"><img src="docs/img/en/system.jpg" alt="Task manager" width="80%"></a></p>
+<p><a href="docs/img/en/system.webp"><img src="docs/img/en/system.webp" alt="Task manager" width="80%"></a></p>
 
 - Sort by memory or processor, and end a program that hangs.
 - Temperature, where the PC reports it.
@@ -649,7 +649,7 @@ When my headphones connect, play music. When the battery is below 20, lower the 
 
 <details><summary><b>Screen time</b>: How long you were at the PC, and in which programs and sites.</summary>
 
-<p><a href="docs/img/en/screentime.jpg"><img src="docs/img/en/screentime.jpg" alt="Screen time" width="80%"></a></p>
+<p><a href="docs/img/en/screentime.webp"><img src="docs/img/en/screentime.webp" alt="Screen time" width="80%"></a></p>
 
 - Today by the hour, the last 7 days and the average. It stops counting after 3 minutes away.
 - A daily limit for any program or site, with a reminder when it is used up.
@@ -660,7 +660,7 @@ When my headphones connect, play music. When the battery is below 20, lower the 
 
 <details><summary><b>PC guard</b>: Tells you about a strange program, or one that eats the processor.</summary>
 
-<p><a href="docs/img/en/care.jpg"><img src="docs/img/en/care.jpg" alt="PC guard" width="80%"></a></p>
+<p><a href="docs/img/en/care.webp"><img src="docs/img/en/care.webp" alt="PC guard" width="80%"></a></p>
 
 - Says why it is suspicious: a random name, an odd place, no signature, or hidden.
 - End it, open its folder, scan it with Windows Security, or say it is yours.
@@ -671,7 +671,7 @@ When my headphones connect, play music. When the battery is below 20, lower the 
 
 <details><summary><b>Clean-up</b>: Temporary files, your biggest files, and what starts with Windows.</summary>
 
-<p><a href="docs/img/en/care-clean.jpg"><img src="docs/img/en/care-clean.jpg" alt="Clean-up" width="80%"></a></p>
+<p><a href="docs/img/en/care-clean.webp"><img src="docs/img/en/care-clean.webp" alt="Clean-up" width="80%"></a></p>
 
 - Deletes only old temporary files, and empties the Recycle Bin after Windows asks you.
 - Your 40 biggest files, and a switch for each program that starts with Windows.
@@ -682,7 +682,7 @@ When my headphones connect, play music. When the battery is below 20, lower the 
 
 <details><summary><b>Power</b>: Lock, sleep, screen off, restart, shut down and sign out.</summary>
 
-<p><a href="docs/img/en/power.jpg"><img src="docs/img/en/power.jpg" alt="Power" width="80%"></a></p>
+<p><a href="docs/img/en/power.webp"><img src="docs/img/en/power.webp" alt="Power" width="80%"></a></p>
 
 - Counts 5 seconds before shutting down; a second press cancels.
 - Hibernate can be added in Settings, Power.
@@ -702,7 +702,7 @@ The same look as the island, at the bottom of the screen and on the desktop itse
 <p align="center"><img src="docs/img/videos/dock-en.webp" width="820" alt="The dock and the desktop"></p>
 
 ### The dock
-<p align="center"><a href="docs/img/en/dock-hover.jpg"><img src="docs/img/en/dock-hover.jpg" alt="The dock" width="88%"></a></p>
+<p align="center"><a href="docs/img/en/dock-hover.webp"><img src="docs/img/en/dock-hover.webp" alt="The dock" width="88%"></a></p>
 
 > Same look as the island: attached or floating, at the bottom, left or right.
 
@@ -714,7 +714,7 @@ The same look as the island, at the bottom of the screen and on the desktop itse
 <a href="docs/FEATURES.md#f4">More about it</a>
 
 ### Desktop cards
-<p align="center"><a href="docs/img/en/desk.jpg"><img src="docs/img/en/desk.jpg" alt="Desktop cards" width="88%"></a></p>
+<p align="center"><a href="docs/img/en/desk.webp"><img src="docs/img/en/desk.webp" alt="Desktop cards" width="88%"></a></p>
 
 > The clock, the weather, your tasks, the next prayer and today's appointments, on the desktop itself.
 
@@ -732,7 +732,7 @@ The same look as the island, at the bottom of the screen and on the desktop itse
 No app to install on it. A code to scan, and that is all.
 
 <table><tr>
-<td width="56%" valign="top"><a href="docs/img/en/phone.jpg"><img src="docs/img/en/phone.jpg" alt="Phone link" width="100%"></a></td>
+<td width="56%" valign="top"><a href="docs/img/en/phone.webp"><img src="docs/img/en/phone.webp" alt="Phone link" width="100%"></a></td>
 <td width="44%" valign="top">
 
 ### Phone link
@@ -758,7 +758,7 @@ The phone link's page shows your to-do list: tick a task, or write a new one.
 <a href="docs/FEATURES.md#f44">More about it</a>
 
 </td>
-<td width="56%" valign="top"><a href="docs/img/en/phone-page.jpg"><img src="docs/img/en/phone-page.jpg" alt="Your tasks on the phone" width="100%"></a></td>
+<td width="56%" valign="top"><a href="docs/img/en/phone-page.webp"><img src="docs/img/en/phone-page.webp" alt="Your tasks on the phone" width="100%"></a></td>
 </tr></table>
 
 
@@ -771,7 +771,7 @@ Nothing here is forced on you. Each feature has a switch, and the pages are in t
 <p align="center"><img src="docs/img/videos/yours-en.webp" width="820" alt="Yours to change"></p>
 
 ### A switch for everything
-<p align="center"><a href="docs/img/en/settings-extras.jpg"><img src="docs/img/en/settings-extras.jpg" alt="A switch for everything" width="88%"></a></p>
+<p align="center"><a href="docs/img/en/settings-extras.webp"><img src="docs/img/en/settings-extras.webp" alt="A switch for everything" width="88%"></a></p>
 
 > 29 extras on one page. What you turn off leaves the island and Settings and stops working, until you want it back.
 
@@ -782,7 +782,7 @@ Nothing here is forced on you. Each feature has a switch, and the pages are in t
 <a href="docs/FEATURES.md#f54">More about it</a>
 
 ### Search in Settings
-<p align="center"><a href="docs/img/en/settings-search.jpg"><img src="docs/img/en/settings-search.jpg" alt="Search in Settings" width="88%"></a></p>
+<p align="center"><a href="docs/img/en/settings-search.webp"><img src="docs/img/en/settings-search.webp" alt="Search in Settings" width="88%"></a></p>
 
 > Type a word, such as brightness or theme, and the results show while you type.
 
@@ -795,7 +795,7 @@ Nothing here is forced on you. Each feature has a switch, and the pages are in t
 
 <details><summary><b>First start</b>: Three steps, shown once. Nothing starts and nothing is read before them.</summary>
 
-<p><a href="docs/img/en/welcome-uses.jpg"><img src="docs/img/en/welcome-uses.jpg" alt="First start" width="80%"></a></p>
+<p><a href="docs/img/en/welcome-uses.webp"><img src="docs/img/en/welcome-uses.webp" alt="First start" width="80%"></a></p>
 
 - Pick a look and a language, whether it starts with Windows, and whether the dock replaces the taskbar.
 - What you use the PC for: study, work, design, games, everyday things, prayer times. It starts with the pages and extras that fit, and the rest is a switch away. You can also make a use of your own.
@@ -808,7 +808,7 @@ Nothing here is forced on you. Each feature has a switch, and the pages are in t
 
 <details><summary><b>Updates from inside</b>: Tells you when a new version is out, and installs it with one press.</summary>
 
-<p><a href="docs/img/en/settings-update.jpg"><img src="docs/img/en/settings-update.jpg" alt="Updates from inside" width="80%"></a></p>
+<p><a href="docs/img/en/settings-update.webp"><img src="docs/img/en/settings-update.webp" alt="Updates from inside" width="80%"></a></p>
 
 - **Check for updates** is in Settings and in the menu beside the clock.
 - One press downloads the new version, checks that the file is whole, installs it and opens the program again.
@@ -820,7 +820,7 @@ Nothing here is forced on you. Each feature has a switch, and the pages are in t
 
 <details><summary><b>Move to a new PC</b>: All your settings and lists in one file, back with one press.</summary>
 
-<p><a href="docs/img/en/settings-move.jpg"><img src="docs/img/en/settings-move.jpg" alt="Move to a new PC" width="80%"></a></p>
+<p><a href="docs/img/en/settings-move.webp"><img src="docs/img/en/settings-move.webp" alt="Move to a new PC" width="80%"></a></p>
 
 - Settings, modes, shortcuts, tasks, notes and meetings.
 - A list of your programs too, which it can install on the new PC.

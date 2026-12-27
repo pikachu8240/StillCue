@@ -9,61 +9,61 @@
 
 ## Dark
 <table>
-<tr><td width="33%" align="center"><img src="img/themes/stillcue.jpg" alt="StillCue"><br>StillCue</td><td width="33%" align="center"><img src="img/themes/lantern.jpg" alt="Lantern"><br>Lantern</td><td width="33%" align="center"><img src="img/themes/sea.jpg" alt="Sea"><br>Sea</td></tr>
-<tr><td width="33%" align="center"><img src="img/themes/graphite.jpg" alt="Graphite"><br>Graphite</td><td width="33%" align="center"><img src="img/themes/mono.jpg" alt="Mono"><br>Mono</td><td width="33%" align="center"><img src="img/themes/carbon.jpg" alt="Carbon"><br>Carbon</td></tr>
-<tr><td width="33%" align="center"><img src="img/themes/midnight.jpg" alt="Midnight"><br>Midnight</td><td width="33%" align="center"><img src="img/themes/coffee.jpg" alt="Coffee"><br>Coffee</td><td width="33%" align="center"><img src="img/themes/terminal.jpg" alt="Terminal"><br>Terminal</td></tr>
-<tr><td width="33%" align="center"><img src="img/themes/slate.jpg" alt="Slate"><br>Slate</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/stillcue.webp" alt="StillCue"><br>StillCue</td><td width="33%" align="center"><img src="img/themes/lantern.webp" alt="Lantern"><br>Lantern</td><td width="33%" align="center"><img src="img/themes/sea.webp" alt="Sea"><br>Sea</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/graphite.webp" alt="Graphite"><br>Graphite</td><td width="33%" align="center"><img src="img/themes/mono.webp" alt="Mono"><br>Mono</td><td width="33%" align="center"><img src="img/themes/carbon.webp" alt="Carbon"><br>Carbon</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/midnight.webp" alt="Midnight"><br>Midnight</td><td width="33%" align="center"><img src="img/themes/coffee.webp" alt="Coffee"><br>Coffee</td><td width="33%" align="center"><img src="img/themes/terminal.webp" alt="Terminal"><br>Terminal</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/slate.webp" alt="Slate"><br>Slate</td></tr>
 </table>
 
 ## Glass
 <table>
-<tr><td width="33%" align="center"><img src="img/themes/glass.jpg" alt="Glass"><br>Glass</td><td width="33%" align="center"><img src="img/themes/frost.jpg" alt="Light glass"><br>Light glass</td><td width="33%" align="center"><img src="img/themes/ocean.jpg" alt="Ocean glass"><br>Ocean glass</td></tr>
-<tr><td width="33%" align="center"><img src="img/themes/aurora.jpg" alt="Aurora glass"><br>Aurora glass</td><td width="33%" align="center"><img src="img/themes/plum.jpg" alt="Plum glass"><br>Plum glass</td><td width="33%" align="center"><img src="img/themes/ember.jpg" alt="Ember glass"><br>Ember glass</td></tr>
-<tr><td width="33%" align="center"><img src="img/themes/honey.jpg" alt="Honey glass"><br>Honey glass</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/glass.webp" alt="Glass"><br>Glass</td><td width="33%" align="center"><img src="img/themes/frost.webp" alt="Light glass"><br>Light glass</td><td width="33%" align="center"><img src="img/themes/ocean.webp" alt="Ocean glass"><br>Ocean glass</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/aurora.webp" alt="Aurora glass"><br>Aurora glass</td><td width="33%" align="center"><img src="img/themes/plum.webp" alt="Plum glass"><br>Plum glass</td><td width="33%" align="center"><img src="img/themes/ember.webp" alt="Ember glass"><br>Ember glass</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/honey.webp" alt="Honey glass"><br>Honey glass</td></tr>
 </table>
 
 ## Colours
 <table>
-<tr><td width="33%" align="center"><img src="img/themes/nile.jpg" alt="Nile"><br>Nile</td><td width="33%" align="center"><img src="img/themes/palm.jpg" alt="Palm"><br>Palm</td><td width="33%" align="center"><img src="img/themes/desert.jpg" alt="Desert"><br>Desert</td></tr>
-<tr><td width="33%" align="center"><img src="img/themes/rose.jpg" alt="Rose"><br>Rose</td><td width="33%" align="center"><img src="img/themes/violet.jpg" alt="Violet"><br>Violet</td><td width="33%" align="center"><img src="img/themes/pharaoh.jpg" alt="Pharaoh"><br>Pharaoh</td></tr>
-<tr><td width="33%" align="center"><img src="img/themes/teal.jpg" alt="Turquoise"><br>Turquoise</td><td width="33%" align="center"><img src="img/themes/wine.jpg" alt="Burgundy"><br>Burgundy</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/nile.webp" alt="Nile"><br>Nile</td><td width="33%" align="center"><img src="img/themes/palm.webp" alt="Palm"><br>Palm</td><td width="33%" align="center"><img src="img/themes/desert.webp" alt="Desert"><br>Desert</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/rose.webp" alt="Rose"><br>Rose</td><td width="33%" align="center"><img src="img/themes/violet.webp" alt="Violet"><br>Violet</td><td width="33%" align="center"><img src="img/themes/pharaoh.webp" alt="Pharaoh"><br>Pharaoh</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/teal.webp" alt="Turquoise"><br>Turquoise</td><td width="33%" align="center"><img src="img/themes/wine.webp" alt="Burgundy"><br>Burgundy</td></tr>
 </table>
 
 ## Gradients
 <table>
-<tr><td width="33%" align="center"><img src="img/themes/sunset.jpg" alt="Sunset"><br>Sunset</td><td width="33%" align="center"><img src="img/themes/dawn.jpg" alt="Dawn"><br>Dawn</td><td width="33%" align="center"><img src="img/themes/deep.jpg" alt="Deep sea"><br>Deep sea</td></tr>
-<tr><td width="33%" align="center"><img src="img/themes/nebula.jpg" alt="Nebula"><br>Nebula</td><td width="33%" align="center"><img src="img/themes/forest.jpg" alt="Forest"><br>Forest</td><td width="33%" align="center"><img src="img/themes/lava.jpg" alt="Lava"><br>Lava</td></tr>
-<tr><td width="33%" align="center"><img src="img/themes/neon.jpg" alt="Neon"><br>Neon</td><td width="33%" align="center"><img src="img/themes/steel.jpg" alt="Steel"><br>Steel</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/sunset.webp" alt="Sunset"><br>Sunset</td><td width="33%" align="center"><img src="img/themes/dawn.webp" alt="Dawn"><br>Dawn</td><td width="33%" align="center"><img src="img/themes/deep.webp" alt="Deep sea"><br>Deep sea</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/nebula.webp" alt="Nebula"><br>Nebula</td><td width="33%" align="center"><img src="img/themes/forest.webp" alt="Forest"><br>Forest</td><td width="33%" align="center"><img src="img/themes/lava.webp" alt="Lava"><br>Lava</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/neon.webp" alt="Neon"><br>Neon</td><td width="33%" align="center"><img src="img/themes/steel.webp" alt="Steel"><br>Steel</td></tr>
 </table>
 
 ## Heroes
 <table>
-<tr><td width="33%" align="center"><img src="img/themes/iron.jpg" alt="Iron"><br>Iron</td><td width="33%" align="center"><img src="img/themes/spider.jpg" alt="Spider"><br>Spider</td><td width="33%" align="center"><img src="img/themes/thunder.jpg" alt="Thunder"><br>Thunder</td></tr>
-<tr><td width="33%" align="center"><img src="img/themes/bat.jpg" alt="Night hero"><br>Night hero</td><td width="33%" align="center"><img src="img/themes/gamma.jpg" alt="Gamma"><br>Gamma</td><td width="33%" align="center"><img src="img/themes/shield.jpg" alt="Shield"><br>Shield</td></tr>
-<tr><td width="33%" align="center"><img src="img/themes/claws.jpg" alt="Claws"><br>Claws</td><td width="33%" align="center"><img src="img/themes/merc.jpg" alt="Red ninja"><br>Red ninja</td><td width="33%" align="center"><img src="img/themes/panther.jpg" alt="Panther"><br>Panther</td></tr>
-<tr><td width="33%" align="center"><img src="img/themes/sorcerer.jpg" alt="Sorcerer"><br>Sorcerer</td><td width="33%" align="center"><img src="img/themes/flash.jpg" alt="Speed"><br>Speed</td><td width="33%" align="center"><img src="img/themes/sky-hero.jpg" alt="Sky hero"><br>Sky hero</td></tr>
-<tr><td width="33%" align="center"><img src="img/themes/king-sea.jpg" alt="Sea king"><br>Sea king</td><td width="33%" align="center"><img src="img/themes/trickster.jpg" alt="Trickster"><br>Trickster</td><td width="33%" align="center"><img src="img/themes/ring.jpg" alt="Green ring"><br>Green ring</td></tr>
-<tr><td width="33%" align="center"><img src="img/themes/warrior.jpg" alt="Warrior"><br>Warrior</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/iron.webp" alt="Iron"><br>Iron</td><td width="33%" align="center"><img src="img/themes/spider.webp" alt="Spider"><br>Spider</td><td width="33%" align="center"><img src="img/themes/thunder.webp" alt="Thunder"><br>Thunder</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/bat.webp" alt="Night hero"><br>Night hero</td><td width="33%" align="center"><img src="img/themes/gamma.webp" alt="Gamma"><br>Gamma</td><td width="33%" align="center"><img src="img/themes/shield.webp" alt="Shield"><br>Shield</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/claws.webp" alt="Claws"><br>Claws</td><td width="33%" align="center"><img src="img/themes/merc.webp" alt="Red ninja"><br>Red ninja</td><td width="33%" align="center"><img src="img/themes/panther.webp" alt="Panther"><br>Panther</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/sorcerer.webp" alt="Sorcerer"><br>Sorcerer</td><td width="33%" align="center"><img src="img/themes/flash.webp" alt="Speed"><br>Speed</td><td width="33%" align="center"><img src="img/themes/sky-hero.webp" alt="Sky hero"><br>Sky hero</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/king-sea.webp" alt="Sea king"><br>Sea king</td><td width="33%" align="center"><img src="img/themes/trickster.webp" alt="Trickster"><br>Trickster</td><td width="33%" align="center"><img src="img/themes/ring.webp" alt="Green ring"><br>Green ring</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/warrior.webp" alt="Warrior"><br>Warrior</td></tr>
 </table>
 
 ## Light
 <table>
-<tr><td width="33%" align="center"><img src="img/themes/light.jpg" alt="Light"><br>Light</td><td width="33%" align="center"><img src="img/themes/cream.jpg" alt="Cream"><br>Cream</td><td width="33%" align="center"><img src="img/themes/mint.jpg" alt="Mint"><br>Mint</td></tr>
-<tr><td width="33%" align="center"><img src="img/themes/sky.jpg" alt="Sky"><br>Sky</td><td width="33%" align="center"><img src="img/themes/blossom.jpg" alt="Blossom"><br>Blossom</td><td width="33%" align="center"><img src="img/themes/lilac.jpg" alt="Lilac"><br>Lilac</td></tr>
-<tr><td width="33%" align="center"><img src="img/themes/paper.jpg" alt="Paper"><br>Paper</td><td width="33%" align="center"><img src="img/themes/peach.jpg" alt="Peach"><br>Peach</td><td width="33%" align="center"><img src="img/themes/lemon.jpg" alt="Lemon"><br>Lemon</td></tr>
-<tr><td width="33%" align="center"><img src="img/themes/ice.jpg" alt="Ice"><br>Ice</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/light.webp" alt="Light"><br>Light</td><td width="33%" align="center"><img src="img/themes/cream.webp" alt="Cream"><br>Cream</td><td width="33%" align="center"><img src="img/themes/mint.webp" alt="Mint"><br>Mint</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/sky.webp" alt="Sky"><br>Sky</td><td width="33%" align="center"><img src="img/themes/blossom.webp" alt="Blossom"><br>Blossom</td><td width="33%" align="center"><img src="img/themes/lilac.webp" alt="Lilac"><br>Lilac</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/paper.webp" alt="Paper"><br>Paper</td><td width="33%" align="center"><img src="img/themes/peach.webp" alt="Peach"><br>Peach</td><td width="33%" align="center"><img src="img/themes/lemon.webp" alt="Lemon"><br>Lemon</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/ice.webp" alt="Ice"><br>Ice</td></tr>
 </table>
 
 ## Well known
 <table>
-<tr><td width="33%" align="center"><img src="img/themes/dracula.jpg" alt="Dracula"><br>Dracula</td><td width="33%" align="center"><img src="img/themes/nord.jpg" alt="Nord"><br>Nord</td><td width="33%" align="center"><img src="img/themes/gruvbox.jpg" alt="Gruvbox"><br>Gruvbox</td></tr>
-<tr><td width="33%" align="center"><img src="img/themes/mocha.jpg" alt="Catppuccin"><br>Catppuccin</td><td width="33%" align="center"><img src="img/themes/tokyo.jpg" alt="Tokyo Night"><br>Tokyo Night</td><td width="33%" align="center"><img src="img/themes/pine.jpg" alt="Rosé Pine"><br>Rosé Pine</td></tr>
-<tr><td width="33%" align="center"><img src="img/themes/solar.jpg" alt="Solarized"><br>Solarized</td><td width="33%" align="center"><img src="img/themes/ever.jpg" alt="Everforest"><br>Everforest</td><td width="33%" align="center"><img src="img/themes/onedark.jpg" alt="One Dark"><br>One Dark</td></tr>
-<tr><td width="33%" align="center"><img src="img/themes/kanagawa.jpg" alt="Kanagawa"><br>Kanagawa</td><td width="33%" align="center"><img src="img/themes/monokai.jpg" alt="Monokai"><br>Monokai</td><td width="33%" align="center"><img src="img/themes/synth.jpg" alt="Synthwave"><br>Synthwave</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/dracula.webp" alt="Dracula"><br>Dracula</td><td width="33%" align="center"><img src="img/themes/nord.webp" alt="Nord"><br>Nord</td><td width="33%" align="center"><img src="img/themes/gruvbox.webp" alt="Gruvbox"><br>Gruvbox</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/mocha.webp" alt="Catppuccin"><br>Catppuccin</td><td width="33%" align="center"><img src="img/themes/tokyo.webp" alt="Tokyo Night"><br>Tokyo Night</td><td width="33%" align="center"><img src="img/themes/pine.webp" alt="Rosé Pine"><br>Rosé Pine</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/solar.webp" alt="Solarized"><br>Solarized</td><td width="33%" align="center"><img src="img/themes/ever.webp" alt="Everforest"><br>Everforest</td><td width="33%" align="center"><img src="img/themes/onedark.webp" alt="One Dark"><br>One Dark</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/kanagawa.webp" alt="Kanagawa"><br>Kanagawa</td><td width="33%" align="center"><img src="img/themes/monokai.webp" alt="Monokai"><br>Monokai</td><td width="33%" align="center"><img src="img/themes/synth.webp" alt="Synthwave"><br>Synthwave</td></tr>
 </table>
 
 ## Egypt
 <table>
-<tr><td width="33%" align="center"><img src="img/themes/giza.jpg" alt="Pyramids"><br>Pyramids</td><td width="33%" align="center"><img src="img/themes/redsea.jpg" alt="Red Sea"><br>Red Sea</td><td width="33%" align="center"><img src="img/themes/khan.jpg" alt="Khan el-Khalili"><br>Khan el-Khalili</td></tr>
-<tr><td width="33%" align="center"><img src="img/themes/siwa.jpg" alt="Siwa"><br>Siwa</td><td width="33%" align="center"><img src="img/themes/corniche.jpg" alt="Corniche at night"><br>Corniche at night</td><td width="33%" align="center"><img src="img/themes/papyrus.jpg" alt="Papyrus"><br>Papyrus</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/giza.webp" alt="Pyramids"><br>Pyramids</td><td width="33%" align="center"><img src="img/themes/redsea.webp" alt="Red Sea"><br>Red Sea</td><td width="33%" align="center"><img src="img/themes/khan.webp" alt="Khan el-Khalili"><br>Khan el-Khalili</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/siwa.webp" alt="Siwa"><br>Siwa</td><td width="33%" align="center"><img src="img/themes/corniche.webp" alt="Corniche at night"><br>Corniche at night</td><td width="33%" align="center"><img src="img/themes/papyrus.webp" alt="Papyrus"><br>Papyrus</td></tr>
 </table>

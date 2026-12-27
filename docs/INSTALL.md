@@ -17,28 +17,28 @@ Press the button above, or take `StillCue_Setup.exe` from the [newest release](h
 ### 2. Open it, and pass the blue window
 Windows may show a blue window, because the installer has no paid signature yet and few people have downloaded it. Press **More info**, and then **Run anyway**. If you would like to be sure first, [check the file](#check).
 
-<p><img src="img/en/setup-blue.jpg" alt="Where to press in the blue window" width="86%"></p>
+<p><img src="img/en/setup-blue.webp" alt="Where to press in the blue window" width="86%"></p>
 <sub>A drawing of the two steps. The real window may look a little different.</sub>
 
 ### 3. The desktop shortcut
 Leave the tick if you want an icon on the desktop, and press **Next**. If it asks for a folder first, leave it as it is.
 
-<p><img src="img/en/setup-1.jpg" alt="The page for the shortcut" width="70%"></p>
+<p><img src="img/en/setup-1.webp" alt="The page for the shortcut" width="620"></p>
 
 ### 4. Install
 Press **Install**.
 
-<p><img src="img/en/setup-2.jpg" alt="Ready to install" width="70%"></p>
+<p><img src="img/en/setup-2.webp" alt="Ready to install" width="620"></p>
 
 ### 5. Wait a moment
 The bar fills in about 20 seconds.
 
-<p><img src="img/en/setup-3.jpg" alt="Installing" width="70%"></p>
+<p><img src="img/en/setup-3.webp" alt="Installing" width="620"></p>
 
 ### 6. Finish
 Leave **Open StillCue now** ticked and press **Finish**.
 
-<p><img src="img/en/setup-4.jpg" alt="Finished" width="70%"></p>
+<p><img src="img/en/setup-4.webp" alt="Finished" width="620"></p>
 
 <a id="first"></a>
 ## The first start
@@ -48,15 +48,15 @@ Three short steps, once. Nothing is read before the last one.
 
 **Step 1: the look, the language, and whether it starts with Windows.**
 
-<p><img src="img/en/welcome.jpg" alt="Step 1: the look, the language, and whether it starts with Windows." width="56%"></p>
+<p><img src="img/en/welcome.webp" alt="Step 1: the look, the language, and whether it starts with Windows." width="56%"></p>
 
 **Step 2: what you use the PC for. The island starts with what fits.**
 
-<p><img src="img/en/welcome-uses.jpg" alt="Step 2: what you use the PC for. The island starts with what fits." width="56%"></p>
+<p><img src="img/en/welcome-uses.webp" alt="Step 2: what you use the PC for. The island starts with what fits." width="56%"></p>
 
 **Step 3: what it may read. Everything can stay off.**
 
-<p><img src="img/en/welcome-access.jpg" alt="Step 3: what it may read. Everything can stay off." width="56%"></p>
+<p><img src="img/en/welcome-access.webp" alt="Step 3: what it may read. Everything can stay off." width="56%"></p>
 
 Then rest the pointer on the island at the top of the screen, and it opens. That is all.
 
@@ -91,7 +91,7 @@ Get-FileHash .\StillCue_Setup.exe -Algorithm SHA256
 ## Update
 StillCue looks for a new version once a day and tells you. One press downloads it, checks it and installs it; your settings and lists stay. You can also ask for it in Settings, Updates, or run a newer installer over the old one.
 
-<p><img src="img/en/settings-update.jpg" alt="Updates" width="78%"></p>
+<p><img src="img/en/settings-update.webp" alt="Updates" width="78%"></p>
 
 <a id="move"></a>
 ## Move to a new PC

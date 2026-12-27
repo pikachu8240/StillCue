@@ -2,7 +2,7 @@
 
 <p align="center"><a href="README.md">English</a> · <b>العربية</b></p>
 
-<p align="center"><img src="docs/img/header-ar.jpg" alt="ستيل كيو: جزيرة وبار لويندوز"></p>
+<p align="center"><img src="docs/img/header-ar.webp" alt="ستيل كيو: جزيرة وبار لويندوز"></p>
 
 <p align="center"><a href="https://github.com/pikachu8240/StillCue/releases/latest"><img src="https://img.shields.io/github/v/release/pikachu8240/StillCue?display_name=release&label=version&color=4fa9ad" alt="version"></a> <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-3d5566" alt="Windows 10 and 11"> <img src="https://img.shields.io/badge/languages-English%20%7C%20%D8%B9%D8%B1%D8%A8%D9%8A-7bb8a8" alt="English and Arabic"> <img src="https://img.shields.io/badge/price-free-d98f4e" alt="free"></p>
 
@@ -56,7 +56,7 @@
 <p align="center"><img src="docs/img/videos/island-ar.webp" width="820" alt="الجزيرة"></p>
 
 ### الجزيرة وهي مقفولة
-<p align="center"><a href="docs/img/ar/closed-music.jpg"><img src="docs/img/ar/closed-music.jpg" alt="الجزيرة وهي مقفولة" width="76%"></a></p>
+<p align="center"><a href="docs/img/ar/closed-music.webp"><img src="docs/img/ar/closed-music.webp" alt="الجزيرة وهي مقفولة" width="76%"></a></p>
 
 > بتعرض أهم حاجة شغالة دلوقتي: الساعة، أو الأغنية، أو الصلاة الجاية، أو الماتش، أو التركيز، أو تسجيل اجتماع.
 
@@ -67,7 +67,7 @@
 <a href="docs/FEATURES.ar.md#f2">تفاصيل أكتر</a>
 
 ### الرسايل المنبثقة
-<p align="center"><a href="docs/img/ar/hud-volume.jpg"><img src="docs/img/ar/hud-volume.jpg" alt="الرسايل المنبثقة" width="76%"></a></p>
+<p align="center"><a href="docs/img/ar/hud-volume.webp"><img src="docs/img/ar/hud-volume.webp" alt="الرسايل المنبثقة" width="76%"></a></p>
 
 > الجزيرة بتكبر ثانيتين وتوريك التغيير، وبعدها ترجع لحجمها.
 
@@ -77,7 +77,7 @@
 <a href="docs/FEATURES.ar.md#f3">تفاصيل أكتر</a>
 
 ### الإشعارات
-<p align="center"><a href="docs/img/ar/notifications.jpg"><img src="docs/img/ar/notifications.jpg" alt="الإشعارات" width="88%"></a></p>
+<p align="center"><a href="docs/img/ar/notifications.webp"><img src="docs/img/ar/notifications.webp" alt="الإشعارات" width="88%"></a></p>
 
 > إشعارات كل البرامج في قايمة واحدة.
 
@@ -91,7 +91,7 @@
 
 <details><summary><b>بطارية السماعة والموبايل</b>: أول ما توصل السماعة أو الموبايل، الجزيرة بتقولك فيها كام في المية. والرقم بيفضل قدامك فوق وفي البار.</summary>
 
-<p><a href="docs/img/ar/hud-gear.jpg"><img src="docs/img/ar/hud-gear.jpg" alt="بطارية السماعة والموبايل" width="72%"></a></p>
+<p><a href="docs/img/ar/hud-gear.webp"><img src="docs/img/ar/hud-gear.webp" alt="بطارية السماعة والموبايل" width="72%"></a></p>
 
 - السماعة والموبايل بالبلوتوث أو بالكابل، والماوس والكيبورد كمان.
 - بينبهك مرة عند 20% ومرة عند 10%.
@@ -103,7 +103,7 @@
 
 <details><summary><b>نسخ كود التأكيد</b>: لما يجيلك إشعار فيه كود، بيظهر جنبه زرار بالكود نفسه. ضغطة وبيتنسخ.</summary>
 
-<p><a href="docs/img/ar/hud-code.jpg"><img src="docs/img/ar/hud-code.jpg" alt="نسخ كود التأكيد" width="72%"></a></p>
+<p><a href="docs/img/ar/hud-code.webp"><img src="docs/img/ar/hud-code.webp" alt="نسخ كود التأكيد" width="72%"></a></p>
 
 - بيفرق بين الكود وبين المبالغ وأرقام الكروت.
 - الكود مش بيتحفظ في الحافظة بتاعة ستيل كيو ولا بتاعة الويندوز.
@@ -122,7 +122,7 @@
 <p align="center"><img src="docs/img/videos/music-ar.webp" width="820" alt="الموسيقى"></p>
 
 <table><tr>
-<td width="56%" valign="top"><a href="docs/img/ar/music.jpg"><img src="docs/img/ar/music.jpg" alt="الموسيقى" width="100%"></a></td>
+<td width="56%" valign="top"><a href="docs/img/ar/music.webp"><img src="docs/img/ar/music.webp" alt="الموسيقى" width="100%"></a></td>
 <td width="44%" valign="top">
 
 ### الموسيقى
@@ -154,7 +154,7 @@
 2. اتحرك بالأسهم واضغط Enter. والزراير اللي فوق النتايج بتخليها نوع واحد.
 3. اكتب مسألة زي <code dir="ltr">15% of 200</code>، واضغط على الناتج يتنسخ.
 
-<p align="center"><a href="docs/img/ar/search-sum.jpg"><img src="docs/img/ar/search-sum.jpg" alt="البحث" width="82%"></a></p>
+<p align="center"><a href="docs/img/ar/search-sum.webp"><img src="docs/img/ar/search-sum.webp" alt="البحث" width="82%"></a></p>
 
 <a href="docs/FEATURES.ar.md#f6">تفاصيل أكتر</a>
 
@@ -165,7 +165,7 @@
 2. اقرا فهم إيه واضغط Enter.
 3. بالصوت: <code dir="ltr">Ctrl+Alt+K</code> واتكلم واضغطه تاني.
 
-<p align="center"><a href="docs/img/ar/search-order.jpg"><img src="docs/img/ar/search-order.jpg" alt="أمر واحد يعمل كل حاجة" width="82%"></a></p>
+<p align="center"><a href="docs/img/ar/search-order.webp"><img src="docs/img/ar/search-order.webp" alt="أمر واحد يعمل كل حاجة" width="82%"></a></p>
 
 <a href="docs/FEATURES.ar.md#f47">تفاصيل أكتر</a>
 
@@ -176,7 +176,7 @@
 2. اضغط جوه الملفات تشوف دول بس.
 3. أول مرة شغل البحث ده من (الإعدادات، البحث).
 
-<p align="center"><a href="docs/img/ar/search-all.jpg"><img src="docs/img/ar/search-all.jpg" alt="البحث في كل حاجة" width="82%"></a></p>
+<p align="center"><a href="docs/img/ar/search-all.webp"><img src="docs/img/ar/search-all.webp" alt="البحث في كل حاجة" width="82%"></a></p>
 
 <a href="docs/FEATURES.ar.md#f49">تفاصيل أكتر</a>
 
@@ -184,7 +184,7 @@
 
 <details><summary><b>الذكاء الاصطناعي</b>: زراير لفتح Claude و ChatGPT و Gemini، وسؤال سريع بيترد عليه جوه الجزيرة.</summary>
 
-<p><a href="docs/img/ar/ai-answer.jpg"><img src="docs/img/ar/ai-answer.jpg" alt="الذكاء الاصطناعي" width="80%"></a></p>
+<p><a href="docs/img/ar/ai-answer.webp"><img src="docs/img/ar/ai-answer.webp" alt="الذكاء الاصطناعي" width="80%"></a></p>
 
 - خانة السؤال ليها مفتاح. لو مقفولة، الصفحة فيها مساعدينك بس.
 - ممكن تضيف Copilot و Perplexity و DeepSeek و Grok و NotebookLM، أو أي موقع تاني.
@@ -196,7 +196,7 @@
 
 <details><summary><b>برامجي</b>: البرامج اللي بتفتحها كل يوم في صفحة واحدة.</summary>
 
-<p><a href="docs/img/ar/apps.jpg"><img src="docs/img/ar/apps.jpg" alt="برامجي" width="80%"></a></p>
+<p><a href="docs/img/ar/apps.webp"><img src="docs/img/ar/apps.webp" alt="برامجي" width="80%"></a></p>
 
 - بتختارها من البرامج المتسطبة على الجهاز بس.
 - ضغطة بتفتح البرنامج، أو بتجيب نافذته لو مفتوح.
@@ -207,7 +207,7 @@
 
 <details><summary><b>النظرة السريعة</b>: اختار ملف في أي فولدر واضغط <code dir="ltr">Ctrl+Space</code>، وهتشوفه من غير ما تفتحه.</summary>
 
-<p><a href="docs/img/ar/peek-sunset.jpg"><img src="docs/img/ar/peek-sunset.jpg" alt="النظرة السريعة" width="80%"></a></p>
+<p><a href="docs/img/ar/peek-sunset.webp"><img src="docs/img/ar/peek-sunset.webp" alt="النظرة السريعة" width="80%"></a></p>
 
 - صور وفيديو وصوت، و PDF ووورد وإكسل وباوربوينت، ونصوص وكود، وملفات مضغوطة وفولدرات.
 - اتحرك بالأسهم في الفولدر، والمعاينة بتمشي معاك. و <code dir="ltr">Esc</code> بيقفلها.
@@ -227,7 +227,7 @@
 <p align="center"><img src="docs/img/videos/record-ar.webp" width="820" alt="الشاشة والتسجيل والملفات"></p>
 
 <table><tr>
-<td width="56%" valign="top"><a href="docs/img/ar/tools.jpg"><img src="docs/img/ar/tools.jpg" alt="الأدوات: تصوير وتسجيل" width="100%"></a></td>
+<td width="56%" valign="top"><a href="docs/img/ar/tools.webp"><img src="docs/img/ar/tools.webp" alt="الأدوات: تصوير وتسجيل" width="100%"></a></td>
 <td width="44%" valign="top">
 
 ### الأدوات: تصوير وتسجيل
@@ -256,11 +256,11 @@
 <a href="docs/FEATURES.ar.md#f16">تفاصيل أكتر</a>
 
 </td>
-<td width="56%" valign="top"><a href="docs/img/ar/tools-convert.jpg"><img src="docs/img/ar/tools-convert.jpg" alt="الأدوات: تحويل الملفات وقصها" width="100%"></a></td>
+<td width="56%" valign="top"><a href="docs/img/ar/tools-convert.webp"><img src="docs/img/ar/tools-convert.webp" alt="الأدوات: تحويل الملفات وقصها" width="100%"></a></td>
 </tr></table>
 
 <table><tr>
-<td width="56%" valign="top"><a href="docs/img/ar/draw.jpg"><img src="docs/img/ar/draw.jpg" alt="الرسم على الصور" width="100%"></a></td>
+<td width="56%" valign="top"><a href="docs/img/ar/draw.webp"><img src="docs/img/ar/draw.webp" alt="الرسم على الصور" width="100%"></a></td>
 <td width="44%" valign="top">
 
 ### الرسم على الصور
@@ -278,7 +278,7 @@
 
 <details><summary><b>رف الملفات</b>: مكان تسيب فيه الملفات شوية وأنت بتتنقل بين البرامج.</summary>
 
-<p><a href="docs/img/ar/shelf.jpg"><img src="docs/img/ar/shelf.jpg" alt="رف الملفات" width="80%"></a></p>
+<p><a href="docs/img/ar/shelf.webp"><img src="docs/img/ar/shelf.webp" alt="رف الملفات" width="80%"></a></p>
 
 - ارمي الملفات على الجزيرة، واسحبها منها لأي فولدر أو برنامج أو إيميل.
 - نسخ أو نقل، وتحديد أكتر من ملف، وكليك يمين للفتح والتحويل. وبيفضل محفوظ بعد إعادة التشغيل.
@@ -289,7 +289,7 @@
 
 <details><summary><b>المراية</b>: شوف نفسك واختبر المايك قبل الميتنج.</summary>
 
-<p><a href="docs/img/ar/mirror.jpg"><img src="docs/img/ar/mirror.jpg" alt="المراية" width="80%"></a></p>
+<p><a href="docs/img/ar/mirror.webp"><img src="docs/img/ar/mirror.webp" alt="المراية" width="80%"></a></p>
 
 - الكاميرا والمايك بيشتغلوا والشباك مفتوح بس، ومفيش حاجة بتتسجل.
 
@@ -299,7 +299,7 @@
 
 <details><summary><b>الملقن</b>: كلامك بيمشي لوحده تحت الكاميرا وأنت بتصور أو في ميتنج.</summary>
 
-<p><a href="docs/img/ar/prompter.jpg"><img src="docs/img/ar/prompter.jpg" alt="الملقن" width="80%"></a></p>
+<p><a href="docs/img/ar/prompter.webp"><img src="docs/img/ar/prompter.webp" alt="الملقن" width="80%"></a></p>
 
 - بتلصق الكلام وتضغط تشغيل، وتتحكم في السرعة والحجم.
 - الوقفة والرجوع للأول بضغطة.
@@ -318,7 +318,7 @@
 <p align="center"><img src="docs/img/videos/look-ar.webp" width="820" alt="الخلفيات والثيمات"></p>
 
 ### الخلفيات
-<p align="center"><a href="docs/img/ar/wallpapers.jpg"><img src="docs/img/ar/wallpapers.jpg" alt="الخلفيات" width="88%"></a></p>
+<p align="center"><a href="docs/img/ar/wallpapers.webp"><img src="docs/img/ar/wallpapers.webp" alt="الخلفيات" width="88%"></a></p>
 
 > من الجزيرة أو من الإعدادات، وبضغطة تبقى خلفية الشاشة.
 
@@ -332,7 +332,7 @@
 <a href="docs/FEATURES.ar.md#f14">تفاصيل أكتر</a>
 
 ### اعمل ثيم بنفسك
-<p align="center"><a href="docs/img/ar/settings-studio.jpg"><img src="docs/img/ar/settings-studio.jpg" alt="اعمل ثيم بنفسك" width="88%"></a></p>
+<p align="center"><a href="docs/img/ar/settings-studio.webp"><img src="docs/img/ar/settings-studio.webp" alt="اعمل ثيم بنفسك" width="88%"></a></p>
 
 > اختار الألوان وشوفها على الجزيرة على طول، وابعت الثيم لصاحبك بكود قصير.
 
@@ -345,7 +345,7 @@
 ### 77 ثيم جاهز
 12 منهم هنا، والباقي في [صفحتهم](docs/THEMES.ar.md).
 
-<p align="center"><a href="docs/THEMES.ar.md"><img src="docs/img/themes.jpg" width="88%" alt="12 ثيم منهم"></a></p>
+<p align="center"><a href="docs/THEMES.ar.md"><img src="docs/img/themes.webp" width="88%" alt="12 ثيم منهم"></a></p>
 
 
 ---
@@ -357,7 +357,7 @@
 <p align="center"><img src="docs/img/videos/day-ar.webp" width="820" alt="يومك"></p>
 
 <table><tr>
-<td width="56%" valign="top"><a href="docs/img/ar/brief.jpg"><img src="docs/img/ar/brief.jpg" alt="ملخص الصبح" width="100%"></a></td>
+<td width="56%" valign="top"><a href="docs/img/ar/brief.webp"><img src="docs/img/ar/brief.webp" alt="ملخص الصبح" width="100%"></a></td>
 <td width="44%" valign="top">
 
 ### ملخص الصبح
@@ -384,11 +384,11 @@
 <a href="docs/FEATURES.ar.md#f9">تفاصيل أكتر</a>
 
 </td>
-<td width="56%" valign="top"><a href="docs/img/ar/calendar-new.jpg"><img src="docs/img/ar/calendar-new.jpg" alt="التقويم والتذكيرات" width="100%"></a></td>
+<td width="56%" valign="top"><a href="docs/img/ar/calendar-new.webp"><img src="docs/img/ar/calendar-new.webp" alt="التقويم والتذكيرات" width="100%"></a></td>
 </tr></table>
 
 <table><tr>
-<td width="56%" valign="top"><a href="docs/img/ar/todo.jpg"><img src="docs/img/ar/todo.jpg" alt="المهام" width="100%"></a></td>
+<td width="56%" valign="top"><a href="docs/img/ar/todo.webp"><img src="docs/img/ar/todo.webp" alt="المهام" width="100%"></a></td>
 <td width="44%" valign="top">
 
 ### المهام
@@ -414,11 +414,11 @@
 <a href="docs/FEATURES.ar.md#f11">تفاصيل أكتر</a>
 
 </td>
-<td width="56%" valign="top"><a href="docs/img/ar/notes.jpg"><img src="docs/img/ar/notes.jpg" alt="الملاحظات" width="100%"></a></td>
+<td width="56%" valign="top"><a href="docs/img/ar/notes.webp"><img src="docs/img/ar/notes.webp" alt="الملاحظات" width="100%"></a></td>
 </tr></table>
 
 <table><tr>
-<td width="56%" valign="top"><a href="docs/img/ar/prayer.jpg"><img src="docs/img/ar/prayer.jpg" alt="مواقيت الصلاة" width="100%"></a></td>
+<td width="56%" valign="top"><a href="docs/img/ar/prayer.webp"><img src="docs/img/ar/prayer.webp" alt="مواقيت الصلاة" width="100%"></a></td>
 <td width="44%" valign="top">
 
 ### مواقيت الصلاة
@@ -436,7 +436,7 @@
 
 <details><summary><b>الأدوات السريعة</b>: كروت صغيرة للحاجات اللي بتبص عليها كل شوية.</summary>
 
-<p><a href="docs/img/ar/widgets.jpg"><img src="docs/img/ar/widgets.jpg" alt="الأدوات السريعة" width="80%"></a></p>
+<p><a href="docs/img/ar/widgets.webp"><img src="docs/img/ar/widgets.webp" alt="الأدوات السريعة" width="80%"></a></p>
 
 - طقس مدينتك وأربع أيام جاية، ووقت تركيز وراحة، ومؤقت من 5 لـ 60 دقيقة.
 - المساحة الفاضية، ومنع السكون، وعد تنازلي ليوم مهم.
@@ -447,7 +447,7 @@
 
 <details><summary><b>الماتشات</b>: آخر ماتش لفريقك والجاي، والنتيجة وهو شغال.</summary>
 
-<p><a href="docs/img/ar/live.jpg"><img src="docs/img/ar/live.jpg" alt="الماتشات" width="80%"></a></p>
+<p><a href="docs/img/ar/live.webp"><img src="docs/img/ar/live.webp" alt="الماتشات" width="80%"></a></p>
 
 - بتختار فريقك مرة واحدة، والنتيجة بتظهر على الجزيرة وهي مقفولة.
 
@@ -457,7 +457,7 @@
 
 <details><summary><b>الدولار والدهب</b>: أسعار العملات وجرام الدهب، وبتتجدد كل ساعة. بتظهر في نفس تاب الماتشات.</summary>
 
-<p><a href="docs/img/ar/settings-live.jpg"><img src="docs/img/ar/settings-live.jpg" alt="الدولار والدهب" width="80%"></a></p>
+<p><a href="docs/img/ar/settings-live.webp"><img src="docs/img/ar/settings-live.webp" alt="الدولار والدهب" width="80%"></a></p>
 
 - الدهب عيار 24 و 21 و 18، والدولار واليورو والريال وغيرهم.
 
@@ -467,7 +467,7 @@
 
 <details><summary><b>الدخول بحساب جوجل</b>: زرار واحد يربط المهام والتقويم والملاحظات.</summary>
 
-<p><a href="docs/img/ar/settings-google-guide.jpg"><img src="docs/img/ar/settings-google-guide.jpg" alt="الدخول بحساب جوجل" width="80%"></a></p>
+<p><a href="docs/img/ar/settings-google-guide.webp"><img src="docs/img/ar/settings-google-guide.webp" alt="الدخول بحساب جوجل" width="80%"></a></p>
 
 - لو أول مرة، بيمشي معاك خطوة خطوة، وأول ما ملف جوجل ينزل بياخده لوحده ويفتح صفحة الدخول.
 - الباسورد بتكتبه في صفحة جوجل نفسها. وستيل كيو بتشوف على Drive الملفات اللي عملتها بس.
@@ -491,7 +491,7 @@
 1. اضغط <code dir="ltr">Ctrl+Shift+Y</code> وحدد الكلام.
 2. أو اكتبه أو الصقه في التاب.
 
-<p align="center"><a href="docs/img/ar/translate.jpg"><img src="docs/img/ar/translate.jpg" alt="ترجمة من أي مكان" width="82%"></a></p>
+<p align="center"><a href="docs/img/ar/translate.webp"><img src="docs/img/ar/translate.webp" alt="ترجمة من أي مكان" width="82%"></a></p>
 
 <a href="docs/FEATURES.ar.md#f28">تفاصيل أكتر</a>
 
@@ -502,7 +502,7 @@
 2. لما يخلص اضغط وقف واكتبه، وكمل شغلك.
 3. اقرا الكلام، وضيف المهام لقايمتك أو احفظه ملف.
 
-<p align="center"><a href="docs/img/ar/speech-open.jpg"><img src="docs/img/ar/speech-open.jpg" alt="ملخص الاجتماعات" width="82%"></a></p>
+<p align="center"><a href="docs/img/ar/speech-open.webp"><img src="docs/img/ar/speech-open.webp" alt="ملخص الاجتماعات" width="82%"></a></p>
 
 <a href="docs/FEATURES.ar.md#f39">تفاصيل أكتر</a>
 
@@ -513,7 +513,7 @@
 2. اختار نفس اللغة أو عربي أو إنجليزي أو سطرين.
 3. فيديو والكلام عليه، أو ملف <code dir="ltr">SRT</code> بس.
 
-<p align="center"><a href="docs/img/ar/speech-captions.jpg"><img src="docs/img/ar/speech-captions.jpg" alt="كابشن للفيديو" width="82%"></a></p>
+<p align="center"><a href="docs/img/ar/speech-captions.webp"><img src="docs/img/ar/speech-captions.webp" alt="كابشن للفيديو" width="82%"></a></p>
 
 <a href="docs/FEATURES.ar.md#f40">تفاصيل أكتر</a>
 
@@ -521,7 +521,7 @@
 
 <details><summary><b>الكتابة بالصوت</b>: <code dir="ltr">Ctrl+Shift+U</code> واتكلم، والكلام بيتكتب في أي برنامج.</summary>
 
-<p><a href="docs/img/ar/closed-voice.jpg"><img src="docs/img/ar/closed-voice.jpg" alt="الكتابة بالصوت" width="72%"></a></p>
+<p><a href="docs/img/ar/closed-voice.webp"><img src="docs/img/ar/closed-voice.webp" alt="الكتابة بالصوت" width="72%"></a></p>
 
 - عربي وإنجليزي، والصوت مش بيخرج من جهازك.
 
@@ -531,7 +531,7 @@
 
 <details><summary><b>اختصارات الكتابة</b>: تكتب كلمة قصيرة في أي برنامج، تتحول لعنوانك أو رد كامل.</summary>
 
-<p><a href="docs/img/ar/settings-snips.jpg"><img src="docs/img/ar/settings-snips.jpg" alt="اختصارات الكتابة" width="80%"></a></p>
+<p><a href="docs/img/ar/settings-snips.webp"><img src="docs/img/ar/settings-snips.webp" alt="اختصارات الكتابة" width="80%"></a></p>
 
 - ينفع فيها تاريخ النهارده والساعة، وأكتر من سطر.
 - بتشتغل بالعربي والإنجليزي.
@@ -550,7 +550,7 @@
 <p align="center"><img src="docs/img/videos/pc-ar.webp" width="820" alt="جهازك"></p>
 
 <table><tr>
-<td width="56%" valign="top"><a href="docs/img/ar/controls.jpg"><img src="docs/img/ar/controls.jpg" alt="التحكم السريع" width="100%"></a></td>
+<td width="56%" valign="top"><a href="docs/img/ar/controls.webp"><img src="docs/img/ar/controls.webp" alt="التحكم السريع" width="100%"></a></td>
 <td width="44%" valign="top">
 
 ### التحكم السريع
@@ -578,11 +578,11 @@
 <a href="docs/FEATURES.ar.md#f20">تفاصيل أكتر</a>
 
 </td>
-<td width="56%" valign="top"><a href="docs/img/ar/clipboard.jpg"><img src="docs/img/ar/clipboard.jpg" alt="الحافظة" width="100%"></a></td>
+<td width="56%" valign="top"><a href="docs/img/ar/clipboard.webp"><img src="docs/img/ar/clipboard.webp" alt="الحافظة" width="100%"></a></td>
 </tr></table>
 
 <table><tr>
-<td width="56%" valign="top"><a href="docs/img/ar/layouts.jpg"><img src="docs/img/ar/layouts.jpg" alt="ترتيب الشبابيك" width="100%"></a></td>
+<td width="56%" valign="top"><a href="docs/img/ar/layouts.webp"><img src="docs/img/ar/layouts.webp" alt="ترتيب الشبابيك" width="100%"></a></td>
 <td width="44%" valign="top">
 
 ### ترتيب الشبابيك
@@ -610,14 +610,14 @@
 <a href="docs/FEATURES.ar.md#f48">تفاصيل أكتر</a>
 
 </td>
-<td width="56%" valign="top"><a href="docs/img/ar/settings-rules.jpg"><img src="docs/img/ar/settings-rules.jpg" alt="قواعد: لما كذا اعمل كذا" width="100%"></a></td>
+<td width="56%" valign="top"><a href="docs/img/ar/settings-rules.webp"><img src="docs/img/ar/settings-rules.webp" alt="قواعد: لما كذا اعمل كذا" width="100%"></a></td>
 </tr></table>
 
 **وكمان هنا.** اضغط على الاسم تشوفه:
 
 <details><summary><b>أوضاع بضغطة</b>: شغل ومذاكرة ولعب وقبل النوم. ضغطة تظبط اللاب، والتانية ترجعه.</summary>
 
-<p><a href="docs/img/ar/modes.jpg"><img src="docs/img/ar/modes.jpg" alt="أوضاع بضغطة" width="80%"></a></p>
+<p><a href="docs/img/ar/modes.webp"><img src="docs/img/ar/modes.webp" alt="أوضاع بضغطة" width="80%"></a></p>
 
 - كل وضع يفتح برامجه، ويظبط الصوت والسطوع والأداء.
 - ممكن يكتم الرسايل، ويبدأ مؤقت التركيز، ويدفي الشاشة.
@@ -628,7 +628,7 @@
 
 <details><summary><b>أوضاع أوتوماتيك</b>: الوضع بيبدأ لوحده، وبيرجع كل حاجة لما وقته يخلص.</summary>
 
-<p><a href="docs/img/ar/settings-modes.jpg"><img src="docs/img/ar/settings-modes.jpg" alt="أوضاع أوتوماتيك" width="80%"></a></p>
+<p><a href="docs/img/ar/settings-modes.webp"><img src="docs/img/ar/settings-modes.webp" alt="أوضاع أوتوماتيك" width="80%"></a></p>
 
 - على واي فاي معين، زي واي فاي الشغل.
 - بين ساعتين، في الأيام اللي تختارها.
@@ -640,7 +640,7 @@
 
 <details><summary><b>أداء الجهاز</b>: المعالج والذاكرة وكارت الشاشة والهارد والنت، والبرامج اللي وراهم.</summary>
 
-<p><a href="docs/img/ar/system.jpg"><img src="docs/img/ar/system.jpg" alt="أداء الجهاز" width="80%"></a></p>
+<p><a href="docs/img/ar/system.webp"><img src="docs/img/ar/system.webp" alt="أداء الجهاز" width="80%"></a></p>
 
 - ترتيب البرامج بالذاكرة أو المعالج، وقفل أي برنامج معلق بعد ما يسألك.
 - درجة الحرارة، لو الجهاز بيبلغ بيها.
@@ -651,7 +651,7 @@
 
 <details><summary><b>وقت الشاشة</b>: قعدت قد إيه على اللاب، وفي أنهي برامج ومواقع.</summary>
 
-<p><a href="docs/img/ar/screentime.jpg"><img src="docs/img/ar/screentime.jpg" alt="وقت الشاشة" width="80%"></a></p>
+<p><a href="docs/img/ar/screentime.webp"><img src="docs/img/ar/screentime.webp" alt="وقت الشاشة" width="80%"></a></p>
 
 - النهارده بالساعة، وآخر 7 أيام، والمتوسط. وبيقف لوحده لو سبت الجهاز 3 دقايق.
 - حد يومي لأي برنامج أو موقع. لما يخلص بينبهك، وتقدر تخليه يصغر البرنامج.
@@ -662,7 +662,7 @@
 
 <details><summary><b>حارس الجهاز</b>: بينبهك لو برنامج غريب شغال، أو حاجة واكلة المعالج.</summary>
 
-<p><a href="docs/img/ar/care.jpg"><img src="docs/img/ar/care.jpg" alt="حارس الجهاز" width="80%"></a></p>
+<p><a href="docs/img/ar/care.webp"><img src="docs/img/ar/care.webp" alt="حارس الجهاز" width="80%"></a></p>
 
 - بيقولك ليه شاكك فيه: اسم عشوائي، مكان غريب، من غير توقيع، أو مستخبي.
 - تقفله، أو تفتح مكانه، أو تفحصه بأمان الويندوز، أو تقول (ده برنامجي).
@@ -673,7 +673,7 @@
 
 <details><summary><b>تنضيف الجهاز</b>: ملفات مؤقتة، وأكبر الملفات، واللي بيشتغل مع الويندوز.</summary>
 
-<p><a href="docs/img/ar/care-clean.jpg"><img src="docs/img/ar/care-clean.jpg" alt="تنضيف الجهاز" width="80%"></a></p>
+<p><a href="docs/img/ar/care-clean.webp"><img src="docs/img/ar/care-clean.webp" alt="تنضيف الجهاز" width="80%"></a></p>
 
 - بيمسح الملفات المؤقتة القديمة بس، ويفضي سلة المهملات بعد ما الويندوز يسألك.
 - أكبر 40 ملف عندك، وقفل أي برنامج بيبدأ مع الويندوز ويبطأه.
@@ -684,7 +684,7 @@
 
 <details><summary><b>الطاقة</b>: قفل وسكون وإطفاء الشاشة وإعادة تشغيل وإيقاف وتسجيل خروج.</summary>
 
-<p><a href="docs/img/ar/power.jpg"><img src="docs/img/ar/power.jpg" alt="الطاقة" width="80%"></a></p>
+<p><a href="docs/img/ar/power.webp"><img src="docs/img/ar/power.webp" alt="الطاقة" width="80%"></a></p>
 
 - بيعد 5 ثواني قبل الإيقاف وإعادة التشغيل، وضغطة تانية بتلغي.
 - إيقاف أو إعادة تشغيل أو سكون بعد 15 لـ 120 دقيقة، وبينبهك قبلها بدقيقة.
@@ -704,7 +704,7 @@
 <p align="center"><img src="docs/img/videos/dock-ar.webp" width="820" alt="البار وسطح المكتب"></p>
 
 ### بار ستيل كيو بدل شريط الويندوز
-<p align="center"><a href="docs/img/ar/dock-hover.jpg"><img src="docs/img/ar/dock-hover.jpg" alt="بار ستيل كيو بدل شريط الويندوز" width="88%"></a></p>
+<p align="center"><a href="docs/img/ar/dock-hover.webp"><img src="docs/img/ar/dock-hover.webp" alt="بار ستيل كيو بدل شريط الويندوز" width="88%"></a></p>
 
 > نفس ثيم الجزيرة وشكلها: ملزوق في الحافة أو عايم، وتحت أو يمين أو شمال.
 
@@ -716,7 +716,7 @@
 <a href="docs/FEATURES.ar.md#f4">تفاصيل أكتر</a>
 
 ### كروت سطح المكتب
-<p align="center"><a href="docs/img/ar/desk.jpg"><img src="docs/img/ar/desk.jpg" alt="كروت سطح المكتب" width="88%"></a></p>
+<p align="center"><a href="docs/img/ar/desk.webp"><img src="docs/img/ar/desk.webp" alt="كروت سطح المكتب" width="88%"></a></p>
 
 > الساعة والطقس والمهام والصلاة ومواعيد النهارده، على سطح المكتب نفسه.
 
@@ -734,7 +734,7 @@
 من غير ما تسطب عليه حاجة. كود تصوره وخلاص.
 
 <table><tr>
-<td width="56%" valign="top"><a href="docs/img/ar/phone.jpg"><img src="docs/img/ar/phone.jpg" alt="ربط الموبايل" width="100%"></a></td>
+<td width="56%" valign="top"><a href="docs/img/ar/phone.webp"><img src="docs/img/ar/phone.webp" alt="ربط الموبايل" width="100%"></a></td>
 <td width="44%" valign="top">
 
 ### ربط الموبايل
@@ -761,7 +761,7 @@
 <a href="docs/FEATURES.ar.md#f44">تفاصيل أكتر</a>
 
 </td>
-<td width="56%" valign="top"><a href="docs/img/ar/phone-page.jpg"><img src="docs/img/ar/phone-page.jpg" alt="المهام على الموبايل" width="100%"></a></td>
+<td width="56%" valign="top"><a href="docs/img/ar/phone-page.webp"><img src="docs/img/ar/phone-page.webp" alt="المهام على الموبايل" width="100%"></a></td>
 </tr></table>
 
 
@@ -774,7 +774,7 @@
 <p align="center"><img src="docs/img/videos/yours-ar.webp" width="820" alt="على مزاجك"></p>
 
 ### مفتاح لكل ميزة
-<p align="center"><a href="docs/img/ar/settings-extras.jpg"><img src="docs/img/ar/settings-extras.jpg" alt="مفتاح لكل ميزة" width="88%"></a></p>
+<p align="center"><a href="docs/img/ar/settings-extras.webp"><img src="docs/img/ar/settings-extras.webp" alt="مفتاح لكل ميزة" width="88%"></a></p>
 
 > 29 إضافة في صفحة واحدة. اللي تقفله بيختفي من الجزيرة ومن الإعدادات وبيبطل شغل، وترجعه في أي وقت.
 
@@ -786,7 +786,7 @@
 <a href="docs/FEATURES.ar.md#f54">تفاصيل أكتر</a>
 
 ### البحث في الإعدادات
-<p align="center"><a href="docs/img/ar/settings-search.jpg"><img src="docs/img/ar/settings-search.jpg" alt="البحث في الإعدادات" width="88%"></a></p>
+<p align="center"><a href="docs/img/ar/settings-search.webp"><img src="docs/img/ar/settings-search.webp" alt="البحث في الإعدادات" width="88%"></a></p>
 
 > اكتب كلمة، زي سطوع أو ثيم، والنتايج بتظهر وأنت بتكتب.
 
@@ -799,7 +799,7 @@
 
 <details><summary><b>أول تشغيل</b>: تلات خطوات بيظهروا مرة واحدة. مفيش أي حاجة بتشتغل أو بتتقري قبلهم.</summary>
 
-<p><a href="docs/img/ar/welcome-uses.jpg"><img src="docs/img/ar/welcome-uses.jpg" alt="أول تشغيل" width="80%"></a></p>
+<p><a href="docs/img/ar/welcome-uses.webp"><img src="docs/img/ar/welcome-uses.webp" alt="أول تشغيل" width="80%"></a></p>
 
 - الشكل واللغة، والتشغيل مع الويندوز، وبار ستيل كيو.
 - بتستخدم اللاب في إيه: مذاكرة أو شغل أو تصميم أو ألعاب أو كل يوم أو مواقيت الصلاة. وبيبدأ بالصفحات والإضافات اللي تناسبك بس. وتقدر تعمل استخدام على مزاجك.
@@ -812,7 +812,7 @@
 
 <details><summary><b>التحديث من جوه البرنامج</b>: بيقولك لما نسخة جديدة تنزل، وتسطبها بضغطة.</summary>
 
-<p><a href="docs/img/ar/settings-update.jpg"><img src="docs/img/ar/settings-update.jpg" alt="التحديث من جوه البرنامج" width="80%"></a></p>
+<p><a href="docs/img/ar/settings-update.webp"><img src="docs/img/ar/settings-update.webp" alt="التحديث من جوه البرنامج" width="80%"></a></p>
 
 - زرار (تحقق من التحديثات) في الإعدادات، وفي القايمة اللي جنب الساعة.
 - لو فيه نسخة جديدة بيظهر زرار (حمّلها وسطبها)، وتحته الجديد فيها. ضغطة واحدة بتحمل وتتأكد إن الملف سليم وتسطب وتفتح البرنامج تاني.
@@ -824,7 +824,7 @@
 
 <details><summary><b>نقل لجهاز جديد</b>: كل إعداداتك وحاجتك في ملف واحد، ترجعه بضغطة.</summary>
 
-<p><a href="docs/img/ar/settings-move.jpg"><img src="docs/img/ar/settings-move.jpg" alt="نقل لجهاز جديد" width="80%"></a></p>
+<p><a href="docs/img/ar/settings-move.webp"><img src="docs/img/ar/settings-move.webp" alt="نقل لجهاز جديد" width="80%"></a></p>
 
 - الإعدادات والأوضاع والاختصارات والمهام والملاحظات والاجتماعات.
 - ومعاه قايمة برامجك، ويقدر يسطبهم على الجهاز الجديد.

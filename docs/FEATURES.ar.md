@@ -88,7 +88,7 @@
 ### 1. أول تشغيل
 **تلات خطوات بيظهروا مرة واحدة. مفيش أي حاجة بتشتغل أو بتتقري قبلهم.**
 
-<p align="right"><img src="img/ar/welcome.jpg" alt="أول تشغيل" width="86%"><br><sub>الخطوة 1: الشكل واللغة، ويفتح مع الويندوز ولا لأ.</sub></p>
+<p align="right"><img src="img/ar/welcome.webp" alt="أول تشغيل" width="86%"><br><sub>الخطوة 1: الشكل واللغة، ويفتح مع الويندوز ولا لأ.</sub></p>
 
 **بتعمل إيه**
 
@@ -103,9 +103,9 @@
 2. اختار الشكل واللغة، وبعدها بتستخدم اللاب في إيه. ينفع أكتر من استخدام، أو اعمل استخدام على مزاجك.
 3. اسمح باللي أنت عايزه واضغط ابدأ. كل حاجة بتتغير بعدين من الإعدادات.
 
-<p align="right"><img src="img/ar/welcome-uses.jpg" alt="أول تشغيل" width="86%"><br><sub>الخطوة 2: بتستخدم الجهاز في إيه. والجزيرة بتبدأ باللي يناسبك.</sub></p>
+<p align="right"><img src="img/ar/welcome-uses.webp" alt="أول تشغيل" width="86%"><br><sub>الخطوة 2: بتستخدم الجهاز في إيه. والجزيرة بتبدأ باللي يناسبك.</sub></p>
 
-<p align="right"><img src="img/ar/welcome-access.jpg" alt="أول تشغيل" width="86%"><br><sub>الخطوة 3: إيه اللي مسموح يقراه. وكله ممكن يفضل مقفول.</sub></p>
+<p align="right"><img src="img/ar/welcome-access.webp" alt="أول تشغيل" width="86%"><br><sub>الخطوة 3: إيه اللي مسموح يقراه. وكله ممكن يفضل مقفول.</sub></p>
 
 **الإنترنت:** مش محتاجة نت.
 
@@ -121,7 +121,7 @@
 ### 2. الجزيرة وهي مقفولة
 **بتعرض أهم حاجة شغالة دلوقتي: الساعة، أو الأغنية، أو الصلاة الجاية، أو الماتش، أو التركيز، أو تسجيل اجتماع.**
 
-<p align="right"><img src="img/ar/closed-clock.jpg" alt="الجزيرة وهي مقفولة" width="72%"><br><sub>وهي ساكتة: الساعة والتاريخ.</sub></p>
+<p align="right"><img src="img/ar/closed-clock.webp" alt="الجزيرة وهي مقفولة" width="72%"><br><sub>وهي ساكتة: الساعة والتاريخ.</sub></p>
 
 **بتعمل إيه**
 
@@ -135,25 +135,25 @@
 2. لف عجلة الماوس عليها تغير الصوت، وممكن تخليها للسطوع أو للأغاني من (الإعدادات، السلوك).
 3. كليك يمين فيه الإعدادات، واللغة التانية، وإخفاؤها ساعة، وقفل البرنامج.
 
-<p align="right"><img src="img/ar/closed-music.jpg" alt="الجزيرة وهي مقفولة" width="72%"><br><sub>أغنية: الغلاف، والسطر اللي بيتغنى، وزرار وقفة.</sub></p>
+<p align="right"><img src="img/ar/closed-music.webp" alt="الجزيرة وهي مقفولة" width="72%"><br><sub>أغنية: الغلاف، والسطر اللي بيتغنى، وزرار وقفة.</sub></p>
 
-<p align="right"><img src="img/ar/closed-extras.jpg" alt="الجزيرة وهي مقفولة" width="72%"><br><sub>ماتش، والصلاة الجاية، والوضع اللي شغال.</sub></p>
+<p align="right"><img src="img/ar/closed-extras.webp" alt="الجزيرة وهي مقفولة" width="72%"><br><sub>ماتش، والصلاة الجاية، والوضع اللي شغال.</sub></p>
 
-<p align="right"><img src="img/ar/closed-focus.jpg" alt="الجزيرة وهي مقفولة" width="72%"><br><sub>مؤقت التركيز وهو بيعد.</sub></p>
+<p align="right"><img src="img/ar/closed-focus.webp" alt="الجزيرة وهي مقفولة" width="72%"><br><sub>مؤقت التركيز وهو بيعد.</sub></p>
 
-<p align="right"><img src="img/ar/closed-meeting.jpg" alt="الجزيرة وهي مقفولة" width="72%"><br><sub>اجتماع بيتسجل، وبقاله قد إيه.</sub></p>
+<p align="right"><img src="img/ar/closed-meeting.webp" alt="الجزيرة وهي مقفولة" width="72%"><br><sub>اجتماع بيتسجل، وبقاله قد إيه.</sub></p>
 
-<p align="right"><img src="img/ar/closed-voice.jpg" alt="الجزيرة وهي مقفولة" width="72%"><br><sub>بيسمعك وأنت بتكتب بصوتك.</sub></p>
+<p align="right"><img src="img/ar/closed-voice.webp" alt="الجزيرة وهي مقفولة" width="72%"><br><sub>بيسمعك وأنت بتكتب بصوتك.</sub></p>
 
-<p align="right"><img src="img/ar/closed-record.jpg" alt="الجزيرة وهي مقفولة" width="72%"><br><sub>تسجيل الشاشة، ومعاه إيقاف مؤقت وإنهاء.</sub></p>
+<p align="right"><img src="img/ar/closed-record.webp" alt="الجزيرة وهي مقفولة" width="72%"><br><sub>تسجيل الشاشة، ومعاه إيقاف مؤقت وإنهاء.</sub></p>
 
-<p align="right"><img src="img/ar/closed-design-1.jpg" alt="الجزيرة وهي مقفولة" width="72%"><br><sub>تصميم من الـ 32.</sub></p>
+<p align="right"><img src="img/ar/closed-design-1.webp" alt="الجزيرة وهي مقفولة" width="72%"><br><sub>تصميم من الـ 32.</sub></p>
 
-<p align="right"><img src="img/ar/closed-design-2.jpg" alt="الجزيرة وهي مقفولة" width="72%"><br><sub>تصميم تاني، أزرق.</sub></p>
+<p align="right"><img src="img/ar/closed-design-2.webp" alt="الجزيرة وهي مقفولة" width="72%"><br><sub>تصميم تاني، أزرق.</sub></p>
 
-<p align="right"><img src="img/ar/closed-design-3.jpg" alt="الجزيرة وهي مقفولة" width="72%"><br><sub>ومدينة بالليل.</sub></p>
+<p align="right"><img src="img/ar/closed-design-3.webp" alt="الجزيرة وهي مقفولة" width="72%"><br><sub>ومدينة بالليل.</sub></p>
 
-<p align="right"><img src="img/ar/settings-look-more.jpg" alt="الجزيرة وهي مقفولة" width="86%"><br><sub>اختار التصميم من هنا، أو صورة من عندك، وظبط غمقانه.</sub></p>
+<p align="right"><img src="img/ar/settings-look-more.webp" alt="الجزيرة وهي مقفولة" width="86%"><br><sub>اختار التصميم من هنا، أو صورة من عندك، وظبط غمقانه.</sub></p>
 
 **الإنترنت:** مش محتاجة نت.
 
@@ -169,7 +169,7 @@
 ### 3. الرسايل المنبثقة
 **الجزيرة بتكبر ثانيتين وتوريك التغيير، وبعدها ترجع لحجمها.**
 
-<p align="right"><img src="img/ar/hud-volume.jpg" alt="الرسايل المنبثقة" width="72%"><br><sub>الصوت.</sub></p>
+<p align="right"><img src="img/ar/hud-volume.webp" alt="الرسايل المنبثقة" width="72%"><br><sub>الصوت.</sub></p>
 
 **بتعمل إيه**
 
@@ -182,13 +182,13 @@
 2. حط الماوس على الرسالة تفضل، واضغط عليها تفتح اللي هي عنه.
 3. الأنواع والمدة من (الإعدادات، الرسايل المنبثقة).
 
-<p align="right"><img src="img/ar/hud-mic.jpg" alt="الرسايل المنبثقة" width="72%"><br><sub>المايك اتقفل.</sub></p>
+<p align="right"><img src="img/ar/hud-mic.webp" alt="الرسايل المنبثقة" width="72%"><br><sub>المايك اتقفل.</sub></p>
 
-<p align="right"><img src="img/ar/hud-caps.jpg" alt="الرسايل المنبثقة" width="72%"><br><sub>الحروف الكبيرة.</sub></p>
+<p align="right"><img src="img/ar/hud-caps.webp" alt="الرسايل المنبثقة" width="72%"><br><sub>الحروف الكبيرة.</sub></p>
 
-<p align="right"><img src="img/ar/hud-note.jpg" alt="الرسايل المنبثقة" width="72%"><br><sub>إشعار، ومعاه زرار رد.</sub></p>
+<p align="right"><img src="img/ar/hud-note.webp" alt="الرسايل المنبثقة" width="72%"><br><sub>إشعار، ومعاه زرار رد.</sub></p>
 
-<p align="right"><img src="img/ar/hud-shutdown.jpg" alt="الرسايل المنبثقة" width="72%"><br><sub>إيقاف متحدد. ضغطة تلغيه.</sub></p>
+<p align="right"><img src="img/ar/hud-shutdown.webp" alt="الرسايل المنبثقة" width="72%"><br><sub>إيقاف متحدد. ضغطة تلغيه.</sub></p>
 
 **الإنترنت:** مش محتاجة نت.
 
@@ -206,7 +206,7 @@
 ### 4. بار ستيل كيو بدل شريط الويندوز
 **نفس ثيم الجزيرة وشكلها: ملزوق في الحافة أو عايم، وتحت أو يمين أو شمال.**
 
-<p align="right"><img src="img/ar/dock.jpg" alt="بار ستيل كيو بدل شريط الويندوز" width="86%"><br><sub>البار، ملزوق في الحافة.</sub></p>
+<p align="right"><img src="img/ar/dock.webp" alt="بار ستيل كيو بدل شريط الويندوز" width="86%"><br><sub>البار، ملزوق في الحافة.</sub></p>
 
 **بتعمل إيه**
 
@@ -221,9 +221,9 @@
 2. ضغطة على البرنامج تفتحه أو تجيبه قدام، ولما تقف عليه بتشوف صور حية لشبابيكه.
 3. كليك يمين للتثبيت والقفل، وعجلة الماوس على البار للصوت.
 
-<p align="right"><img src="img/ar/dock-hover.jpg" alt="بار ستيل كيو بدل شريط الويندوز" width="86%"><br><sub>اللي تحت الماوس بيكبر.</sub></p>
+<p align="right"><img src="img/ar/dock-hover.webp" alt="بار ستيل كيو بدل شريط الويندوز" width="86%"><br><sub>اللي تحت الماوس بيكبر.</sub></p>
 
-<p align="right"><img src="img/ar/dock-floating.jpg" alt="بار ستيل كيو بدل شريط الويندوز" width="86%"><br><sub>البار وهو عايم.</sub></p>
+<p align="right"><img src="img/ar/dock-floating.webp" alt="بار ستيل كيو بدل شريط الويندوز" width="86%"><br><sub>البار وهو عايم.</sub></p>
 
 **الإنترنت:** مش محتاجة نت.
 
@@ -247,7 +247,7 @@
 ### 5. الموسيقى
 **بتشوف وتتحكم في أي حاجة شغالة، من أي برنامج أو متصفح.**
 
-<p align="right"><img src="img/ar/music.jpg" alt="الموسيقى" width="86%"><br><sub>تاب الموسيقى: الغلاف والتحكم والكلمات بالتوقيت.</sub></p>
+<p align="right"><img src="img/ar/music.webp" alt="الموسيقى" width="86%"><br><sub>تاب الموسيقى: الغلاف والتحكم والكلمات بالتوقيت.</sub></p>
 
 **بتعمل إيه**
 
@@ -262,9 +262,9 @@
 2. اتحكم فيها من الزراير، أو من الزرار اللي على الجزيرة وهي مقفولة. والميكسر فيه صوت كل برنامج.
 3. لأغانيك أنت، اختار الفولدر من (الإعدادات، الموسيقى) واضغط شغل الكل.
 
-<p align="right"><img src="img/ar/music-songs.jpg" alt="الموسيقى" width="86%"><br><sub>أغاني جهازك.</sub></p>
+<p align="right"><img src="img/ar/music-songs.webp" alt="الموسيقى" width="86%"><br><sub>أغاني جهازك.</sub></p>
 
-<p align="right"><img src="img/ar/music-mixer.jpg" alt="الموسيقى" width="86%"><br><sub>صوت كل برنامج لوحده.</sub></p>
+<p align="right"><img src="img/ar/music-mixer.webp" alt="الموسيقى" width="86%"><br><sub>صوت كل برنامج لوحده.</sub></p>
 
 **الإنترنت:** الغلاف والمدة من بحث Apple، والكلمات من LRCLIB.
 
@@ -282,7 +282,7 @@
 ### 6. البحث
 **خانة واحدة للبرامج والنوافذ والملفات والحسابات.**
 
-<p align="right"><img src="img/ar/search-find.jpg" alt="البحث" width="86%"><br><sub>حرفين بس، والبرامج والصفحات بتظهر.</sub></p>
+<p align="right"><img src="img/ar/search-find.webp" alt="البحث" width="86%"><br><sub>حرفين بس، والبرامج والصفحات بتظهر.</sub></p>
 
 **بتعمل إيه**
 
@@ -296,7 +296,7 @@
 2. اتحرك بالأسهم واضغط Enter. والزراير اللي فوق النتايج بتخليها نوع واحد.
 3. اكتب مسألة زي <code dir="ltr">15% of 200</code>، واضغط على الناتج يتنسخ.
 
-<p align="right"><img src="img/ar/search-sum.jpg" alt="البحث" width="86%"><br><sub>مسألة، وناتجها.</sub></p>
+<p align="right"><img src="img/ar/search-sum.webp" alt="البحث" width="86%"><br><sub>مسألة، وناتجها.</sub></p>
 
 **الإنترنت:** مش محتاجة نت.
 
@@ -314,7 +314,7 @@
 ### 7. برامجي
 **البرامج اللي بتفتحها كل يوم في صفحة واحدة.**
 
-<p align="right"><img src="img/ar/apps.jpg" alt="برامجي" width="86%"></p>
+<p align="right"><img src="img/ar/apps.webp" alt="برامجي" width="86%"></p>
 
 **بتعمل إيه**
 
@@ -341,7 +341,7 @@
 ### 8. الذكاء الاصطناعي
 **زراير لفتح Claude و ChatGPT و Gemini، وسؤال سريع بيترد عليه جوه الجزيرة.**
 
-<p align="right"><img src="img/ar/ai.jpg" alt="الذكاء الاصطناعي" width="86%"><br><sub>المساعدين بتوعك، بضغطة.</sub></p>
+<p align="right"><img src="img/ar/ai.webp" alt="الذكاء الاصطناعي" width="86%"><br><sub>المساعدين بتوعك، بضغطة.</sub></p>
 
 **بتعمل إيه**
 
@@ -355,7 +355,7 @@
 2. عايز تسأل من جوه الجزيرة؟ شغل خانة السؤال من (الإعدادات، الذكاء الاصطناعي)، واختار الخدمة والصق مفتاحك.
 3. اكتب السؤال واضغط Enter، والإجابة بتظهر وهي بتتكتب.
 
-<p align="right"><img src="img/ar/ai-answer.jpg" alt="الذكاء الاصطناعي" width="86%"><br><sub>سؤال سريع وإجابته على الجزيرة.</sub></p>
+<p align="right"><img src="img/ar/ai-answer.webp" alt="الذكاء الاصطناعي" width="86%"><br><sub>سؤال سريع وإجابته على الجزيرة.</sub></p>
 
 **الإنترنت:** للخدمة اللي ربطتها بس.
 
@@ -373,7 +373,7 @@
 ### 9. التقويم والتذكيرات
 **الشهر، ومواعيد اليوم اللي تختاره، وتذكير بتكتبه زي ما بتقوله.**
 
-<p align="right"><img src="img/ar/calendar-google.jpg" alt="التقويم والتذكيرات" width="86%"><br><sub>يوم فيه ميعاد من تقويم جوجل.</sub></p>
+<p align="right"><img src="img/ar/calendar-google.webp" alt="التقويم والتذكيرات" width="86%"><br><sub>يوم فيه ميعاد من تقويم جوجل.</sub></p>
 
 **بتعمل إيه**
 
@@ -387,7 +387,7 @@
 2. اضغط على الميعاد تعدله أو تمسحه.
 3. علشان تشوف جوجل أو Outlook أو Apple، سجل بجوجل أو الصق رابط <code dir="ltr">ics</code> من (الإعدادات، التقويم).
 
-<p align="right"><img src="img/ar/calendar-new.jpg" alt="التقويم والتذكيرات" width="86%"><br><sub>إضافة ميعاد.</sub></p>
+<p align="right"><img src="img/ar/calendar-new.webp" alt="التقويم والتذكيرات" width="86%"><br><sub>إضافة ميعاد.</sub></p>
 
 **الإنترنت:** لتقويمات النت بس.
 
@@ -405,7 +405,7 @@
 ### 10. المهام
 **اكتب المهمة واضغط Enter، وعلم عليها لما تخلص.**
 
-<p align="right"><img src="img/ar/todo.jpg" alt="المهام" width="86%"></p>
+<p align="right"><img src="img/ar/todo.webp" alt="المهام" width="86%"></p>
 
 **بتعمل إيه**
 
@@ -432,7 +432,7 @@
 ### 11. الملاحظات
 **بتتحفظ وأنت بتكتب، من غير زرار حفظ.**
 
-<p align="right"><img src="img/ar/notes.jpg" alt="الملاحظات" width="86%"></p>
+<p align="right"><img src="img/ar/notes.webp" alt="الملاحظات" width="86%"></p>
 
 **بتعمل إيه**
 
@@ -461,7 +461,7 @@
 ### 12. الملقن
 **كلامك بيمشي لوحده تحت الكاميرا وأنت بتصور أو في ميتنج.**
 
-<p align="right"><img src="img/ar/prompter.jpg" alt="الملقن" width="86%"></p>
+<p align="right"><img src="img/ar/prompter.webp" alt="الملقن" width="86%"></p>
 
 **بتعمل إيه**
 
@@ -488,7 +488,7 @@
 ### 13. الأدوات السريعة
 **كروت صغيرة للحاجات اللي بتبص عليها كل شوية.**
 
-<p align="right"><img src="img/ar/widgets.jpg" alt="الأدوات السريعة" width="86%"></p>
+<p align="right"><img src="img/ar/widgets.webp" alt="الأدوات السريعة" width="86%"></p>
 
 **بتعمل إيه**
 
@@ -515,7 +515,7 @@
 ### 14. الخلفيات
 **من الجزيرة أو من الإعدادات، وبضغطة تبقى خلفية الشاشة.**
 
-<p align="right"><img src="img/ar/wallpapers.jpg" alt="الخلفيات" width="86%"><br><sub>الأقسام، والبحث بالاسم.</sub></p>
+<p align="right"><img src="img/ar/wallpapers.webp" alt="الخلفيات" width="86%"><br><sub>الأقسام، والبحث بالاسم.</sub></p>
 
 **بتعمل إيه**
 
@@ -532,7 +532,7 @@
 2. قف على الصورة: نصها اللي فوق يحطها على الجهاز، واللي تحت يحطها على الجزيرة.
 3. من (الإعدادات، خلفيات الويندوز): تتغير كل قد إيه، وشاشة القفل، والفيديو.
 
-<p align="right"><img src="img/ar/settings-wall.jpg" alt="الخلفيات" width="86%"><br><sub>تتغير لوحدها، وفيديو، وشاشة القفل.</sub></p>
+<p align="right"><img src="img/ar/settings-wall.webp" alt="الخلفيات" width="86%"><br><sub>تتغير لوحدها، وفيديو، وشاشة القفل.</sub></p>
 
 **الإنترنت:** للصور اللي من النت.
 
@@ -550,7 +550,7 @@
 ### 15. الأدوات: تصوير وتسجيل
 **كل اللي بتعمله بالشاشة في صف واحد.**
 
-<p align="right"><img src="img/ar/tools.jpg" alt="الأدوات: تصوير وتسجيل" width="86%"><br><sub>كله في صف واحد.</sub></p>
+<p align="right"><img src="img/ar/tools.webp" alt="الأدوات: تصوير وتسجيل" width="86%"><br><sub>كله في صف واحد.</sub></p>
 
 **بتعمل إيه**
 
@@ -565,7 +565,7 @@
 2. اضغط <code dir="ltr">Ctrl+Shift+R</code> تبدأ التسجيل، ومن الجزيرة وقفة وتكملة. ولما تخلص بيسألك تحفظه فين.
 3. اضغط <code dir="ltr">Ctrl+Shift+T</code> وحدد كلام يتنسخ. واللون وكود QR من التاب.
 
-<p align="right"><img src="img/ar/tools-qr.jpg" alt="الأدوات: تصوير وتسجيل" width="86%"><br><sub>كود QR من رابط.</sub></p>
+<p align="right"><img src="img/ar/tools-qr.webp" alt="الأدوات: تصوير وتسجيل" width="86%"><br><sub>كود QR من رابط.</sub></p>
 
 **الإنترنت:** مش محتاجة نت.
 
@@ -583,7 +583,7 @@
 ### 16. الأدوات: تحويل الملفات وقصها
 **ارمي الملف، واختار النوع. التحويل كله على جهازك.**
 
-<p align="right"><img src="img/ar/tools-convert.jpg" alt="الأدوات: تحويل الملفات وقصها" width="86%"></p>
+<p align="right"><img src="img/ar/tools-convert.webp" alt="الأدوات: تحويل الملفات وقصها" width="86%"></p>
 
 **بتعمل إيه**
 
@@ -613,7 +613,7 @@ FFmpeg للفيديو والصوت، و Office لو متسطب بيعمل أحس
 ### 17. رف الملفات
 **مكان تسيب فيه الملفات شوية وأنت بتتنقل بين البرامج.**
 
-<p align="right"><img src="img/ar/shelf.jpg" alt="رف الملفات" width="86%"></p>
+<p align="right"><img src="img/ar/shelf.webp" alt="رف الملفات" width="86%"></p>
 
 **بتعمل إيه**
 
@@ -640,7 +640,7 @@ FFmpeg للفيديو والصوت، و Office لو متسطب بيعمل أحس
 ### 18. أداء الجهاز
 **المعالج والذاكرة وكارت الشاشة والهارد والنت، والبرامج اللي وراهم.**
 
-<p align="right"><img src="img/ar/system.jpg" alt="أداء الجهاز" width="86%"></p>
+<p align="right"><img src="img/ar/system.webp" alt="أداء الجهاز" width="86%"></p>
 
 **بتعمل إيه**
 
@@ -669,7 +669,7 @@ FFmpeg للفيديو والصوت، و Office لو متسطب بيعمل أحس
 ### 19. وقت الشاشة
 **قعدت قد إيه على اللاب، وفي أنهي برامج ومواقع.**
 
-<p align="right"><img src="img/ar/screentime.jpg" alt="وقت الشاشة" width="86%"></p>
+<p align="right"><img src="img/ar/screentime.webp" alt="وقت الشاشة" width="86%"></p>
 
 **بتعمل إيه**
 
@@ -698,7 +698,7 @@ FFmpeg للفيديو والصوت، و Office لو متسطب بيعمل أحس
 ### 20. الحافظة
 **كل اللي نسخته، والضغط على أي عنصر بيلصقه مكان ما كنت واقف.**
 
-<p align="right"><img src="img/ar/clipboard.jpg" alt="الحافظة" width="86%"></p>
+<p align="right"><img src="img/ar/clipboard.webp" alt="الحافظة" width="86%"></p>
 
 **بتعمل إيه**
 
@@ -728,7 +728,7 @@ FFmpeg للفيديو والصوت، و Office لو متسطب بيعمل أحس
 ### 21. الإشعارات
 **إشعارات كل البرامج في قايمة واحدة.**
 
-<p align="right"><img src="img/ar/notifications.jpg" alt="الإشعارات" width="86%"></p>
+<p align="right"><img src="img/ar/notifications.webp" alt="الإشعارات" width="86%"></p>
 
 **بتعمل إيه**
 
@@ -758,7 +758,7 @@ FFmpeg للفيديو والصوت، و Office لو متسطب بيعمل أحس
 ### 22. التحكم السريع
 **الحاجات اللي بتغيرها كل يوم في مكان واحد.**
 
-<p align="right"><img src="img/ar/controls.jpg" alt="التحكم السريع" width="86%"></p>
+<p align="right"><img src="img/ar/controls.webp" alt="التحكم السريع" width="86%"></p>
 
 **بتعمل إيه**
 
@@ -788,7 +788,7 @@ FFmpeg للفيديو والصوت، و Office لو متسطب بيعمل أحس
 ### 23. الطاقة
 **قفل وسكون وإطفاء الشاشة وإعادة تشغيل وإيقاف وتسجيل خروج.**
 
-<p align="right"><img src="img/ar/power.jpg" alt="الطاقة" width="86%"><br><sub>الزراير.</sub></p>
+<p align="right"><img src="img/ar/power.webp" alt="الطاقة" width="86%"><br><sub>الزراير.</sub></p>
 
 **بتعمل إيه**
 
@@ -802,7 +802,7 @@ FFmpeg للفيديو والصوت، و Office لو متسطب بيعمل أحس
 2. ضغطة تانية على نفس الزرار تلغي.
 3. بعدين: اختار بعد كام دقيقة.
 
-<p align="right"><img src="img/ar/power-later.jpg" alt="الطاقة" width="86%"><br><sub>إيقاف بعد 30 دقيقة، وتقدر تلغيه.</sub></p>
+<p align="right"><img src="img/ar/power-later.webp" alt="الطاقة" width="86%"><br><sub>إيقاف بعد 30 دقيقة، وتقدر تلغيه.</sub></p>
 
 **الإنترنت:** مش محتاجة نت.
 
@@ -826,7 +826,7 @@ FFmpeg للفيديو والصوت، و Office لو متسطب بيعمل أحس
 ### 24. حارس الجهاز
 **بينبهك لو برنامج غريب شغال، أو حاجة واكلة المعالج.**
 
-<p align="right"><img src="img/ar/care.jpg" alt="حارس الجهاز" width="86%"></p>
+<p align="right"><img src="img/ar/care.webp" alt="حارس الجهاز" width="86%"></p>
 
 **بتعمل إيه**
 
@@ -855,7 +855,7 @@ FFmpeg للفيديو والصوت، و Office لو متسطب بيعمل أحس
 ### 25. تنضيف الجهاز
 **ملفات مؤقتة، وأكبر الملفات، واللي بيشتغل مع الويندوز.**
 
-<p align="right"><img src="img/ar/care-clean.jpg" alt="تنضيف الجهاز" width="86%"><br><sub>الملفات المؤقتة القديمة، وسلة المحذوفات.</sub></p>
+<p align="right"><img src="img/ar/care-clean.webp" alt="تنضيف الجهاز" width="86%"><br><sub>الملفات المؤقتة القديمة، وسلة المحذوفات.</sub></p>
 
 **بتعمل إيه**
 
@@ -868,9 +868,9 @@ FFmpeg للفيديو والصوت، و Office لو متسطب بيعمل أحس
 2. اضغط نضف للملفات المؤقتة، أو فضي لسلة المهملات.
 3. بص على الملفات الكبيرة، واقفل اللي مش محتاجه من البداية.
 
-<p align="right"><img src="img/ar/care-big.jpg" alt="تنضيف الجهاز" width="86%"><br><sub>أكبر ملفاتك.</sub></p>
+<p align="right"><img src="img/ar/care-big.webp" alt="تنضيف الجهاز" width="86%"><br><sub>أكبر ملفاتك.</sub></p>
 
-<p align="right"><img src="img/ar/care-start.jpg" alt="تنضيف الجهاز" width="86%"><br><sub>اللي بيفتح مع الويندوز.</sub></p>
+<p align="right"><img src="img/ar/care-start.webp" alt="تنضيف الجهاز" width="86%"><br><sub>اللي بيفتح مع الويندوز.</sub></p>
 
 **الإنترنت:** مش محتاجة نت.
 
@@ -886,7 +886,7 @@ FFmpeg للفيديو والصوت، و Office لو متسطب بيعمل أحس
 ### 26. أوضاع بضغطة
 **شغل ومذاكرة ولعب وقبل النوم. ضغطة تظبط اللاب، والتانية ترجعه.**
 
-<p align="right"><img src="img/ar/modes.jpg" alt="أوضاع بضغطة" width="86%"></p>
+<p align="right"><img src="img/ar/modes.webp" alt="أوضاع بضغطة" width="86%"></p>
 
 **بتعمل إيه**
 
@@ -912,7 +912,7 @@ FFmpeg للفيديو والصوت، و Office لو متسطب بيعمل أحس
 ### 27. مواقيت الصلاة
 **عد تنازلي للصلاة الجاية، وتنبيه قبل الأذان ووقته.**
 
-<p align="right"><img src="img/ar/prayer.jpg" alt="مواقيت الصلاة" width="86%"><br><sub>صلوات النهارده، والباقي على الجاية.</sub></p>
+<p align="right"><img src="img/ar/prayer.webp" alt="مواقيت الصلاة" width="86%"><br><sub>صلوات النهارده، والباقي على الجاية.</sub></p>
 
 **بتعمل إيه**
 
@@ -925,7 +925,7 @@ FFmpeg للفيديو والصوت، و Office لو متسطب بيعمل أحس
 2. الطريقة والتنبيه قبلها بقد إيه من (الإعدادات، مواقيت الصلاة).
 3. حط ملف صوت لو عايز أذان.
 
-<p align="right"><img src="img/ar/settings-prayer.jpg" alt="مواقيت الصلاة" width="86%"><br><sub>طريقة الحساب، والتنبيهات، والأذان بتاعك.</sub></p>
+<p align="right"><img src="img/ar/settings-prayer.webp" alt="مواقيت الصلاة" width="86%"><br><sub>طريقة الحساب، والتنبيهات، والأذان بتاعك.</sub></p>
 
 **الإنترنت:** مرة واحدة، لاسم المدينة.
 
@@ -943,7 +943,7 @@ FFmpeg للفيديو والصوت، و Office لو متسطب بيعمل أحس
 ### 28. ترجمة من أي مكان
 **<code dir="ltr">Ctrl+Shift+Y</code> وحدد أي كلام على الشاشة، حتى لو جوه صورة أو فيديو.**
 
-<p align="right"><img src="img/ar/translate.jpg" alt="ترجمة من أي مكان" width="86%"></p>
+<p align="right"><img src="img/ar/translate.webp" alt="ترجمة من أي مكان" width="86%"></p>
 
 **بتعمل إيه**
 
@@ -971,7 +971,7 @@ FFmpeg للفيديو والصوت، و Office لو متسطب بيعمل أحس
 ### 29. ربط الموبايل
 **صور الكود بالموبايل، وابعت صور وملفات وكلام رايح جاي.**
 
-<p align="right"><img src="img/ar/phone.jpg" alt="ربط الموبايل" width="86%"><br><sub>الكود، واللي وصل.</sub></p>
+<p align="right"><img src="img/ar/phone.webp" alt="ربط الموبايل" width="86%"><br><sub>الكود، واللي وصل.</sub></p>
 
 **بتعمل إيه**
 
@@ -985,7 +985,7 @@ FFmpeg للفيديو والصوت، و Office لو متسطب بيعمل أحس
 3. علشان تبعت للموبايل، ارمي الملف على التاب.
 4. أول مرة الويندوز ممكن يسأل عن جدار الحماية. اسمح لستيل كيو على الشبكات الخاصة.
 
-<p align="right"><img src="img/ar/settings-phone.jpg" alt="ربط الموبايل" width="86%"><br><sub>الصفحة تفضل مفتوحة قد إيه، وعنوان جديد.</sub></p>
+<p align="right"><img src="img/ar/settings-phone.webp" alt="ربط الموبايل" width="86%"><br><sub>الصفحة تفضل مفتوحة قد إيه، وعنوان جديد.</sub></p>
 
 **الإنترنت:** مش محتاجة نت.
 
@@ -1003,7 +1003,7 @@ FFmpeg للفيديو والصوت، و Office لو متسطب بيعمل أحس
 ### 30. الكتابة بالصوت
 **<code dir="ltr">Ctrl+Shift+U</code> واتكلم، والكلام بيتكتب في أي برنامج.**
 
-<p align="right"><img src="img/ar/closed-voice.jpg" alt="الكتابة بالصوت" width="72%"><br><sub>بيسمعك وأنت بتكتب بصوتك.</sub></p>
+<p align="right"><img src="img/ar/closed-voice.webp" alt="الكتابة بالصوت" width="72%"><br><sub>بيسمعك وأنت بتكتب بصوتك.</sub></p>
 
 **بتعمل إيه**
 
@@ -1015,7 +1015,7 @@ FFmpeg للفيديو والصوت، و Office لو متسطب بيعمل أحس
 2. اقف مكان الكتابة واضغط <code dir="ltr">Ctrl+Shift+U</code>.
 3. اتكلم لحد 3 دقايق، واضغطه تاني.
 
-<p align="right"><img src="img/ar/settings-words.jpg" alt="الكتابة بالصوت" width="86%"><br><sub>اللغات، والتحميل الوحيد اللي محتاجه.</sub></p>
+<p align="right"><img src="img/ar/settings-words.webp" alt="الكتابة بالصوت" width="86%"><br><sub>اللغات، والتحميل الوحيد اللي محتاجه.</sub></p>
 
 **الإنترنت:** مرة واحدة، لتحميل موديل السمع.
 
@@ -1033,7 +1033,7 @@ FFmpeg للفيديو والصوت، و Office لو متسطب بيعمل أحس
 ### 31. الرسم على الصور
 **بيفتح بعد أي تصوير للشاشة.**
 
-<p align="right"><img src="img/ar/draw.jpg" alt="الرسم على الصور" width="86%"></p>
+<p align="right"><img src="img/ar/draw.webp" alt="الرسم على الصور" width="86%"></p>
 
 **بتعمل إيه**
 
@@ -1060,7 +1060,7 @@ FFmpeg للفيديو والصوت، و Office لو متسطب بيعمل أحس
 ### 32. المراية
 **شوف نفسك واختبر المايك قبل الميتنج.**
 
-<p align="right"><img src="img/ar/mirror.jpg" alt="المراية" width="86%"></p>
+<p align="right"><img src="img/ar/mirror.webp" alt="المراية" width="86%"></p>
 
 **بتعمل إيه**
 
@@ -1088,7 +1088,7 @@ FFmpeg للفيديو والصوت، و Office لو متسطب بيعمل أحس
 ### 33. الماتشات
 **آخر ماتش لفريقك والجاي، والنتيجة وهو شغال.**
 
-<p align="right"><img src="img/ar/live.jpg" alt="الماتشات" width="86%"></p>
+<p align="right"><img src="img/ar/live.webp" alt="الماتشات" width="86%"></p>
 
 **بتعمل إيه**
 
@@ -1115,7 +1115,7 @@ FFmpeg للفيديو والصوت، و Office لو متسطب بيعمل أحس
 ### 34. الدولار والدهب
 **أسعار العملات وجرام الدهب، وبتتجدد كل ساعة. بتظهر في نفس تاب الماتشات.**
 
-<p align="right"><img src="img/ar/settings-live.jpg" alt="الدولار والدهب" width="86%"></p>
+<p align="right"><img src="img/ar/settings-live.webp" alt="الدولار والدهب" width="86%"></p>
 
 **بتعمل إيه**
 
@@ -1142,7 +1142,7 @@ FFmpeg للفيديو والصوت، و Office لو متسطب بيعمل أحس
 ### 35. التحديث من جوه البرنامج
 **بيقولك لما نسخة جديدة تنزل، وتسطبها بضغطة.**
 
-<p align="right"><img src="img/ar/settings-update.jpg" alt="التحديث من جوه البرنامج" width="86%"></p>
+<p align="right"><img src="img/ar/settings-update.webp" alt="التحديث من جوه البرنامج" width="86%"></p>
 
 **بتعمل إيه**
 
@@ -1175,7 +1175,7 @@ FFmpeg للفيديو والصوت، و Office لو متسطب بيعمل أحس
 ### 36. أوضاع أوتوماتيك
 **الوضع بيبدأ لوحده، وبيرجع كل حاجة لما وقته يخلص.**
 
-<p align="right"><img src="img/ar/settings-modes.jpg" alt="أوضاع أوتوماتيك" width="86%"></p>
+<p align="right"><img src="img/ar/settings-modes.webp" alt="أوضاع أوتوماتيك" width="86%"></p>
 
 **بتعمل إيه**
 
@@ -1205,7 +1205,7 @@ FFmpeg للفيديو والصوت، و Office لو متسطب بيعمل أحس
 ### 37. ملخص الصبح
 **أول ما تفتح اللاب الصبح، صفحة واحدة فيها يومك.**
 
-<p align="right"><img src="img/ar/brief.jpg" alt="ملخص الصبح" width="86%"><br><sub>الصفحة اللي بتشوفها الصبح.</sub></p>
+<p align="right"><img src="img/ar/brief.webp" alt="ملخص الصبح" width="86%"><br><sub>الصفحة اللي بتشوفها الصبح.</sub></p>
 
 **بتعمل إيه**
 
@@ -1217,7 +1217,7 @@ FFmpeg للفيديو والصوت، و Office لو متسطب بيعمل أحس
 1. استخدم اللاب الصبح والصفحة بتفتح لوحدها.
 2. ساعة بداية يومك، أو تقفل الفتح لوحده، من (الإعدادات، ملخص اليوم).
 
-<p align="right"><img src="img/ar/settings-brief.jpg" alt="ملخص الصبح" width="86%"><br><sub>إيه اللي فيها، وبتفتح إمتى.</sub></p>
+<p align="right"><img src="img/ar/settings-brief.webp" alt="ملخص الصبح" width="86%"><br><sub>إيه اللي فيها، وبتفتح إمتى.</sub></p>
 
 **الإنترنت:** للطقس وتقويمات النت.
 
@@ -1233,7 +1233,7 @@ FFmpeg للفيديو والصوت، و Office لو متسطب بيعمل أحس
 ### 38. اختصارات الكتابة
 **تكتب كلمة قصيرة في أي برنامج، تتحول لعنوانك أو رد كامل.**
 
-<p align="right"><img src="img/ar/settings-snips.jpg" alt="اختصارات الكتابة" width="86%"></p>
+<p align="right"><img src="img/ar/settings-snips.webp" alt="اختصارات الكتابة" width="86%"></p>
 
 **بتعمل إيه**
 
@@ -1261,7 +1261,7 @@ FFmpeg للفيديو والصوت، و Office لو متسطب بيعمل أحس
 ### 39. ملخص الاجتماعات
 **بيسجل كلامك وكلام اللي معاك في Zoom أو Meet أو أي برنامج، ويكتبه.**
 
-<p align="right"><img src="img/ar/speech.jpg" alt="ملخص الاجتماعات" width="86%"><br><sub>اجتماعاتك.</sub></p>
+<p align="right"><img src="img/ar/speech.webp" alt="ملخص الاجتماعات" width="86%"><br><sub>اجتماعاتك.</sub></p>
 
 **بتعمل إيه**
 
@@ -1275,7 +1275,7 @@ FFmpeg للفيديو والصوت، و Office لو متسطب بيعمل أحس
 2. لما يخلص اضغط وقف واكتبه، وكمل شغلك.
 3. اقرا الكلام، وضيف المهام لقايمتك أو احفظه ملف.
 
-<p align="right"><img src="img/ar/speech-open.jpg" alt="ملخص الاجتماعات" width="86%"><br><sub>واحد منهم: الملخص والقرارات ومهامك.</sub></p>
+<p align="right"><img src="img/ar/speech-open.webp" alt="ملخص الاجتماعات" width="86%"><br><sub>واحد منهم: الملخص والقرارات ومهامك.</sub></p>
 
 **الإنترنت:** للملخص بس.
 
@@ -1293,7 +1293,7 @@ FFmpeg للفيديو والصوت، و Office لو متسطب بيعمل أحس
 ### 40. كابشن للفيديو
 **الكلام اللي في أي فيديو بيتكتب تحته.**
 
-<p align="right"><img src="img/ar/speech-captions.jpg" alt="كابشن للفيديو" width="86%"></p>
+<p align="right"><img src="img/ar/speech-captions.webp" alt="كابشن للفيديو" width="86%"></p>
 
 **بتعمل إيه**
 
@@ -1322,7 +1322,7 @@ FFmpeg بياخد الصوت، و Whisper بيلاقي الكلام ووقت ك�
 ### 41. نقل لجهاز جديد
 **كل إعداداتك وحاجتك في ملف واحد، ترجعه بضغطة.**
 
-<p align="right"><img src="img/ar/settings-move.jpg" alt="نقل لجهاز جديد" width="86%"></p>
+<p align="right"><img src="img/ar/settings-move.webp" alt="نقل لجهاز جديد" width="86%"></p>
 
 **بتعمل إيه**
 
@@ -1357,7 +1357,7 @@ FFmpeg بياخد الصوت، و Whisper بيلاقي الكلام ووقت ك�
 ### 42. البحث في الإعدادات
 **اكتب كلمة، زي سطوع أو ثيم، والنتايج بتظهر وأنت بتكتب.**
 
-<p align="right"><img src="img/ar/settings-search.jpg" alt="البحث في الإعدادات" width="86%"></p>
+<p align="right"><img src="img/ar/settings-search.webp" alt="البحث في الإعدادات" width="86%"></p>
 
 **بتعمل إيه**
 
@@ -1383,7 +1383,7 @@ FFmpeg بياخد الصوت، و Whisper بيلاقي الكلام ووقت ك�
 ### 43. كروت سطح المكتب
 **الساعة والطقس والمهام والصلاة ومواعيد النهارده، على سطح المكتب نفسه.**
 
-<p align="right"><img src="img/ar/desk.jpg" alt="كروت سطح المكتب" width="86%"></p>
+<p align="right"><img src="img/ar/desk.webp" alt="كروت سطح المكتب" width="86%"></p>
 
 **بتعمل إيه**
 
@@ -1411,7 +1411,7 @@ FFmpeg بياخد الصوت، و Whisper بيلاقي الكلام ووقت ك�
 ### 44. المهام على الموبايل
 **صفحة ربط الموبايل بقى فيها مهامك، تعلم عليها وتكتب مهمة جديدة من الموبايل.**
 
-<p align="right"><img src="img/ar/phone-page.jpg" alt="المهام على الموبايل" width="86%"></p>
+<p align="right"><img src="img/ar/phone-page.webp" alt="المهام على الموبايل" width="86%"></p>
 
 **بتعمل إيه**
 
@@ -1441,7 +1441,7 @@ FFmpeg بياخد الصوت، و Whisper بيلاقي الكلام ووقت ك�
 ### 45. الدخول بحساب جوجل
 **زرار واحد يربط المهام والتقويم والملاحظات.**
 
-<p align="right"><img src="img/ar/settings-google-guide.jpg" alt="الدخول بحساب جوجل" width="86%"></p>
+<p align="right"><img src="img/ar/settings-google-guide.webp" alt="الدخول بحساب جوجل" width="86%"></p>
 
 **بتعمل إيه**
 
@@ -1476,7 +1476,7 @@ FFmpeg بياخد الصوت، و Whisper بيلاقي الكلام ووقت ك�
 ### 46. بطارية السماعة والموبايل
 **أول ما توصل السماعة أو الموبايل، الجزيرة بتقولك فيها كام في المية. والرقم بيفضل قدامك فوق وفي البار.**
 
-<p align="right"><img src="img/ar/closed-gear.jpg" alt="بطارية السماعة والموبايل" width="72%"><br><sub>الشحن قدامك على الجزيرة.</sub></p>
+<p align="right"><img src="img/ar/closed-gear.webp" alt="بطارية السماعة والموبايل" width="72%"><br><sub>الشحن قدامك على الجزيرة.</sub></p>
 
 **بتعمل إيه**
 
@@ -1490,9 +1490,9 @@ FFmpeg بياخد الصوت، و Whisper بيلاقي الكلام ووقت ك�
 2. افتح قفل الآيفون وهو على الكابل، وإلا مش هيرد.
 3. الرقم يظهر فين من (الإعدادات، بطارية السماعة والموبايل).
 
-<p align="right"><img src="img/ar/hud-gear.jpg" alt="بطارية السماعة والموبايل" width="72%"><br><sub>أول ما السماعة توصل.</sub></p>
+<p align="right"><img src="img/ar/hud-gear.webp" alt="بطارية السماعة والموبايل" width="72%"><br><sub>أول ما السماعة توصل.</sub></p>
 
-<p align="right"><img src="img/ar/settings-gear.jpg" alt="بطارية السماعة والموبايل" width="86%"><br><sub>يظهر فين، ولأنهي أجهزة.</sub></p>
+<p align="right"><img src="img/ar/settings-gear.webp" alt="بطارية السماعة والموبايل" width="86%"><br><sub>يظهر فين، ولأنهي أجهزة.</sub></p>
 
 **الإنترنت:** مش محتاجة نت.
 
@@ -1510,7 +1510,7 @@ FFmpeg بياخد الصوت، و Whisper بيلاقي الكلام ووقت ك�
 ### 47. أمر واحد يعمل كل حاجة
 **اكتب في البحث أو قول: وطي الصوت وافتح سبوتيفاي وفكرني الساعة 6. وكله بيتنفذ ورا بعض.**
 
-<p align="right"><img src="img/ar/search-order.jpg" alt="أمر واحد يعمل كل حاجة" width="86%"><br><sub>اللي فهمه، قبل ما تضغط Enter.</sub></p>
+<p align="right"><img src="img/ar/search-order.webp" alt="أمر واحد يعمل كل حاجة" width="86%"><br><sub>اللي فهمه، قبل ما تضغط Enter.</sub></p>
 
 **بتعمل إيه**
 
@@ -1525,7 +1525,7 @@ FFmpeg بياخد الصوت، و Whisper بيلاقي الكلام ووقت ك�
 2. اقرا فهم إيه واضغط Enter.
 3. بالصوت: <code dir="ltr">Ctrl+Alt+K</code> واتكلم واضغطه تاني.
 
-<p align="right"><img src="img/ar/settings-command.jpg" alt="أمر واحد يعمل كل حاجة" width="86%"><br><sub>أمثلة، وخانة تجرب فيها.</sub></p>
+<p align="right"><img src="img/ar/settings-command.webp" alt="أمر واحد يعمل كل حاجة" width="86%"><br><sub>أمثلة، وخانة تجرب فيها.</sub></p>
 
 **الإنترنت:** لو طلبت مساعدة الذكاء الاصطناعي بس.
 
@@ -1543,7 +1543,7 @@ FFmpeg بياخد الصوت، و Whisper بيلاقي الكلام ووقت ك�
 ### 48. قواعد: لما كذا اعمل كذا
 **لما أوصل السماعة شغل الأغاني. لما البطارية تقل عن 20 وطي السطوع. والبرنامج يعملها لوحده.**
 
-<p align="right"><img src="img/ar/settings-rules.jpg" alt="قواعد: لما كذا اعمل كذا" width="86%"></p>
+<p align="right"><img src="img/ar/settings-rules.webp" alt="قواعد: لما كذا اعمل كذا" width="86%"></p>
 
 **بتعمل إيه**
 
@@ -1571,7 +1571,7 @@ FFmpeg بياخد الصوت، و Whisper بيلاقي الكلام ووقت ك�
 ### 49. البحث في كل حاجة
 **خانة واحدة بتدور في البرامج والملفات والمهام والملاحظات والمواعيد والاجتماعات والحافظة والإعدادات، وجوه الملفات نفسها.**
 
-<p align="right"><img src="img/ar/search-all.jpg" alt="البحث في كل حاجة" width="86%"></p>
+<p align="right"><img src="img/ar/search-all.webp" alt="البحث في كل حاجة" width="86%"></p>
 
 **بتعمل إيه**
 
@@ -1601,7 +1601,7 @@ FFmpeg بياخد الصوت، و Whisper بيلاقي الكلام ووقت ك�
 ### 50. ترتيب الشبابيك
 **رتب برامجك مرة واحفظ الترتيب باسم، زي شغل. وبعدها ضغطة ترجع كل برنامج مكانه وبحجمه.**
 
-<p align="right"><img src="img/ar/layouts.jpg" alt="ترتيب الشبابيك" width="86%"><br><sub>الترتيبات المحفوظة، والشبابيك جنب بعض.</sub></p>
+<p align="right"><img src="img/ar/layouts.webp" alt="ترتيب الشبابيك" width="86%"><br><sub>الترتيبات المحفوظة، والشبابيك جنب بعض.</sub></p>
 
 **بتعمل إيه**
 
@@ -1615,7 +1615,7 @@ FFmpeg بياخد الصوت، و Whisper بيلاقي الكلام ووقت ك�
 2. اضغط على الاسم يرجع كل حاجة.
 3. أو نصين، أو واحد كبير، أو تلاتات، أو أرباع للي مفتوح دلوقتي.
 
-<p align="right"><img src="img/ar/settings-layouts.jpg" alt="ترتيب الشبابيك" width="86%"><br><sub>تغيير أساميها ومسحها.</sub></p>
+<p align="right"><img src="img/ar/settings-layouts.webp" alt="ترتيب الشبابيك" width="86%"><br><sub>تغيير أساميها ومسحها.</sub></p>
 
 **الإنترنت:** مش محتاجة نت.
 
@@ -1631,7 +1631,7 @@ FFmpeg بياخد الصوت، و Whisper بيلاقي الكلام ووقت ك�
 ### 51. نسخ كود التأكيد
 **لما يجيلك إشعار فيه كود، بيظهر جنبه زرار بالكود نفسه. ضغطة وبيتنسخ.**
 
-<p align="right"><img src="img/ar/hud-code.jpg" alt="نسخ كود التأكيد" width="72%"></p>
+<p align="right"><img src="img/ar/hud-code.webp" alt="نسخ كود التأكيد" width="72%"></p>
 
 **بتعمل إيه**
 
@@ -1659,7 +1659,7 @@ FFmpeg بياخد الصوت، و Whisper بيلاقي الكلام ووقت ك�
 ### 52. النظرة السريعة
 **اختار ملف في أي فولدر واضغط <code dir="ltr">Ctrl+Space</code>، وهتشوفه من غير ما تفتحه.**
 
-<p align="right"><img src="img/ar/peek-sunset.jpg" alt="النظرة السريعة" width="86%"><br><sub>صورة، من غير ما تفتحها.</sub></p>
+<p align="right"><img src="img/ar/peek-sunset.webp" alt="النظرة السريعة" width="86%"><br><sub>صورة، من غير ما تفتحها.</sub></p>
 
 **بتعمل إيه**
 
@@ -1673,7 +1673,7 @@ FFmpeg بياخد الصوت، و Whisper بيلاقي الكلام ووقت ك�
 2. الأسهم للملف اللي بعده.
 3. <code dir="ltr">Esc</code> أو نفس الاختصار يقفلها.
 
-<p align="right"><img src="img/ar/peek-budget.jpg" alt="النظرة السريعة" width="86%"><br><sub>جدول، من غير Excel.</sub></p>
+<p align="right"><img src="img/ar/peek-budget.webp" alt="النظرة السريعة" width="86%"><br><sub>جدول، من غير Excel.</sub></p>
 
 **الإنترنت:** مش محتاجة نت.
 
@@ -1689,7 +1689,7 @@ FFmpeg بياخد الصوت، و Whisper بيلاقي الكلام ووقت ك�
 ### 53. اعمل ثيم بنفسك
 **اختار الألوان وشوفها على الجزيرة على طول، وابعت الثيم لصاحبك بكود قصير.**
 
-<p align="right"><img src="img/ar/settings-studio.jpg" alt="اعمل ثيم بنفسك" width="86%"></p>
+<p align="right"><img src="img/ar/settings-studio.webp" alt="اعمل ثيم بنفسك" width="86%"></p>
 
 **بتعمل إيه**
 
@@ -1717,7 +1717,7 @@ FFmpeg بياخد الصوت، و Whisper بيلاقي الكلام ووقت ك�
 ### 54. مفتاح لكل ميزة
 **29 إضافة في صفحة واحدة. اللي تقفله بيختفي من الجزيرة ومن الإعدادات وبيبطل شغل، وترجعه في أي وقت.**
 
-<p align="right"><img src="img/ar/settings-extras.jpg" alt="مفتاح لكل ميزة" width="86%"><br><sub>المفاتيح، وكل واحد مكتوب بيعمل إيه ومكانه فين.</sub></p>
+<p align="right"><img src="img/ar/settings-extras.webp" alt="مفتاح لكل ميزة" width="86%"><br><sub>المفاتيح، وكل واحد مكتوب بيعمل إيه ومكانه فين.</sub></p>
 
 **بتعمل إيه**
 
@@ -1731,9 +1731,9 @@ FFmpeg بياخد الصوت، و Whisper بيلاقي الكلام ووقت ك�
 1. افتح (الإعدادات، الإضافات).
 2. مفتاح لكل ميزة، والزراير اللي فوق تعرض الشغال أو المقفول بس.
 
-<p align="right"><img src="img/ar/mine.jpg" alt="مفتاح لكل ميزة" width="86%"><br><sub>تاب ميزاتك: كل اللي شغلته، جاهز للضغط.</sub></p>
+<p align="right"><img src="img/ar/mine.webp" alt="مفتاح لكل ميزة" width="86%"><br><sub>تاب ميزاتك: كل اللي شغلته، جاهز للضغط.</sub></p>
 
-<p align="right"><img src="img/ar/settings-tabs-more.jpg" alt="مفتاح لكل ميزة" width="86%"><br><sub>مجموعاتك: أساميها وأيقوناتها وصفحاتها.</sub></p>
+<p align="right"><img src="img/ar/settings-tabs-more.webp" alt="مفتاح لكل ميزة" width="86%"><br><sub>مجموعاتك: أساميها وأيقوناتها وصفحاتها.</sub></p>
 
 **الإنترنت:** مش محتاجة نت.
 

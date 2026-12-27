@@ -19,28 +19,28 @@
 ### 2. افتحه، وعدّي الشاشة الزرقا
 الويندوز ممكن يظهر شاشة زرقا، لأن الملف لسه من غير توقيع مدفوع وناس قليلة حملته. اضغط **More info** (مزيد من المعلومات) وبعدها **Run anyway** (التشغيل على أي حال). ولو عايز تتأكد الأول، [راجع الملف](#check).
 
-<p align="right"><img src="img/ar/setup-blue.jpg" alt="تضغط فين في الشاشة الزرقا" width="86%"></p>
+<p align="right"><img src="img/ar/setup-blue.webp" alt="تضغط فين في الشاشة الزرقا" width="86%"></p>
 <sub>رسمة للخطوتين. الشاشة الحقيقية ممكن تختلف شوية.</sub>
 
 ### 3. أيقونة سطح المكتب
 سيب العلامة لو عايز أيقونة على سطح المكتب، واضغط **التالي**. ولو سألك عن فولدر الأول، سيبه زي ما هو.
 
-<p align="right"><img src="img/ar/setup-1.jpg" alt="صفحة الأيقونة" width="70%"></p>
+<p align="right"><img src="img/ar/setup-1.webp" alt="صفحة الأيقونة" width="620"></p>
 
 ### 4. التثبيت
 اضغط **تثبيت**.
 
-<p align="right"><img src="img/ar/setup-2.jpg" alt="جاهز للتثبيت" width="70%"></p>
+<p align="right"><img src="img/ar/setup-2.webp" alt="جاهز للتثبيت" width="620"></p>
 
 ### 5. استنى شوية
 الشريط بيخلص في حوالي 20 ثانية.
 
-<p align="right"><img src="img/ar/setup-3.jpg" alt="وهو بيتسطب" width="70%"></p>
+<p align="right"><img src="img/ar/setup-3.webp" alt="وهو بيتسطب" width="620"></p>
 
 ### 6. إنهاء
 سيب **شغّل ستيل كيو دلوقتي** عليها العلامة واضغط **إنهاء**.
 
-<p align="right"><img src="img/ar/setup-4.jpg" alt="خلص" width="70%"></p>
+<p align="right"><img src="img/ar/setup-4.webp" alt="خلص" width="620"></p>
 
 <a id="first"></a>
 ## أول تشغيل
@@ -50,15 +50,15 @@
 
 **الخطوة 1: الشكل واللغة، ويفتح مع الويندوز ولا لأ.**
 
-<p align="right"><img src="img/ar/welcome.jpg" alt="الخطوة 1: الشكل واللغة، ويفتح مع الويندوز ولا لأ." width="56%"></p>
+<p align="right"><img src="img/ar/welcome.webp" alt="الخطوة 1: الشكل واللغة، ويفتح مع الويندوز ولا لأ." width="56%"></p>
 
 **الخطوة 2: بتستخدم الجهاز في إيه. والجزيرة بتبدأ باللي يناسبك.**
 
-<p align="right"><img src="img/ar/welcome-uses.jpg" alt="الخطوة 2: بتستخدم الجهاز في إيه. والجزيرة بتبدأ باللي يناسبك." width="56%"></p>
+<p align="right"><img src="img/ar/welcome-uses.webp" alt="الخطوة 2: بتستخدم الجهاز في إيه. والجزيرة بتبدأ باللي يناسبك." width="56%"></p>
 
 **الخطوة 3: إيه اللي مسموح يقراه. وكله ممكن يفضل مقفول.**
 
-<p align="right"><img src="img/ar/welcome-access.jpg" alt="الخطوة 3: إيه اللي مسموح يقراه. وكله ممكن يفضل مقفول." width="56%"></p>
+<p align="right"><img src="img/ar/welcome-access.webp" alt="الخطوة 3: إيه اللي مسموح يقراه. وكله ممكن يفضل مقفول." width="56%"></p>
 
 بعدها حط الماوس على الجزيرة اللي فوق الشاشة وهتفتح. وبس كده.
 
@@ -101,7 +101,7 @@ Get-FileHash .\StillCue_Setup.exe -Algorithm SHA256
 ## التحديث
 ستيل كيو بيدور على نسخة جديدة مرة كل يوم ويقولك. ضغطة واحدة بتحملها وتراجعها وتسطبها، وإعداداتك وحاجتك بيفضلوا. وتقدر تطلبه بنفسك من (الإعدادات، التحديثات)، أو تشغل ملف تسطيب أحدث فوق القديم.
 
-<p align="right"><img src="img/ar/settings-update.jpg" alt="التحديثات" width="78%"></p>
+<p align="right"><img src="img/ar/settings-update.webp" alt="التحديثات" width="78%"></p>
 
 <a id="move"></a>
 ## النقل لجهاز جديد

@@ -8,182 +8,182 @@
 ## عام واللغة
 لغة النافذة ولغة الجزيرة، والتشغيل مع الويندوز، وأنهي شاشة، واللي بيظهر والجزيرة مقفولة.
 
-<p align="right"><img src="img/ar/settings-general.jpg" alt="عام واللغة" width="78%"></p>
+<p align="right"><img src="img/ar/settings-general.webp" alt="عام واللغة" width="78%"></p>
 
 ## الإضافات
 مفتاح لكل ميزة من الـ 29 إضافة. تقدر تعرض الجديد بس، أو المقفول بس.
 
-<p align="right"><img src="img/ar/settings-extras.jpg" alt="الإضافات" width="78%"></p>
+<p align="right"><img src="img/ar/settings-extras.webp" alt="الإضافات" width="78%"></p>
 
 ## المظهر والثيمات
 الثيمات في 9 عائلات، والزجاج والألوان والمقاسات والخط، وتصميم الجزيرة نفسها.
 
-<p align="right"><img src="img/ar/settings-look.jpg" alt="المظهر والثيمات" width="78%"></p>
+<p align="right"><img src="img/ar/settings-look.webp" alt="المظهر والثيمات" width="78%"></p>
 
 ## خلفيات الويندوز
 صورة أو فيديو، والتغيير التلقائي، وشاشة القفل.
 
-<p align="right"><img src="img/ar/settings-wall.jpg" alt="خلفيات الويندوز" width="78%"></p>
+<p align="right"><img src="img/ar/settings-wall.webp" alt="خلفيات الويندوز" width="78%"></p>
 
 ## ربط الموبايل
 المهام على الموبايل، والصفحة تفضل مفتوحة ولا لأ، وتغيير العنوان.
 
-<p align="right"><img src="img/ar/settings-phone.jpg" alt="ربط الموبايل" width="78%"></p>
+<p align="right"><img src="img/ar/settings-phone.webp" alt="ربط الموبايل" width="78%"></p>
 
 ## الأذونات
 كل حاجة ستيل كيو تقدر تقراها، في مجموعتين، بمفاتيحها.
 
-<p align="right"><img src="img/ar/settings-access.jpg" alt="الأذونات" width="78%"></p>
+<p align="right"><img src="img/ar/settings-access.webp" alt="الأذونات" width="78%"></p>
 
 ## السلوك والاختصارات
 طريقة الفتح والقفل وسرعة الحركة وعجلة الماوس، وتغيير كل الاختصارات.
 
-<p align="right"><img src="img/ar/settings-behaviour.jpg" alt="السلوك والاختصارات" width="78%"></p>
+<p align="right"><img src="img/ar/settings-behaviour.webp" alt="السلوك والاختصارات" width="78%"></p>
 
 ## الرسايل المنبثقة
 اختار اللي يظهر ومدته.
 
-<p align="right"><img src="img/ar/settings-popups.jpg" alt="الرسايل المنبثقة" width="78%"></p>
+<p align="right"><img src="img/ar/settings-popups.webp" alt="الرسايل المنبثقة" width="78%"></p>
 
 ## كروت سطح المكتب
 الكروت اللي تظهر، وترجيعها لمكانها، ومدينتك.
 
-<p align="right"><img src="img/ar/settings-desk.jpg" alt="كروت سطح المكتب" width="78%"></p>
+<p align="right"><img src="img/ar/settings-desk.webp" alt="كروت سطح المكتب" width="78%"></p>
 
 ## التاسك بار
 الشكل والمكان والحجم، والاختفاء التلقائي، واللي بيظهر عليه.
 
-<p align="right"><img src="img/ar/settings-dock.jpg" alt="التاسك بار" width="78%"></p>
+<p align="right"><img src="img/ar/settings-dock.webp" alt="التاسك بار" width="78%"></p>
 
 ## التابات
 استخداماتك، ومجموعاتك (عددها وأساميها وأيقوناتها وإيه جواها)، وترتيب التابات وإخفاؤها، ومدينة الطقس، والبحث ووقت المواقع.
 
-<p align="right"><img src="img/ar/settings-tabs.jpg" alt="التابات" width="78%"></p>
+<p align="right"><img src="img/ar/settings-tabs.webp" alt="التابات" width="78%"></p>
 
 ## بطارية السماعة والموبايل
 المتوصل دلوقتي وشحنه، ويظهر فين، والتنبيه لما يقل.
 
-<p align="right"><img src="img/ar/settings-gear.jpg" alt="بطارية السماعة والموبايل" width="78%"></p>
+<p align="right"><img src="img/ar/settings-gear.webp" alt="بطارية السماعة والموبايل" width="78%"></p>
 
 ## اعمل ثيم بنفسك
 الألوان، ومن صورة، والكود اللي تبعته.
 
-<p align="right"><img src="img/ar/settings-studio.jpg" alt="اعمل ثيم بنفسك" width="78%"></p>
+<p align="right"><img src="img/ar/settings-studio.webp" alt="اعمل ثيم بنفسك" width="78%"></p>
 
 ## الأوامر
 جرب أمر، واختصار الصوت، وأمثلة.
 
-<p align="right"><img src="img/ar/settings-command.jpg" alt="الأوامر" width="78%"></p>
+<p align="right"><img src="img/ar/settings-command.webp" alt="الأوامر" width="78%"></p>
 
 ## قواعد: لما كذا اعمل كذا
 قواعدك، وقواعد جاهزة بضغطة.
 
-<p align="right"><img src="img/ar/settings-rules.jpg" alt="قواعد: لما كذا اعمل كذا" width="78%"></p>
+<p align="right"><img src="img/ar/settings-rules.webp" alt="قواعد: لما كذا اعمل كذا" width="78%"></p>
 
 ## البحث
 يدور فين، والبحث جوه الملفات.
 
-<p align="right"><img src="img/ar/settings-find.jpg" alt="البحث" width="78%"></p>
+<p align="right"><img src="img/ar/settings-find.webp" alt="البحث" width="78%"></p>
 
 ## ترتيب الشبابيك
 المحفوظ، ورص اللي مفتوح.
 
-<p align="right"><img src="img/ar/settings-layouts.jpg" alt="ترتيب الشبابيك" width="78%"></p>
+<p align="right"><img src="img/ar/settings-layouts.webp" alt="ترتيب الشبابيك" width="78%"></p>
 
 ## المعاينة السريعة
 اختصارها، وإيه اللي بتفتحه.
 
-<p align="right"><img src="img/ar/settings-peek.jpg" alt="المعاينة السريعة" width="78%"></p>
+<p align="right"><img src="img/ar/settings-peek.webp" alt="المعاينة السريعة" width="78%"></p>
 
 ## الذكاء الاصطناعي
 الخدمة ومفتاحها والموديل، وزراير المساعدين.
 
-<p align="right"><img src="img/ar/settings-ai.jpg" alt="الذكاء الاصطناعي" width="78%"></p>
+<p align="right"><img src="img/ar/settings-ai.webp" alt="الذكاء الاصطناعي" width="78%"></p>
 
 ## الموسيقى
 كلمات الأغاني، وفولدر أغانيك، وزراير برامج الموسيقى.
 
-<p align="right"><img src="img/ar/settings-music.jpg" alt="الموسيقى" width="78%"></p>
+<p align="right"><img src="img/ar/settings-music.webp" alt="الموسيقى" width="78%"></p>
 
 ## التقويم
 إضافة تقويماتك، ووقت التنبيه، وأول الأسبوع.
 
-<p align="right"><img src="img/ar/settings-calendar.jpg" alt="التقويم" width="78%"></p>
+<p align="right"><img src="img/ar/settings-calendar.webp" alt="التقويم" width="78%"></p>
 
 ## حساب جوجل و Drive
 تسجيل دخول واحد يربط المهام والتقويم والملاحظات.
 
-<p align="right"><img src="img/ar/settings-sync.jpg" alt="حساب جوجل و Drive" width="78%"></p>
+<p align="right"><img src="img/ar/settings-sync.webp" alt="حساب جوجل و Drive" width="78%"></p>
 
 ## الحافظة والرف
 عدد العناصر، والبرامج اللي ماتحفظش منها، ونسخ أو نقل.
 
-<p align="right"><img src="img/ar/settings-clipboard.jpg" alt="الحافظة والرف" width="78%"></p>
+<p align="right"><img src="img/ar/settings-clipboard.webp" alt="الحافظة والرف" width="78%"></p>
 
 ## الإشعارات
 التشغيل والإذن والبرامج المكتومة.
 
-<p align="right"><img src="img/ar/settings-notifications.jpg" alt="الإشعارات" width="78%"></p>
+<p align="right"><img src="img/ar/settings-notifications.webp" alt="الإشعارات" width="78%"></p>
 
 ## التسجيل والأدوات
 الصوت والكاميرا وعدد الفريمات والجودة والدقيقة بتاخد كام ومكان الحفظ، ومدة التركيز والراحة.
 
-<p align="right"><img src="img/ar/settings-capture.jpg" alt="التسجيل والأدوات" width="78%"></p>
+<p align="right"><img src="img/ar/settings-capture.webp" alt="التسجيل والأدوات" width="78%"></p>
 
 ## أوضاع بضغطة
 كل وضع بيعمل إيه، ويبدأ لوحده إمتى.
 
-<p align="right"><img src="img/ar/settings-modes.jpg" alt="أوضاع بضغطة" width="78%"></p>
+<p align="right"><img src="img/ar/settings-modes.webp" alt="أوضاع بضغطة" width="78%"></p>
 
 ## مواقيت الصلاة
 المدينة وطريقة الحساب والتنبيه وصوت الأذان.
 
-<p align="right"><img src="img/ar/settings-prayer.jpg" alt="مواقيت الصلاة" width="78%"></p>
+<p align="right"><img src="img/ar/settings-prayer.webp" alt="مواقيت الصلاة" width="78%"></p>
 
 ## ملخص اليوم
 يفتح لوحده ولا لأ، ومن الساعة كام.
 
-<p align="right"><img src="img/ar/settings-brief.jpg" alt="ملخص اليوم" width="78%"></p>
+<p align="right"><img src="img/ar/settings-brief.webp" alt="ملخص اليوم" width="78%"></p>
 
 ## اختصارات الكتابة
 الكلمة القصيرة، والكلام اللي يطلع مكانها.
 
-<p align="right"><img src="img/ar/settings-snips.jpg" alt="اختصارات الكتابة" width="78%"></p>
+<p align="right"><img src="img/ar/settings-snips.webp" alt="اختصارات الكتابة" width="78%"></p>
 
 ## الترجمة والصوت
 لغة الكلام، وموديل السمع.
 
-<p align="right"><img src="img/ar/settings-words.jpg" alt="الترجمة والصوت" width="78%"></p>
+<p align="right"><img src="img/ar/settings-words.webp" alt="الترجمة والصوت" width="78%"></p>
 
 ## الاجتماعات والكابشن
 الملخص، وتسيب التسجيل ولا يتمسح.
 
-<p align="right"><img src="img/ar/settings-meet.jpg" alt="الاجتماعات والكابشن" width="78%"></p>
+<p align="right"><img src="img/ar/settings-meet.webp" alt="الاجتماعات والكابشن" width="78%"></p>
 
 ## ماتشات وأسعار
 فريقك، والعملات اللي تظهر.
 
-<p align="right"><img src="img/ar/settings-live.jpg" alt="ماتشات وأسعار" width="78%"></p>
+<p align="right"><img src="img/ar/settings-live.webp" alt="ماتشات وأسعار" width="78%"></p>
 
 ## الطاقة
 اختيار الزراير، ومدة العد قبل الإيقاف.
 
-<p align="right"><img src="img/ar/settings-power.jpg" alt="الطاقة" width="78%"></p>
+<p align="right"><img src="img/ar/settings-power.webp" alt="الطاقة" width="78%"></p>
 
 ## نقل لجهاز جديد
 عمل الملف وترجيعه.
 
-<p align="right"><img src="img/ar/settings-move.jpg" alt="نقل لجهاز جديد" width="78%"></p>
+<p align="right"><img src="img/ar/settings-move.webp" alt="نقل لجهاز جديد" width="78%"></p>
 
 ## البيانات وعن البرنامج
 مكان بياناتك، ونسخة من الإعدادات، والمسح، والتراخيص.
 
-<p align="right"><img src="img/ar/settings-data.jpg" alt="البيانات وعن البرنامج" width="78%"></p>
+<p align="right"><img src="img/ar/settings-data.webp" alt="البيانات وعن البرنامج" width="78%"></p>
 
 ## التحديثات
 النسخة الحالية، والبحث عن الأحدث.
 
-<p align="right"><img src="img/ar/settings-update.jpg" alt="التحديثات" width="78%"></p>
+<p align="right"><img src="img/ar/settings-update.webp" alt="التحديثات" width="78%"></p>
 
 ## كل سطر في الإعدادات
 نفس القايمة اللي البحث جوه الإعدادات بيدور فيها.

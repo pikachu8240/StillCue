@@ -86,7 +86,7 @@ What you see all the time.
 ### 1. First start
 **Three steps, shown once. Nothing starts and nothing is read before them.**
 
-<p><img src="img/en/welcome.jpg" alt="First start" width="86%"><br><sub>Step 1: the look, the language, and whether it starts with Windows.</sub></p>
+<p><img src="img/en/welcome.webp" alt="First start" width="86%"><br><sub>Step 1: the look, the language, and whether it starts with Windows.</sub></p>
 
 **What it does**
 
@@ -101,9 +101,9 @@ What you see all the time.
 2. Pick the look and the languages, then what you use the PC for. You can pick more than one use, and make one of your own later in Settings, Tabs.
 3. Allow what you want, and press Start. Everything can be changed later in Settings.
 
-<p><img src="img/en/welcome-uses.jpg" alt="First start" width="86%"><br><sub>Step 2: what you use the PC for. The island starts with what fits.</sub></p>
+<p><img src="img/en/welcome-uses.webp" alt="First start" width="86%"><br><sub>Step 2: what you use the PC for. The island starts with what fits.</sub></p>
 
-<p><img src="img/en/welcome-access.jpg" alt="First start" width="86%"><br><sub>Step 3: what it may read. Everything can stay off.</sub></p>
+<p><img src="img/en/welcome-access.webp" alt="First start" width="86%"><br><sub>Step 3: what it may read. Everything can stay off.</sub></p>
 
 **Internet:** not needed.
 
@@ -119,7 +119,7 @@ Each use has a list of pages and extras that go with it. The ones you picked are
 ### 2. The closed island
 **Shows the most useful thing right now: the clock, the song, the next prayer, a match, the focus timer or a running meeting.**
 
-<p><img src="img/en/closed-clock.jpg" alt="The closed island" width="72%"><br><sub>At rest: the time and the date.</sub></p>
+<p><img src="img/en/closed-clock.webp" alt="The closed island" width="72%"><br><sub>At rest: the time and the date.</sub></p>
 
 **What it does**
 
@@ -133,25 +133,25 @@ Each use has a list of pages and extras that go with it. The ones you picked are
 2. Roll the mouse wheel on it to change the volume. Settings, Behaviour can give the wheel to brightness or songs.
 3. Right-click it for Settings, the other language, hiding it for an hour, or closing the program.
 
-<p><img src="img/en/closed-music.jpg" alt="The closed island" width="72%"><br><sub>A song: its cover, the line being sung, and a button to pause.</sub></p>
+<p><img src="img/en/closed-music.webp" alt="The closed island" width="72%"><br><sub>A song: its cover, the line being sung, and a button to pause.</sub></p>
 
-<p><img src="img/en/closed-extras.jpg" alt="The closed island" width="72%"><br><sub>A match, the next prayer and the mode that is on.</sub></p>
+<p><img src="img/en/closed-extras.webp" alt="The closed island" width="72%"><br><sub>A match, the next prayer and the mode that is on.</sub></p>
 
-<p><img src="img/en/closed-focus.jpg" alt="The closed island" width="72%"><br><sub>The focus timer counting down.</sub></p>
+<p><img src="img/en/closed-focus.webp" alt="The closed island" width="72%"><br><sub>The focus timer counting down.</sub></p>
 
-<p><img src="img/en/closed-meeting.jpg" alt="The closed island" width="72%"><br><sub>A meeting being recorded, and for how long.</sub></p>
+<p><img src="img/en/closed-meeting.webp" alt="The closed island" width="72%"><br><sub>A meeting being recorded, and for how long.</sub></p>
 
-<p><img src="img/en/closed-voice.jpg" alt="The closed island" width="72%"><br><sub>Listening, while you type by voice.</sub></p>
+<p><img src="img/en/closed-voice.webp" alt="The closed island" width="72%"><br><sub>Listening, while you type by voice.</sub></p>
 
-<p><img src="img/en/closed-record.jpg" alt="The closed island" width="72%"><br><sub>A screen recording, with pause and stop.</sub></p>
+<p><img src="img/en/closed-record.webp" alt="The closed island" width="72%"><br><sub>A screen recording, with pause and stop.</sub></p>
 
-<p><img src="img/en/closed-design-1.jpg" alt="The closed island" width="72%"><br><sub>One of its 32 designs.</sub></p>
+<p><img src="img/en/closed-design-1.webp" alt="The closed island" width="72%"><br><sub>One of its 32 designs.</sub></p>
 
-<p><img src="img/en/closed-design-2.jpg" alt="The closed island" width="72%"><br><sub>Another design, in blue.</sub></p>
+<p><img src="img/en/closed-design-2.webp" alt="The closed island" width="72%"><br><sub>Another design, in blue.</sub></p>
 
-<p><img src="img/en/closed-design-3.jpg" alt="The closed island" width="72%"><br><sub>And a city at night.</sub></p>
+<p><img src="img/en/closed-design-3.webp" alt="The closed island" width="72%"><br><sub>And a city at night.</sub></p>
 
-<p><img src="img/en/settings-look-more.jpg" alt="The closed island" width="86%"><br><sub>Pick a design here, or a picture of your own, and set how dark it is.</sub></p>
+<p><img src="img/en/settings-look-more.webp" alt="The closed island" width="86%"><br><sub>Pick a design here, or a picture of your own, and set how dark it is.</sub></p>
 
 **Internet:** not needed.
 
@@ -167,7 +167,7 @@ The island is one window that changes shape between three states: closed, showin
 ### 3. Popups
 **The island grows for two seconds to show a change, then shrinks back.**
 
-<p><img src="img/en/hud-volume.jpg" alt="Popups" width="72%"><br><sub>Volume.</sub></p>
+<p><img src="img/en/hud-volume.webp" alt="Popups" width="72%"><br><sub>Volume.</sub></p>
 
 **What it does**
 
@@ -180,13 +180,13 @@ The island is one window that changes shape between three states: closed, showin
 2. Rest the pointer on a message to keep it there. Click it to open what it is about.
 3. Choose the kinds and how long they stay in Settings, Popups.
 
-<p><img src="img/en/hud-mic.jpg" alt="Popups" width="72%"><br><sub>The microphone, turned off.</sub></p>
+<p><img src="img/en/hud-mic.webp" alt="Popups" width="72%"><br><sub>The microphone, turned off.</sub></p>
 
-<p><img src="img/en/hud-caps.jpg" alt="Popups" width="72%"><br><sub>Caps Lock.</sub></p>
+<p><img src="img/en/hud-caps.webp" alt="Popups" width="72%"><br><sub>Caps Lock.</sub></p>
 
-<p><img src="img/en/hud-note.jpg" alt="Popups" width="72%"><br><sub>A notification, with a button to answer.</sub></p>
+<p><img src="img/en/hud-note.webp" alt="Popups" width="72%"><br><sub>A notification, with a button to answer.</sub></p>
 
-<p><img src="img/en/hud-shutdown.jpg" alt="Popups" width="72%"><br><sub>A planned shutdown. A click cancels it.</sub></p>
+<p><img src="img/en/hud-shutdown.webp" alt="Popups" width="72%"><br><sub>A planned shutdown. A click cancels it.</sub></p>
 
 **Internet:** not needed.
 
@@ -204,7 +204,7 @@ StillCue compares the state of the PC several times a second and says only what 
 ### 4. The dock
 **Same look as the island: attached or floating, at the bottom, left or right.**
 
-<p><img src="img/en/dock.jpg" alt="The dock" width="86%"><br><sub>The dock, attached to the edge.</sub></p>
+<p><img src="img/en/dock.webp" alt="The dock" width="86%"><br><sub>The dock, attached to the edge.</sub></p>
 
 **What it does**
 
@@ -219,9 +219,9 @@ StillCue compares the state of the PC several times a second and says only what 
 2. Click a program to open it or bring it forward. Rest the pointer on it for small live pictures of its windows.
 3. Right-click a program to pin or close it. Roll the wheel on the dock to change the volume.
 
-<p><img src="img/en/dock-hover.jpg" alt="The dock" width="86%"><br><sub>What is under the pointer grows.</sub></p>
+<p><img src="img/en/dock-hover.webp" alt="The dock" width="86%"><br><sub>What is under the pointer grows.</sub></p>
 
-<p><img src="img/en/dock-floating.jpg" alt="The dock" width="86%"><br><sub>The dock, floating.</sub></p>
+<p><img src="img/en/dock-floating.webp" alt="The dock" width="86%"><br><sub>The dock, floating.</sub></p>
 
 **Internet:** not needed.
 
@@ -243,7 +243,7 @@ Rest the pointer on the island and it opens. Any tab can be moved or turned off 
 ### 5. Music
 **See and control whatever is playing, from any program or browser.**
 
-<p><img src="img/en/music.jpg" alt="Music" width="86%"><br><sub>The Music tab: cover, controls and words in time.</sub></p>
+<p><img src="img/en/music.webp" alt="Music" width="86%"><br><sub>The Music tab: cover, controls and words in time.</sub></p>
 
 **What it does**
 
@@ -258,9 +258,9 @@ Rest the pointer on the island and it opens. Any tab can be moved or turned off 
 2. Press the bar or the buttons to control it, or the button on the closed island. The mixer has a volume for each program.
 3. For your own songs, choose their folder in Settings, Music, and press Play all.
 
-<p><img src="img/en/music-songs.jpg" alt="Music" width="86%"><br><sub>The songs on your own PC.</sub></p>
+<p><img src="img/en/music-songs.webp" alt="Music" width="86%"><br><sub>The songs on your own PC.</sub></p>
 
-<p><img src="img/en/music-mixer.jpg" alt="Music" width="86%"><br><sub>A volume for each program.</sub></p>
+<p><img src="img/en/music-mixer.webp" alt="Music" width="86%"><br><sub>A volume for each program.</sub></p>
 
 **Internet:** For lyrics (LRCLIB), and covers that the player does not give (Apple's music search).
 
@@ -278,7 +278,7 @@ Windows keeps one list of everything that plays sound and film, and StillCue rea
 ### 6. Search
 **One box for programs, windows, files and sums.**
 
-<p><img src="img/en/search-find.jpg" alt="Search" width="86%"><br><sub>Two letters, and programs and pages show.</sub></p>
+<p><img src="img/en/search-find.webp" alt="Search" width="86%"><br><sub>Two letters, and programs and pages show.</sub></p>
 
 **What it does**
 
@@ -292,7 +292,7 @@ Windows keeps one list of everything that plays sound and film, and StillCue rea
 2. Move with the arrow keys and press Enter. The buttons above the results show one kind only.
 3. Type a sum such as `15% of 200` or `12*(3+4)^2`, and click the answer to copy it.
 
-<p><img src="img/en/search-sum.jpg" alt="Search" width="86%"><br><sub>A sum, and its answer.</sub></p>
+<p><img src="img/en/search-sum.webp" alt="Search" width="86%"><br><sub>A sum, and its answer.</sub></p>
 
 **Internet:** not needed.
 
@@ -310,7 +310,7 @@ Programs come from the Start menu. File names come from Windows' own index first
 ### 7. My apps
 **The programs you open every day, on one page.**
 
-<p><img src="img/en/apps.jpg" alt="My apps" width="86%"></p>
+<p><img src="img/en/apps.webp" alt="My apps" width="86%"></p>
 
 **What it does**
 
@@ -337,7 +337,7 @@ The list is the same one the Start menu has. If the program is already open, its
 ### 8. AI
 **Buttons for Claude, ChatGPT and Gemini, and quick questions answered inside the island.**
 
-<p><img src="img/en/ai.jpg" alt="AI" width="86%"><br><sub>Your assistants, one click away.</sub></p>
+<p><img src="img/en/ai.webp" alt="AI" width="86%"><br><sub>Your assistants, one click away.</sub></p>
 
 **What it does**
 
@@ -351,7 +351,7 @@ The list is the same one the Start menu has. If the program is already open, its
 2. For answers inside the island, turn on the question box in Settings, AI, choose Claude, Gemini, OpenAI or a compatible service, and paste your key.
 3. Type a question and press Enter. The answer appears as it is written.
 
-<p><img src="img/en/ai-answer.jpg" alt="AI" width="86%"><br><sub>A quick question answered on the island.</sub></p>
+<p><img src="img/en/ai-answer.webp" alt="AI" width="86%"><br><sub>A quick question answered on the island.</sub></p>
 
 **Internet:** Yes, to the service you choose.
 
@@ -369,7 +369,7 @@ Your question goes straight from your PC to the service you chose, with your own
 ### 9. Calendar and reminders
 **The month, the day you pick, and reminders typed the way you say them.**
 
-<p><img src="img/en/calendar-google.jpg" alt="Calendar and reminders" width="86%"><br><sub>A day with an appointment from Google Calendar.</sub></p>
+<p><img src="img/en/calendar-google.webp" alt="Calendar and reminders" width="86%"><br><sub>A day with an appointment from Google Calendar.</sub></p>
 
 **What it does**
 
@@ -383,7 +383,7 @@ Your question goes straight from your PC to the service you chose, with your own
 2. Click an appointment to change or delete it.
 3. To see Google, Outlook or Apple, sign in with Google, or paste the calendar's `ics` link in Settings, Calendar.
 
-<p><img src="img/en/calendar-new.jpg" alt="Calendar and reminders" width="86%"><br><sub>Adding an appointment.</sub></p>
+<p><img src="img/en/calendar-new.webp" alt="Calendar and reminders" width="86%"><br><sub>Adding an appointment.</sub></p>
 
 **Internet:** Only for online calendars.
 
@@ -401,7 +401,7 @@ The time is read out of your sentence on the PC, in Arabic and English. Linked c
 ### 10. To-do
 **Type a task, press Enter, tick it off.**
 
-<p><img src="img/en/todo.jpg" alt="To-do" width="86%"></p>
+<p><img src="img/en/todo.webp" alt="To-do" width="86%"></p>
 
 **What it does**
 
@@ -428,7 +428,7 @@ The list is a small file on your PC. Each task carries the time of its last chan
 ### 11. Notes
 **Saved while you type.**
 
-<p><img src="img/en/notes.jpg" alt="Notes" width="86%"></p>
+<p><img src="img/en/notes.webp" alt="Notes" width="86%"></p>
 
 **What it does**
 
@@ -457,7 +457,7 @@ Every change is saved a moment after you stop typing. Pictures are made smaller 
 ### 12. Teleprompter
 **Your words scroll under the camera while you record or present.**
 
-<p><img src="img/en/prompter.jpg" alt="Teleprompter" width="86%"></p>
+<p><img src="img/en/prompter.webp" alt="Teleprompter" width="86%"></p>
 
 **What it does**
 
@@ -484,7 +484,7 @@ The words roll at the top of the screen, just under a laptop's camera, so your e
 ### 13. Widgets
 **Small cards for what you look at all day.**
 
-<p><img src="img/en/widgets.jpg" alt="Widgets" width="86%"></p>
+<p><img src="img/en/widgets.webp" alt="Widgets" width="86%"></p>
 
 **What it does**
 
@@ -511,7 +511,7 @@ The weather is asked for every 20 minutes for the city you chose, never your rea
 ### 14. Wallpapers
 **One click and it is on your desktop, or on the island.**
 
-<p><img src="img/en/wallpapers.jpg" alt="Wallpapers" width="86%"><br><sub>The sections, and the search by name.</sub></p>
+<p><img src="img/en/wallpapers.webp" alt="Wallpapers" width="86%"><br><sub>The sections, and the search by name.</sub></p>
 
 **What it does**
 
@@ -528,7 +528,7 @@ The weather is asked for every 20 minutes for the city you chose, never your rea
 2. Rest the pointer on a picture: the upper part puts it on the desktop, the lower part on the island.
 3. In Settings, Windows wallpapers, choose how often it changes, the lock screen, or a film.
 
-<p><img src="img/en/settings-wall.jpg" alt="Wallpapers" width="86%"><br><sub>Changing by themselves, films, and the lock screen.</sub></p>
+<p><img src="img/en/settings-wall.webp" alt="Wallpapers" width="86%"><br><sub>Changing by themselves, films, and the lock screen.</sub></p>
 
 **Internet:** For online pictures (Bing, Wallhaven).
 
@@ -546,7 +546,7 @@ The section Our own is drawn by the program at the exact size of your screen. Th
 ### 15. Capture and record
 **Everything you do with the screen, in one row.**
 
-<p><img src="img/en/tools.jpg" alt="Capture and record" width="86%"><br><sub>Everything in one row.</sub></p>
+<p><img src="img/en/tools.webp" alt="Capture and record" width="86%"><br><sub>Everything in one row.</sub></p>
 
 **What it does**
 
@@ -561,7 +561,7 @@ The section Our own is drawn by the program at the exact size of your screen. Th
 2. Press `Ctrl+Shift+R` to record. The closed island has buttons to pause and to finish, and then it asks where to save.
 3. Press `Ctrl+Shift+T` and drag over words to copy them, or use Pick colour and Make a QR code in the tab.
 
-<p><img src="img/en/tools-qr.jpg" alt="Capture and record" width="86%"><br><sub>A QR code from a link.</sub></p>
+<p><img src="img/en/tools-qr.webp" alt="Capture and record" width="86%"><br><sub>A QR code from a link.</sub></p>
 
 **Internet:** not needed.
 
@@ -579,7 +579,7 @@ StillCue tries the ways your PC can record, once, and uses the fastest, on the g
 ### 16. Convert and trim files
 **Drop a file and pick a kind. All of it happens on your PC.**
 
-<p><img src="img/en/tools-convert.jpg" alt="Convert and trim files" width="86%"></p>
+<p><img src="img/en/tools-convert.webp" alt="Convert and trim files" width="86%"></p>
 
 **What it does**
 
@@ -609,7 +609,7 @@ FFmpeg handles film and sound, and Office, when it is installed, makes the best 
 ### 17. File shelf
 **A place to leave files while you move between programs.**
 
-<p><img src="img/en/shelf.jpg" alt="File shelf" width="86%"></p>
+<p><img src="img/en/shelf.webp" alt="File shelf" width="86%"></p>
 
 **What it does**
 
@@ -636,7 +636,7 @@ The shelf keeps a copy of what you drop, unless you turn that off in Settings, s
 ### 18. Task manager
 **Processor, memory, graphics card, disk and network, and the programs behind them.**
 
-<p><img src="img/en/system.jpg" alt="Task manager" width="86%"></p>
+<p><img src="img/en/system.webp" alt="Task manager" width="86%"></p>
 
 **What it does**
 
@@ -665,7 +665,7 @@ The numbers come from Windows and are only measured while you are looking. A pro
 ### 19. Screen time
 **How long you were at the PC, and in which programs and sites.**
 
-<p><img src="img/en/screentime.jpg" alt="Screen time" width="86%"></p>
+<p><img src="img/en/screentime.webp" alt="Screen time" width="86%"></p>
 
 **What it does**
 
@@ -694,7 +694,7 @@ StillCue counts the seconds of the program in front, and stops when nobody has t
 ### 20. Clipboard
 **Everything you copied. Click an item to paste it where you were.**
 
-<p><img src="img/en/clipboard.jpg" alt="Clipboard" width="86%"></p>
+<p><img src="img/en/clipboard.webp" alt="Clipboard" width="86%"></p>
 
 **What it does**
 
@@ -724,7 +724,7 @@ Windows tells StillCue when something is copied. Password managers mark what the
 ### 21. Notifications
 **Every program's notifications in one list.**
 
-<p><img src="img/en/notifications.jpg" alt="Notifications" width="86%"></p>
+<p><img src="img/en/notifications.webp" alt="Notifications" width="86%"></p>
 
 **What it does**
 
@@ -754,7 +754,7 @@ Windows has a service that lets a program read the notification list with your p
 ### 22. Quick controls
 **What you change every day, in one place.**
 
-<p><img src="img/en/controls.jpg" alt="Quick controls" width="86%"></p>
+<p><img src="img/en/controls.webp" alt="Quick controls" width="86%"></p>
 
 **What it does**
 
@@ -783,7 +783,7 @@ Each tile uses the same Windows controls as the system's own settings. A laptop'
 ### 23. Power
 **Lock, sleep, screen off, restart, shut down and sign out.**
 
-<p><img src="img/en/power.jpg" alt="Power" width="86%"><br><sub>The buttons.</sub></p>
+<p><img src="img/en/power.webp" alt="Power" width="86%"><br><sub>The buttons.</sub></p>
 
 **What it does**
 
@@ -797,7 +797,7 @@ Each tile uses the same Windows controls as the system's own settings. A laptop'
 2. Press the same button again to cancel.
 3. Use Later to choose a number of minutes.
 
-<p><img src="img/en/power-later.jpg" alt="Power" width="86%"><br><sub>Shutting down in 30 minutes, with a way out.</sub></p>
+<p><img src="img/en/power-later.webp" alt="Power" width="86%"><br><sub>Shutting down in 30 minutes, with a way out.</sub></p>
 
 **Internet:** not needed.
 
@@ -821,7 +821,7 @@ Each has a switch in Settings, Extras: off, it leaves the island and stops worki
 ### 24. PC guard
 **Tells you about a strange program, or one that eats the processor.**
 
-<p><img src="img/en/care.jpg" alt="PC guard" width="86%"></p>
+<p><img src="img/en/care.webp" alt="PC guard" width="86%"></p>
 
 **What it does**
 
@@ -850,7 +850,7 @@ Every 20 seconds it looks at the running programs. It warns about a strange one 
 ### 25. Clean-up
 **Temporary files, your biggest files, and what starts with Windows.**
 
-<p><img src="img/en/care-clean.jpg" alt="Clean-up" width="86%"><br><sub>Old temporary files, and the Recycle Bin.</sub></p>
+<p><img src="img/en/care-clean.webp" alt="Clean-up" width="86%"><br><sub>Old temporary files, and the Recycle Bin.</sub></p>
 
 **What it does**
 
@@ -863,9 +863,9 @@ Every 20 seconds it looks at the running programs. It warns about a strange one 
 2. Press Clean for the temporary files, or Empty for the Recycle Bin.
 3. Look at Big files, and turn off what you do not need in Startup.
 
-<p><img src="img/en/care-big.jpg" alt="Clean-up" width="86%"><br><sub>Your biggest files.</sub></p>
+<p><img src="img/en/care-big.webp" alt="Clean-up" width="86%"><br><sub>Your biggest files.</sub></p>
 
-<p><img src="img/en/care-start.jpg" alt="Clean-up" width="86%"><br><sub>What starts with Windows.</sub></p>
+<p><img src="img/en/care-start.webp" alt="Clean-up" width="86%"><br><sub>What starts with Windows.</sub></p>
 
 **Internet:** not needed.
 
@@ -881,7 +881,7 @@ Only files in your temporary folder that nobody touched for a day are removed, a
 ### 26. Modes
 **Work, study, play and wind down. One press sets up the PC, another puts it back.**
 
-<p><img src="img/en/modes.jpg" alt="Modes" width="86%"></p>
+<p><img src="img/en/modes.webp" alt="Modes" width="86%"></p>
 
 **What it does**
 
@@ -907,7 +907,7 @@ Before a mode starts, StillCue writes down how the PC was: volume, brightness, p
 ### 27. Prayer times
 **A countdown to the next prayer, with an alert before it and at its time.**
 
-<p><img src="img/en/prayer.jpg" alt="Prayer times" width="86%"><br><sub>Today's prayers, and what is left to the next.</sub></p>
+<p><img src="img/en/prayer.webp" alt="Prayer times" width="86%"><br><sub>Today's prayers, and what is left to the next.</sub></p>
 
 **What it does**
 
@@ -920,7 +920,7 @@ Before a mode starts, StillCue writes down how the PC was: volume, brightness, p
 2. Choose the method and how early to be told in Settings, Prayer times.
 3. Choose a sound file there if you want the adhan.
 
-<p><img src="img/en/settings-prayer.jpg" alt="Prayer times" width="86%"><br><sub>The method, the alerts, and your own adhan.</sub></p>
+<p><img src="img/en/settings-prayer.webp" alt="Prayer times" width="86%"><br><sub>The method, the alerts, and your own adhan.</sub></p>
 
 **Internet:** not needed.
 
@@ -938,7 +938,7 @@ The times are worked out on your PC from the sun's position over your city, with
 ### 28. Translate anything
 **`Ctrl+Shift+Y`, then drag over words anywhere on the screen, even in a picture or film.**
 
-<p><img src="img/en/translate.jpg" alt="Translate anything" width="86%"></p>
+<p><img src="img/en/translate.webp" alt="Translate anything" width="86%"></p>
 
 **What it does**
 
@@ -966,7 +966,7 @@ Windows' text reader turns the picture into words on your PC, and only those wor
 ### 29. Phone link
 **Scan the code, then send photos, files and words both ways.**
 
-<p><img src="img/en/phone.jpg" alt="Phone link" width="86%"><br><sub>The code, and what has arrived.</sub></p>
+<p><img src="img/en/phone.webp" alt="Phone link" width="86%"><br><sub>The code, and what has arrived.</sub></p>
 
 **What it does**
 
@@ -980,7 +980,7 @@ Windows' text reader turns the picture into words on your PC, and only those wor
 3. To send to the phone, drop a file on the tab. It shows on the phone's page.
 4. The first time, Windows may ask about the firewall. Allow StillCue on private networks, or the phone cannot open the page.
 
-<p><img src="img/en/settings-phone.jpg" alt="Phone link" width="86%"><br><sub>How long the page stays open, and a new address.</sub></p>
+<p><img src="img/en/settings-phone.webp" alt="Phone link" width="86%"><br><sub>How long the page stays open, and a new address.</sub></p>
 
 **Internet:** not needed.
 
@@ -998,7 +998,7 @@ The PC becomes a small website that only your own network can reach. Its address
 ### 30. Voice typing
 **`Ctrl+Shift+U`, speak, and it is typed in any program.**
 
-<p><img src="img/en/closed-voice.jpg" alt="Voice typing" width="72%"><br><sub>Listening, while you type by voice.</sub></p>
+<p><img src="img/en/closed-voice.webp" alt="Voice typing" width="72%"><br><sub>Listening, while you type by voice.</sub></p>
 
 **What it does**
 
@@ -1010,7 +1010,7 @@ The PC becomes a small website that only your own network can reach. Its address
 2. Click where you want to write and press `Ctrl+Shift+U`.
 3. Speak, up to 3 minutes, and press it again.
 
-<p><img src="img/en/settings-words.jpg" alt="Voice typing" width="86%"><br><sub>The languages, and the one download it needs.</sub></p>
+<p><img src="img/en/settings-words.webp" alt="Voice typing" width="86%"><br><sub>The languages, and the one download it needs.</sub></p>
 
 **Internet:** Once, to download the listening model.
 
@@ -1028,7 +1028,7 @@ Your voice is recorded to a temporary file, and Whisper, a speech model that run
 ### 31. Draw on pictures
 **Opens after any screenshot.**
 
-<p><img src="img/en/draw.jpg" alt="Draw on pictures" width="86%"></p>
+<p><img src="img/en/draw.webp" alt="Draw on pictures" width="86%"></p>
 
 **What it does**
 
@@ -1055,7 +1055,7 @@ The marks are drawn on a copy, so the first screenshot stays as it was. Hide rep
 ### 32. Mirror
 **See yourself and check the microphone before a meeting.**
 
-<p><img src="img/en/mirror.jpg" alt="Mirror" width="86%"></p>
+<p><img src="img/en/mirror.webp" alt="Mirror" width="86%"></p>
 
 **What it does**
 
@@ -1083,7 +1083,7 @@ The picture comes straight from the camera and the bar shows how loud the microp
 ### 33. Matches
 **Your team's last and next match, and the score while it is played.**
 
-<p><img src="img/en/live.jpg" alt="Matches" width="86%"></p>
+<p><img src="img/en/live.webp" alt="Matches" width="86%"></p>
 
 **What it does**
 
@@ -1110,7 +1110,7 @@ The list of matches is renewed every 6 hours. While your team plays, the score i
 ### 34. Currencies and gold
 **Exchange rates and gold by the gram, renewed every hour, on the same tab as the matches.**
 
-<p><img src="img/en/settings-live.jpg" alt="Currencies and gold" width="86%"></p>
+<p><img src="img/en/settings-live.webp" alt="Currencies and gold" width="86%"></p>
 
 **What it does**
 
@@ -1137,7 +1137,7 @@ The price of an ounce of gold is fetched, divided into grams and worked out for 
 ### 35. Updates from inside
 **Tells you when a new version is out, and installs it with one press.**
 
-<p><img src="img/en/settings-update.jpg" alt="Updates from inside" width="86%"></p>
+<p><img src="img/en/settings-update.webp" alt="Updates from inside" width="86%"></p>
 
 **What it does**
 
@@ -1170,7 +1170,7 @@ Same switches, in Settings, Extras.
 ### 36. Modes by themselves
 **A mode starts on its own, and puts everything back when its time ends.**
 
-<p><img src="img/en/settings-modes.jpg" alt="Modes by themselves" width="86%"></p>
+<p><img src="img/en/settings-modes.webp" alt="Modes by themselves" width="86%"></p>
 
 **What it does**
 
@@ -1198,7 +1198,7 @@ Every 5 seconds StillCue looks whether the reason is there. The mode starts once
 ### 37. My day
 **The first time you use the PC in the morning: your day on one page.**
 
-<p><img src="img/en/brief.jpg" alt="My day" width="86%"><br><sub>The page you see in the morning.</sub></p>
+<p><img src="img/en/brief.webp" alt="My day" width="86%"><br><sub>The page you see in the morning.</sub></p>
 
 **What it does**
 
@@ -1210,7 +1210,7 @@ Every 5 seconds StillCue looks whether the reason is there. The mode starts once
 1. Use the PC in the morning, and the page opens by itself.
 2. Choose the hour your day starts, or turn off opening by itself, in Settings, My day.
 
-<p><img src="img/en/settings-brief.jpg" alt="My day" width="86%"><br><sub>What is on it, and when it opens.</sub></p>
+<p><img src="img/en/settings-brief.webp" alt="My day" width="86%"><br><sub>What is on it, and when it opens.</sub></p>
 
 **Internet:** For the weather and online calendars.
 
@@ -1226,7 +1226,7 @@ It collects what StillCue already knows: weather, appointments, open and late ta
 ### 38. Text shortcuts
 **Type a short word in any program and it becomes your address or a whole reply.**
 
-<p><img src="img/en/settings-snips.jpg" alt="Text shortcuts" width="86%"></p>
+<p><img src="img/en/settings-snips.webp" alt="Text shortcuts" width="86%"></p>
 
 **What it does**
 
@@ -1254,7 +1254,7 @@ Windows tells StillCue which keys were pressed, and the last 40 letters are kept
 ### 39. Meetings
 **Records you and the others in Zoom, Meet or any program, and writes it down.**
 
-<p><img src="img/en/speech.jpg" alt="Meetings" width="86%"><br><sub>Your meetings.</sub></p>
+<p><img src="img/en/speech.webp" alt="Meetings" width="86%"><br><sub>Your meetings.</sub></p>
 
 **What it does**
 
@@ -1268,7 +1268,7 @@ Windows tells StillCue which keys were pressed, and the last 40 letters are kept
 2. Press Stop and write it when it ends, and carry on with your work.
 3. Read the conversation, then add the tasks to your list or save it as a file.
 
-<p><img src="img/en/speech-open.jpg" alt="Meetings" width="86%"><br><sub>One of them: summary, decisions and your tasks.</sub></p>
+<p><img src="img/en/speech-open.webp" alt="Meetings" width="86%"><br><sub>One of them: summary, decisions and your tasks.</sub></p>
 
 **Internet:** Only for the summary (your AI).
 
@@ -1286,7 +1286,7 @@ Your microphone and the PC's sound are recorded apart, which is how your words a
 ### 40. Captions
 **The words of any film, written under it.**
 
-<p><img src="img/en/speech-captions.jpg" alt="Captions" width="86%"></p>
+<p><img src="img/en/speech-captions.webp" alt="Captions" width="86%"></p>
 
 **What it does**
 
@@ -1315,7 +1315,7 @@ FFmpeg takes the sound out of the film, and Whisper finds the words and the time
 ### 41. Move to a new PC
 **All your settings and lists in one file, back with one press.**
 
-<p><img src="img/en/settings-move.jpg" alt="Move to a new PC" width="86%"></p>
+<p><img src="img/en/settings-move.webp" alt="Move to a new PC" width="86%"></p>
 
 **What it does**
 
@@ -1350,7 +1350,7 @@ Small things that make StillCue easier to live with.
 ### 42. Search in Settings
 **Type a word, such as brightness or theme, and the results show while you type.**
 
-<p><img src="img/en/settings-search.jpg" alt="Search in Settings" width="86%"></p>
+<p><img src="img/en/settings-search.webp" alt="Search in Settings" width="86%"></p>
 
 **What it does**
 
@@ -1376,7 +1376,7 @@ The program carries a list of every line in Settings in both languages, so the s
 ### 43. Desktop cards
 **The clock, the weather, your tasks, the next prayer and today's appointments, on the desktop itself.**
 
-<p><img src="img/en/desk.jpg" alt="Desktop cards" width="86%"></p>
+<p><img src="img/en/desk.webp" alt="Desktop cards" width="86%"></p>
 
 **What it does**
 
@@ -1406,7 +1406,7 @@ Each card is a small window kept just above the desktop and behind every other w
 ### 44. Your tasks on the phone
 **The phone link's page shows your to-do list: tick a task, or write a new one.**
 
-<p><img src="img/en/phone-page.jpg" alt="Your tasks on the phone" width="86%"></p>
+<p><img src="img/en/phone-page.webp" alt="Your tasks on the phone" width="86%"></p>
 
 **What it does**
 
@@ -1435,7 +1435,7 @@ It is the same page as the phone link, with your list on it. The phone shows ope
 ### 45. Google sign-in
 **One button for tasks, calendar and notes.**
 
-<p><img src="img/en/settings-google-guide.jpg" alt="Google sign-in" width="86%"></p>
+<p><img src="img/en/settings-google-guide.webp" alt="Google sign-in" width="86%"></p>
 
 **What it does**
 
@@ -1470,7 +1470,7 @@ Each has its switch in Settings, Extras.
 ### 46. Headphone and phone battery
 **Connect your headphones or phone, and the island tells you how much charge is left. The number stays in sight on the island and the dock.**
 
-<p><img src="img/en/closed-gear.jpg" alt="Headphone and phone battery" width="72%"><br><sub>The charge stays in sight on the island.</sub></p>
+<p><img src="img/en/closed-gear.webp" alt="Headphone and phone battery" width="72%"><br><sub>The charge stays in sight on the island.</sub></p>
 
 **What it does**
 
@@ -1484,9 +1484,9 @@ Each has its switch in Settings, Extras.
 2. Unlock an iPhone on a cable, or it will not answer.
 3. Choose where the number shows in Settings, Device batteries.
 
-<p><img src="img/en/hud-gear.jpg" alt="Headphone and phone battery" width="72%"><br><sub>The moment the headphones connect.</sub></p>
+<p><img src="img/en/hud-gear.webp" alt="Headphone and phone battery" width="72%"><br><sub>The moment the headphones connect.</sub></p>
 
-<p><img src="img/en/settings-gear.jpg" alt="Headphone and phone battery" width="86%"><br><sub>Where it shows, and for which devices.</sub></p>
+<p><img src="img/en/settings-gear.webp" alt="Headphone and phone battery" width="86%"><br><sub>Where it shows, and for which devices.</sub></p>
 
 **Internet:** not needed.
 
@@ -1504,7 +1504,7 @@ Many devices tell Windows how full their battery is, and StillCue reads that num
 ### 47. One order for many things
 **Type or say: volume 30, open Spotify and remind me at 6. It is all done, one after the other.**
 
-<p><img src="img/en/search-order.jpg" alt="One order for many things" width="86%"><br><sub>What it understood, before you press Enter.</sub></p>
+<p><img src="img/en/search-order.webp" alt="One order for many things" width="86%"><br><sub>What it understood, before you press Enter.</sub></p>
 
 **What it does**
 
@@ -1519,7 +1519,7 @@ Many devices tell Windows how full their battery is, and StillCue reads that num
 2. Read what it understood under the box, and press Enter.
 3. To say it, press `Ctrl+Alt+K`, speak, and press it again.
 
-<p><img src="img/en/settings-command.jpg" alt="One order for many things" width="86%"><br><sub>Examples, and a box to try one.</sub></p>
+<p><img src="img/en/settings-command.webp" alt="One order for many things" width="86%"><br><sub>Examples, and a box to try one.</sub></p>
 
 **Internet:** Only if you ask the AI to help.
 
@@ -1537,7 +1537,7 @@ The line is cut into steps, and each step is matched to one of the things StillC
 ### 48. Rules: when this, do that
 **When my headphones connect, play music. When the battery is below 20, lower the brightness.**
 
-<p><img src="img/en/settings-rules.jpg" alt="Rules: when this, do that" width="86%"></p>
+<p><img src="img/en/settings-rules.webp" alt="Rules: when this, do that" width="86%"></p>
 
 **What it does**
 
@@ -1567,7 +1567,7 @@ Every few seconds StillCue checks what your rules wait for. A rule answers a cha
 ### 49. Search everything
 **One box for programs, files, tasks, notes, appointments, meetings, copied words and settings, and for the words inside your files.**
 
-<p><img src="img/en/search-all.jpg" alt="Search everything" width="86%"></p>
+<p><img src="img/en/search-all.webp" alt="Search everything" width="86%"></p>
 
 **What it does**
 
@@ -1596,7 +1596,7 @@ A small separate program at the lowest priority reads your documents and keeps t
 ### 50. Window layouts
 **Arrange your windows once and keep that under a name. One press brings every program back to its place and size.**
 
-<p><img src="img/en/layouts.jpg" alt="Window layouts" width="86%"><br><sub>Your kept layouts, and windows side by side.</sub></p>
+<p><img src="img/en/layouts.webp" alt="Window layouts" width="86%"><br><sub>Your kept layouts, and windows side by side.</sub></p>
 
 **What it does**
 
@@ -1610,7 +1610,7 @@ A small separate program at the lowest priority reads your documents and keeps t
 2. Press the name to bring everything back.
 3. Or press halves, one big, thirds or quarters for what is open now.
 
-<p><img src="img/en/settings-layouts.jpg" alt="Window layouts" width="86%"><br><sub>Renaming and removing them.</sub></p>
+<p><img src="img/en/settings-layouts.webp" alt="Window layouts" width="86%"><br><sub>Renaming and removing them.</sub></p>
 
 **Internet:** not needed.
 
@@ -1628,7 +1628,7 @@ The place of each window is kept as a share of its screen, not in pixels, so it 
 ### 51. Copy a sign-in code
 **A notification with a code gets a button with that code. One press copies it.**
 
-<p><img src="img/en/hud-code.jpg" alt="Copy a sign-in code" width="72%"></p>
+<p><img src="img/en/hud-code.webp" alt="Copy a sign-in code" width="72%"></p>
 
 **What it does**
 
@@ -1656,7 +1656,7 @@ The words of the notification are read on your PC. A number counts as a code onl
 ### 52. Quick look
 **Choose a file in any folder and press `Ctrl+Space` to see it without opening it.**
 
-<p><img src="img/en/peek-sunset.jpg" alt="Quick look" width="86%"><br><sub>A picture, without opening it.</sub></p>
+<p><img src="img/en/peek-sunset.webp" alt="Quick look" width="86%"><br><sub>A picture, without opening it.</sub></p>
 
 **What it does**
 
@@ -1670,7 +1670,7 @@ The words of the notification are read on your PC. A number counts as a code onl
 2. Move to the next file with the arrow keys.
 3. Press `Esc` or the shortcut again to close it.
 
-<p><img src="img/en/peek-budget.jpg" alt="Quick look" width="86%"><br><sub>A table, without Excel.</sub></p>
+<p><img src="img/en/peek-budget.webp" alt="Quick look" width="86%"><br><sub>A table, without Excel.</sub></p>
 
 **Internet:** not needed.
 
@@ -1688,7 +1688,7 @@ StillCue asks File Explorer which file is chosen and shows it in a window that n
 ### 53. Make your own theme
 **Pick the colours, see them on the island at once, and send the theme to a friend as a short code.**
 
-<p><img src="img/en/settings-studio.jpg" alt="Make your own theme" width="86%"></p>
+<p><img src="img/en/settings-studio.webp" alt="Make your own theme" width="86%"></p>
 
 **What it does**
 
@@ -1717,7 +1717,7 @@ A theme is five colours and a name. StillCue measures the contrast between the w
 ### 54. A switch for everything
 **29 extras on one page. What you turn off leaves the island and Settings and stops working, until you want it back.**
 
-<p><img src="img/en/settings-extras.jpg" alt="A switch for everything" width="86%"><br><sub>The switches, each with what it does and where to find it.</sub></p>
+<p><img src="img/en/settings-extras.webp" alt="A switch for everything" width="86%"><br><sub>The switches, each with what it does and where to find it.</sub></p>
 
 **What it does**
 
@@ -1730,9 +1730,9 @@ A theme is five colours and a name. StillCue measures the contrast between the w
 1. Open Settings, Extras.
 2. Use each feature's switch, or the buttons on top to see only what is on or off.
 
-<p><img src="img/en/mine.jpg" alt="A switch for everything" width="86%"><br><sub>The tab Your features: all that is on, ready to press.</sub></p>
+<p><img src="img/en/mine.webp" alt="A switch for everything" width="86%"><br><sub>The tab Your features: all that is on, ready to press.</sub></p>
 
-<p><img src="img/en/settings-tabs-more.jpg" alt="A switch for everything" width="86%"><br><sub>Your groups: their names, icons and pages.</sub></p>
+<p><img src="img/en/settings-tabs-more.webp" alt="A switch for everything" width="86%"><br><sub>Your groups: their names, icons and pages.</sub></p>
 
 **Internet:** not needed.
 
