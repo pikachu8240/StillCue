@@ -3,6 +3,8 @@
 [الرئيسية](../README.ar.md) · [التسطيب](INSTALL.ar.md) · [الميزات](FEATURES.ar.md) · **الفيديوهات** · [الثيمات](THEMES.ar.md) · [الإعدادات](SETTINGS.ar.md) · [المرجع](REFERENCE.ar.md) · [عن البرنامج](ABOUT.ar.md) · [الخصوصية](PRIVACY.ar.md) · [English](VIDEOS.md)
 
 # ستيل كيو وهو شغال
+<p align="center"><b><a href="https://github.com/pikachu8240/StillCue/raw/main/docs/videos/showcase-en.mp4">▶ الفيديو الكامل: كل الميزات بشرحها بالإنجليزي (3:20)</a></b></p>
+
 12 فيديو قصير، كل واحد عن حاجة واحدة. بيشتغلوا لوحدهم هنا، وتحت كل واحد رابط تحميله بجودة أعلى. المحتوى متألف.
 
 ## 1. الجولة كلها

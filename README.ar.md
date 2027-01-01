@@ -7,6 +7,8 @@
 <h1 align="center">ستيل كيو</h1>
 <p align="center"><b>جزيرة حية وبار لويندوز</b><br>الموسيقى، وحدود الذكاء الاصطناعي، والمهام، والموبايل وغيرها، في مكان واحد فوق الشاشة.</p>
 
+<p align="center">تصميم وبرمجة <a href="https://www.linkedin.com/in/ahmedhallawa82"><b>Ahmed Hallawa</b></a></p>
+
 <p align="center"><a href="https://github.com/pikachu8240/StillCue/releases/latest/download/StillCue_Setup.exe"><img src="docs/img/btn-win-ar.png" width="260" alt="حمل لويندوز"></a> <a href="docs/INSTALL.ar.md"><img src="docs/img/btn-guide-ar.png" width="260" alt="دليل التسطيب بالصور"></a> <a href="docs/FEATURES.ar.md"><img src="docs/img/btn-features-ar.png" width="260" alt="كل المميزات"></a></p>
 
 <p align="center"><a href="https://github.com/pikachu8240/StillCue/releases/latest"><img src="https://img.shields.io/github/v/release/pikachu8240/StillCue?display_name=release&label=version&color=4fa9ad" alt="version"></a> <a href="https://github.com/pikachu8240/StillCue/releases"><img src="https://img.shields.io/github/downloads/pikachu8240/StillCue/total?color=4fa9ad" alt="downloads"></a> <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-3d5566" alt="Windows 10 and 11"> <img src="https://img.shields.io/badge/languages-English%20%7C%20%D8%B9%D8%B1%D8%A8%D9%8A-7bb8a8" alt="English and Arabic"> <img src="https://img.shields.io/badge/price-free-d98f4e" alt="free"></p>
@@ -14,6 +16,8 @@
 <p align="center"><img src="docs/img/header-ar.webp" alt="ستيل كيو: جزيرة وبار لويندوز"></p>
 
 <p align="center"><a href="docs/INSTALL.ar.md">طريقة التسطيب</a> · <a href="docs/FEATURES.ar.md">كل الميزات</a> · <a href="docs/VIDEOS.ar.md">الفيديوهات</a> · <a href="docs/THEMES.ar.md">الثيمات</a> · <a href="docs/SETTINGS.ar.md">الإعدادات</a> · <a href="docs/PRIVACY.ar.md">الخصوصية</a> · <a href="CHANGELOG.md">الجديد</a></p>
+
+<p align="center"><b><a href="https://github.com/pikachu8240/StillCue/raw/main/docs/videos/showcase-en.mp4">▶ اتفرج على الفيديو الكامل: كل الميزات بشرحها (3:20)</a></b></p>
 
 ## إيه ده؟
 ستيل كيو بيحط جزيرة صغيرة فوق شاشة الويندوز، وبار تحت. الجزيرة بتعرض أهم حاجة دلوقتي: الأغنية، أو الصلاة الجاية، أو ماتش، أو مؤقت. حط الماوس عليها تفتح على 29 تاب فيهم أدوات كل يوم، فتستغنى عن برامج صغيرة كتير.
@@ -956,6 +960,11 @@
 </details>
 
 فيه مشكلة أو عندك فكرة؟ [اكتبهالنا هنا](https://github.com/pikachu8240/StillCue/issues/new/choose)، بالعربي أو الإنجليزي. ولو لقيت ثغرة، من [صفحة الأمان](SECURITY.md).
+
+## عمله
+**Ahmed Hallawa** صمم وبرمج ستيل كيو: الجزيرة والبار وكل ميزة في الصفحة دي.
+
+<p align="center"><a href="https://www.linkedin.com/in/ahmedhallawa82"><img src="https://img.shields.io/badge/LinkedIn-Ahmed%20Hallawa-0a66c2?style=for-the-badge" alt="Ahmed Hallawa on LinkedIn"></a></p>
 
 ## الخصوصية والرخصة
 اللي بتحفظه بيفضل على جهازك. [إيه اللي بيخرج منه، ميزة بميزة](docs/PRIVACY.ar.md).

@@ -5,6 +5,8 @@
 <h1 align="center">StillCue</h1>
 <p align="center"><b>A living island and dock for Windows</b><br>Music, limits of your AI, tasks, your phone and more, in one place at the top of the screen.</p>
 
+<p align="center">Designed and built by <a href="https://www.linkedin.com/in/ahmedhallawa82"><b>Ahmed Hallawa</b></a></p>
+
 <p align="center"><a href="https://github.com/pikachu8240/StillCue/releases/latest/download/StillCue_Setup.exe"><img src="docs/img/btn-win-en.png" width="260" alt="Download for Windows"></a> <a href="docs/INSTALL.md"><img src="docs/img/btn-guide-en.png" width="260" alt="Install guide with pictures"></a> <a href="docs/FEATURES.md"><img src="docs/img/btn-features-en.png" width="260" alt="All features"></a></p>
 
 <p align="center"><a href="https://github.com/pikachu8240/StillCue/releases/latest"><img src="https://img.shields.io/github/v/release/pikachu8240/StillCue?display_name=release&label=version&color=4fa9ad" alt="version"></a> <a href="https://github.com/pikachu8240/StillCue/releases"><img src="https://img.shields.io/github/downloads/pikachu8240/StillCue/total?color=4fa9ad" alt="downloads"></a> <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-3d5566" alt="Windows 10 and 11"> <img src="https://img.shields.io/badge/languages-English%20%7C%20%D8%B9%D8%B1%D8%A8%D9%8A-7bb8a8" alt="English and Arabic"> <img src="https://img.shields.io/badge/price-free-d98f4e" alt="free"></p>
@@ -12,6 +14,8 @@
 <p align="center"><img src="docs/img/header-en.webp" alt="StillCue: a living island and dock for Windows"></p>
 
 <p align="center"><a href="docs/INSTALL.md">How to install</a> · <a href="docs/FEATURES.md">All features</a> · <a href="docs/VIDEOS.md">Videos</a> · <a href="docs/THEMES.md">Themes</a> · <a href="docs/SETTINGS.md">Settings</a> · <a href="docs/PRIVACY.md">Privacy</a> · <a href="CHANGELOG.md">What is new</a></p>
+
+<p align="center"><b><a href="https://github.com/pikachu8240/StillCue/raw/main/docs/videos/showcase-en.mp4">▶ Watch the full video: every feature explained (3:20, 1080p)</a></b></p>
 
 ## What is it?
 StillCue puts a small living island at the top of your Windows screen, and a dock at the bottom. The island shows what matters now: the song, the next prayer, a match, a timer. Rest the pointer on it and it opens into 29 tabs of everyday tools, so you need fewer small programs.
@@ -951,6 +955,11 @@ No, only Windows 10 and 11. Your phone can send and receive files through its br
 </details>
 
 Something wrong, or an idea? [Write it here](https://github.com/pikachu8240/StillCue/issues/new/choose), in Arabic or English. A weakness that others could misuse goes to [Security](SECURITY.md).
+
+## Made by
+**Ahmed Hallawa** designed and built StillCue: the island, the dock and every feature on this page.
+
+<p align="center"><a href="https://www.linkedin.com/in/ahmedhallawa82"><img src="https://img.shields.io/badge/LinkedIn-Ahmed%20Hallawa-0a66c2?style=for-the-badge" alt="Ahmed Hallawa on LinkedIn"></a></p>
 
 ## Privacy and licence
 What you save stays on your PC. [What leaves it, feature by feature](docs/PRIVACY.md).
