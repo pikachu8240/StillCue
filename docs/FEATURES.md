@@ -5,14 +5,21 @@
 # Everything StillCue does
 61 features, one at a time: what it does, how to use it, whether it needs the internet, and what each picture shows. The content of the pictures is made up.
 
-## New in 1.3.4
+## New in 1.3.6
+- **Many more wallpapers:** 38 moving scenes (space, nature, shapes, heritage and heroes of our own) and over 100 still pictures, all drawn on your PC, so they work without the internet. What you opened from the internet is kept, and shows again when you are offline.
+- **No more waiting:** downloads have a line of their own, so a slow connection no longer holds up pictures or the rest of the program. Sleep from the island no longer freezes it.
+- **Yours to set:** 12 or 24 hour clock everywhere, a switch at the top of every feature's page, and the size of a minute of recording going by your own last one.
+
+<p align="center"><img src="img/new/walls.webp" width="88%" alt="StillCue wallpapers"></p>
+
+## Before that
 ### A greeting
 "hello" when the PC starts and "welcome back" when you return, written by hand across the island, in your own words.
 
 <p align="center"><img src="img/new/1-en.webp" width="86%" alt="A greeting"></p>
 
 ### Moving wallpapers
-Black hole, galaxy, northern lights, waves, rain, original heroes and more, drawn on your PC. Or your own video or GIF. Wallpapers, Moving.
+Black hole, galaxy, northern lights, waves, rain, lanterns, the Nile, original heroes and more, drawn on your PC. Or your own video or GIF. Wallpapers, Moving.
 
 <p align="center"><img src="img/new/2-en.webp" width="86%" alt="Moving wallpapers"></p>
 
@@ -151,7 +158,7 @@ Each use has a list of pages and extras that go with it. The ones you picked are
 
 - Hides by itself in games and films, and becomes a thin line when a window is maximised.
 - Hangs from the edge or floats, on the main screen or wherever the pointer is.
-- Can wear a design of its own: 32 come with it, or any picture. Its darkness is yours to set.
+- Can wear a design of its own: over eighty come with it, or any picture. Its darkness is yours to set.
 
 **How to use it**
 

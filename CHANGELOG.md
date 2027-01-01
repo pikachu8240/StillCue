@@ -1,6 +1,23 @@
 # Changelog
 
-The newest is on top. The numbers began again at 1.2.1, after 1.4.
+A new number in `stillcue/__init__.py` makes a new release on its own, with the tag `stillcue-NUMBER`.
+The numbers began again at 1.2.1 after 1.4; the older tags (`v1.0` to `v1.4`) are the first count.
+
+## 1.3.6 - 2027-01-01
+- **Many more wallpapers**: 24 new moving scenes (38 in all: space, nature, shapes, heritage and heroes of our own) and 32 new calm designs. "Our own" now holds over a hundred pictures that need no internet.
+- **Wallpapers without the internet**: what was opened from the internet is kept and shown again offline; a section of which nothing was kept shows the program's own pictures, and says so.
+- **No more waiting**: downloads from the internet have a line of their own, so a slow connection no longer holds up pictures or the rest of the program.
+- **Sleep and hibernate** no longer freeze the island.
+- **12 or 24 hour clock**: a clear choice in General, followed everywhere.
+- **A switch at the top of every feature's page**, to turn it off from there.
+- **Recording size** goes by your own last recording, not by the most it could be.
+- **Extras** says where a feature is when you turn it on, and no longer under every one that is already running.
+- **Licences**: the full texts of the GPL, LGPL and Apache licences come with the program.
+
+## 1.3.5 - 2027-01-01
+- **Maker's link in Windows**: the entry in Windows' list of installed apps now links to the maker's LinkedIn page, to help and to the versions.
+- **A full video** of every feature, with explanations, on the public page.
+- Checked again from the start before it was built.
 
 ## 1.3.4 - 2027-01-01
 - **Moving wallpapers**: fourteen scenes the program draws itself (black hole, galaxy, northern lights, waves, rain, snow, original heroes and more), and your own video or GIF.

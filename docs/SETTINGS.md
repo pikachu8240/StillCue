@@ -190,6 +190,7 @@ The same list that the search inside Settings looks through.
 
 - **Language of this window**
 - **Language of the island and dock**: Separate from this window's.
+- **12 hour or 24 hour clock**: On the island, the dock and everywhere in the program.
 - **Start as soon as Windows starts**: And if it ever stops by itself, it comes back.
 - **Icon in the system tray**
 - **Which screen**
@@ -197,7 +198,6 @@ The same list that the search inside Settings looks through.
 - **Close StillCue**: The island and dock go away, and Windows' taskbar returns.
 - **Show**
 - **Date beside the clock**
-- **12-hour clock**
 - **Song name while playing**
 - **A progress line instead of cover and bars**
 - **When a window is maximised**
@@ -414,8 +414,9 @@ The same list that the search inside Settings looks through.
 
 </details>
 
-<details><summary><b>Device batteries</b> (4)</summary>
+<details><summary><b>Device batteries</b> (5)</summary>
 
+- **Headphone and phone battery**: Turn it off if you do not want it: it goes, and stops working.
 - **Nothing is connected**: Connect headphones or a phone by Bluetooth, or a phone by cable.
 - **In the closed island**
 - **In the taskbar**
@@ -423,15 +424,17 @@ The same list that the search inside Settings looks through.
 
 </details>
 
-<details><summary><b>Make a theme</b> (2)</summary>
+<details><summary><b>Make a theme</b> (3)</summary>
 
+- **Theme maker**: Turn it off if you do not want it: it goes, and stops working.
 - **Start one**: From the colours of the one in use.
 - **Have a code from a friend?**
 
 </details>
 
-<details><summary><b>Orders</b> (7)</summary>
+<details><summary><b>Orders</b> (8)</summary>
 
+- **One order for everything**: Turn it off if you do not want it: it goes, and stops working.
 - **Press and speak**: Press it again when you are done. Your voice stays on this PC.
 - **The listening program is not here yet**: Without it, the shortcut opens the box to type in.
 - **Volume 30 and open Chrome**
@@ -442,8 +445,9 @@ The same list that the search inside Settings looks through.
 
 </details>
 
-<details><summary><b>Rules: when this, do that</b> (6)</summary>
+<details><summary><b>Rules: when this, do that</b> (7)</summary>
 
+- **Your own rules**: Turn it off if you do not want it: it goes, and stops working.
 - **When the headphones connect, Play or pause music**
 - **When the laptop's battery falls below 20%, Brightness 30% and Power mode: Save power**
 - **When the charger is unplugged, Brightness 60%**
@@ -461,15 +465,17 @@ The same list that the search inside Settings looks through.
 
 </details>
 
-<details><summary><b>Window layouts</b> (2)</summary>
+<details><summary><b>Window layouts</b> (3)</summary>
 
+- **Window layouts**: Turn it off if you do not want it: it goes, and stops working.
 - **Keep the windows as they are now**
 - **Open the page in the island**
 
 </details>
 
-<details><summary><b>Quick look</b> (2)</summary>
+<details><summary><b>Quick look</b> (3)</summary>
 
+- **Quick look**: Turn it off if you do not want it: it goes, and stops working.
 - **Its shortcut**: Only while a folder is in front, so it does not get in the way of your programs.
 - **It shows**: Pictures, films, sound, PDF, Word, Excel, PowerPoint and text, and what is inside a ZIP or a folder.
 
@@ -509,8 +515,9 @@ The same list that the search inside Settings looks through.
 
 </details>
 
-<details><summary><b>Google account and Drive</b> (2)</summary>
+<details><summary><b>Google account and Drive</b> (3)</summary>
 
+- **Google and Drive**: Turn it off if you do not want it: it goes, and stops working.
 - **One sign-in links everything**: Drive, Tasks and Calendar link at once. You type your password on Google's own page in the browser; StillCue never sees it.
 - **Tasks, notes and reminders**: Always kept on this PC; this is an extra copy.
 
@@ -545,7 +552,7 @@ The same list that the search inside Settings looks through.
 - **Microphone**
 - **Frames per second**: 120 shows on fast screens and in slow motion; the file is bigger.
 - **Recording quality**
-- **How big is a minute?**: This is the most for this screen. A calm screen takes much less; films and games come near it.
+- **How big is a minute?**: Going by your last recording. Films and games take more than everyday work.
 - **Ask me where to save a recording**: After you stop. If you close the question, it stays in the recordings folder.
 - **Webcam in the recording**: You in a circle in the corner. On only while recording.
 - **Webcam corner**
@@ -557,8 +564,9 @@ The same list that the search inside Settings looks through.
 
 </details>
 
-<details><summary><b>Modes</b> (11)</summary>
+<details><summary><b>Modes</b> (12)</summary>
 
+- **Modes**: Turn it off if you do not want it: it goes, and stops working.
 - **Programs it opens**
 - **Sound**
 - **Brightness**
@@ -573,8 +581,9 @@ The same list that the search inside Settings looks through.
 
 </details>
 
-<details><summary><b>Prayer times</b> (9)</summary>
+<details><summary><b>Prayer times</b> (10)</summary>
 
+- **Prayer times**: Turn it off if you do not want it: it goes, and stops working.
 - **City**: Not picked yet
 - **Method**
 - **Other methods**
@@ -587,8 +596,9 @@ The same list that the search inside Settings looks through.
 
 </details>
 
-<details><summary><b>My day</b> (5)</summary>
+<details><summary><b>My day</b> (6)</summary>
 
+- **Morning page**: Turn it off if you do not want it: it goes, and stops working.
 - **Open it by itself in the morning**: Once a day, and never over a film or a game.
 - **My day starts at**
 - **See it now**
@@ -597,8 +607,9 @@ The same list that the search inside Settings looks through.
 
 </details>
 
-<details><summary><b>Text shortcuts</b> (8)</summary>
+<details><summary><b>Text shortcuts</b> (9)</summary>
 
+- **Text shortcuts**: Turn it off if you do not want it: it goes, and stops working.
 - **1. Make a shortcut below**: A short word with no space, such as adr1, and the long text beside it.
 - **2. Type it in any program**: WhatsApp, mail, Word, the browser. StillCue's window can stay closed.
 - **3. It turns by itself**: adr1 is wiped and your whole address is written in its place.
@@ -610,8 +621,10 @@ The same list that the search inside Settings looks through.
 
 </details>
 
-<details><summary><b>Translation and voice</b> (6)</summary>
+<details><summary><b>Translation and voice</b> (8)</summary>
 
+- **Translate anything**: Turn it off if you do not want it: it goes, and stops working.
+- **Voice typing**: Turn it off if you do not want it: it goes, and stops working.
 - **Translate from the screen**: Press it and drag over the words, also inside a picture or film.
 - **Translate with the AI you linked**: Much better. Needs an API key from the AI page.
 - **Start, and write**: Press and speak; press again and it is typed where you were.
@@ -621,8 +634,10 @@ The same list that the search inside Settings looks through.
 
 </details>
 
-<details><summary><b>Meetings and captions</b> (4)</summary>
+<details><summary><b>Meetings and captions</b> (6)</summary>
 
+- **Meetings**: Turn it off if you do not want it: it goes, and stops working.
+- **Captions**: Turn it off if you do not want it: it goes, and stops working.
 - **The listening program**: Not downloaded yet
 - **Sum it up by itself afterwards**: Needs an API key from the AI page. Without one, copy the words and paste them in any AI.
 - **Keep the sound afterwards**: Off: the sound is deleted once it is written. An hour is about 11 MB.
@@ -630,8 +645,10 @@ The same list that the search inside Settings looks through.
 
 </details>
 
-<details><summary><b>Matches and prices</b> (3)</summary>
+<details><summary><b>Matches and prices</b> (5)</summary>
 
+- **Matches**: Turn it off if you do not want it: it goes, and stops working.
+- **Dollar and gold**: Turn it off if you do not want it: it goes, and stops working.
 - **Not picked yet**: Such as Al Ahly, Zamalek or Liverpool
 - **Prices in**
 - **Where the rates come from**: Renewed once a day.
@@ -651,8 +668,9 @@ The same list that the search inside Settings looks through.
 
 </details>
 
-<details><summary><b>Move to a new PC</b> (2)</summary>
+<details><summary><b>Move to a new PC</b> (3)</summary>
 
+- **Move to a new PC**: Turn it off if you do not want it: it goes, and stops working.
 - **Everything of yours in one file**: Settings, modes, shortcuts, tasks, notes, reminders, written meetings, and the list of your programs.
 - **Bring it back**: Install StillCue, then choose the file here or on its first window.
 
@@ -674,7 +692,7 @@ The same list that the search inside Settings looks through.
 - **Translation**: The words you translate, to the AI you linked or to MyMemory
 - **Matches and prices**: Your team, to TheSportsDB. Prices from ExchangeRate-API and gold-api.com; nothing is sent
 - **Updates**: Asking GitHub for the newest version, once a day
-- **StillCue 1.3.4**: Made by Ahmed Hallawa. © 2026, all rights reserved.
+- **StillCue 1.3.6**: Made by Ahmed Hallawa. © 2026, all rights reserved.
 - **Terms**: For personal use. No warranty; not to be sold or published under another name.
 - **Licences and components**: The open components the program is built on: what each one does, and its licence.
 
@@ -682,7 +700,7 @@ The same list that the search inside Settings looks through.
 
 <details><summary><b>Updates</b> (3)</summary>
 
-- **StillCue 1.3.4**: Press to see if a newer version is out.
+- **StillCue 1.3.6**: Press to see if a newer version is out.
 - **Look by itself every day**: It only asks GitHub for the newest number, and sends nothing about you.
 - **All versions**
 

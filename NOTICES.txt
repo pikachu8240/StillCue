@@ -1,4 +1,5 @@
 StillCue is made by Ahmed Hallawa (https://www.linkedin.com/in/ahmedhallawa82). Copyright 2026, all rights reserved. It contains the components below, each under its own licence.
+The full texts of the GPL, the LGPL and the Apache licence are in the folder "licences" next to this file.
 
 Qt for Python (PySide6, shiboken6) and Qt 6       LGPL-3.0         https://www.qt.io/licensing/open-source-lgpl-obligations
     Qt is used unchanged, as separate files in the _internal\PySide6 folder. You may replace them with your own build of Qt.
@@ -22,7 +23,9 @@ pypdf                                             BSD-3-Clause     https://githu
 pypdfium2, PDFium                                 Apache-2.0 / BSD-3-Clause    https://github.com/pypdfium2-team/pypdfium2
 segno                                             BSD-3-Clause     https://github.com/heuer/segno
 Lucide icons                                      ISC              LUCIDE-LICENSE.txt in this folder
+The pictures and moving scenes under "Our own" are drawn by the program itself and are StillCue's own.
 IBM Plex Sans Arabic                              OFL-1.1          fonts\OFL.txt in this folder
+Sacramento and Aref Ruqaa fonts (the greeting)    OFL-1.1          fonts\OFL.txt in this folder
 
 Downloaded only when you ask for voice typing, and then kept on this PC:
 whisper.cpp                                       MIT              https://github.com/ggml-org/whisper.cpp

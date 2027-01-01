@@ -11,7 +11,7 @@ for your user.
 | Looking for your city | Open-Meteo, OpenStreetMap | The name you type |
 | Song covers and times | Apple music search | Song and singer, when the player gives no cover |
 | Song words | LRCLIB | Song and singer |
-| Wallpapers | Bing, Wallhaven | The section you open, or the words you look for |
+| Wallpapers | Bing, Wallhaven | The section you open, or the words you look for. The program's own wallpapers need no internet |
 | Assistant, translation with AI | The AI you linked | What you write or translate |
 | Translation without AI | MyMemory | The words you translate |
 | Matches | TheSportsDB | Your team |

@@ -30,14 +30,21 @@ StillCue puts a small living island at the top of your Windows screen, and a doc
 | **Light** | About 40 MB of memory at rest |
 | **Private** | No account, no tracking. Speech is written down on your own PC |
 
-## New in 1.3.4
+## New in 1.3.6
+- **Many more wallpapers:** 38 moving scenes (space, nature, shapes, heritage and heroes of our own) and over 100 still pictures, all drawn on your PC, so they work without the internet. What you opened from the internet is kept, and shows again when you are offline.
+- **No more waiting:** downloads have a line of their own, so a slow connection no longer holds up pictures or the rest of the program. Sleep from the island no longer freezes it.
+- **Yours to set:** 12 or 24 hour clock everywhere, a switch at the top of every feature's page, and the size of a minute of recording going by your own last one.
+
+<p align="center"><img src="docs/img/new/walls.webp" width="88%" alt="StillCue wallpapers"></p>
+
+## Before that
 ### A greeting
 "hello" when the PC starts and "welcome back" when you return, written by hand across the island, in your own words.
 
 <p align="center"><img src="docs/img/new/1-en.webp" width="86%" alt="A greeting"></p>
 
 ### Moving wallpapers
-Black hole, galaxy, northern lights, waves, rain, original heroes and more, drawn on your PC. Or your own video or GIF. Wallpapers, Moving.
+Black hole, galaxy, northern lights, waves, rain, lanterns, the Nile, original heroes and more, drawn on your PC. Or your own video or GIF. Wallpapers, Moving.
 
 <p align="center"><img src="docs/img/new/2-en.webp" width="86%" alt="Moving wallpapers"></p>
 
@@ -94,7 +101,7 @@ A small strip at the top of the screen. It shows one thing, the one that matters
 
 - Hides by itself in games and films, and becomes a thin line when a window is maximised.
 - Hangs from the edge or floats, on the main screen or wherever the pointer is.
-- Can wear a design of its own: 32 come with it, or any picture. Its darkness is yours to set.
+- Can wear a design of its own: over eighty come with it, or any picture. Its darkness is yours to set.
 
 <a href="docs/FEATURES.md#f2">More about it</a>
 
@@ -953,6 +960,22 @@ Windows Settings, Apps, StillCue, Uninstall.
 No, only Windows 10 and 11. Your phone can send and receive files through its browser, with no app.
 
 </details>
+
+
+<a id="safety"></a>
+## Safety
+- No account, no tracking, no ads, and no server of ours. What you save stays on your PC, and keys are encrypted by Windows for your user.
+- No administrator rights, no service and no driver: it runs as an ordinary program of yours.
+- It asks before it reads anything private. Camera and microphone are on only while you use them. Text shortcuts watch the keys only to notice your short words, and save none.
+- Updates come only from this repository's releases, and the file is checked against its SHA-256 before it is installed.
+- The phone link works inside your own network behind a secret address. It is not encrypted, so use it on a Wi-Fi that you trust.
+- The installer is not signed yet, so Windows shows a blue warning the first time.
+
+## The legal side
+- Open-source parts keep their own licences; their list and the full GPL, LGPL and Apache texts come with the program.
+- The built-in pictures, moving scenes and heroes are StillCue's own. Pictures of the online sections come from Bing and Wallhaven and belong to their owners: they are for your own desktop.
+- Marvel, DC, Anghami, Spotify, Claude, Gemini, Google and Windows are names of their owners. StillCue is not made or approved by them.
+- If you record a screen or a meeting, tell the people in it first.
 
 Something wrong, or an idea? [Write it here](https://github.com/pikachu8240/StillCue/issues/new/choose), in Arabic or English. A weakness that others could misuse goes to [Security](SECURITY.md).
 
