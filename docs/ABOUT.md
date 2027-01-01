@@ -14,8 +14,8 @@ It is for people who jump between many small programs all day: a clipboard manag
 | Languages | Arabic and English, chosen separately for the island and the settings |
 | Shortcuts | 9, all of which can be changed |
 | Installer | 81 MB, and 264 MB once installed |
-| Memory | about 40 MB at rest, about 150 MB while open |
-| Processor | about 0.3 % at rest |
+| Memory | about 50 MB at rest, about 150 MB while open, and about 170 MB more while a moving wallpaper plays |
+| Processor | under 1 % at rest, a moving wallpaper included |
 | Opening | 0.24 s |
 
 The last three were measured on one laptop with Windows 11. Yours will differ.

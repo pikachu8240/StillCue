@@ -10,6 +10,7 @@ for your user.
 | Weather | Open-Meteo | The place of the city you picked |
 | Looking for your city | Open-Meteo, OpenStreetMap | The name you type |
 | Song covers and times | Apple music search | Song and singer, when the player gives no cover |
+| Covers of Anghami songs | Anghami | The picture's number, from the log Anghami keeps on your PC |
 | Song words | LRCLIB | Song and singer |
 | Wallpapers | Bing, Wallhaven | The section you open, or the words you look for. The program's own wallpapers need no internet |
 | Assistant, translation with AI | The AI you linked | What you write or translate |
@@ -31,4 +32,4 @@ The file for a new PC is not encrypted and holds your notes, tasks and settings:
 sign-in and the clipboard are left out.
 
 The phone link talks only inside your own network, and is not
-encrypted: use it on a Wi-Fi that you trust. Each of these can be turned off in Settings.
+encrypted: use it on a Wi-Fi that you trust. Each of these can be turned off in Settings. The phone's page receives only what you pick and send: it cannot read photos, contacts or anything else on the phone.
