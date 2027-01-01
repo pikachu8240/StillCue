@@ -3,9 +3,11 @@
 [Home](../README.md) · [Install](INSTALL.md) · **Features** · [Videos](VIDEOS.md) · [Themes](THEMES.md) · [Settings](SETTINGS.md) · [Reference](REFERENCE.md) · [About](ABOUT.md) · [Privacy](PRIVACY.md) · [العربية](FEATURES.ar.md)
 
 # Everything StillCue does
-61 features, one at a time: what it does, how to use it, whether it needs the internet, and what each picture shows. The content of the pictures is made up.
+64 features, one at a time: what it does, how to use it, whether it needs the internet, and what each picture shows. The content of the pictures is made up.
 
-## New in 1.3.6
+## New in 1.3.9
+- **Quicker, and fitted to your PC:** the island swells as the pointer touches it and opens sooner, and on a first start it picks settings for your memory, processor and screen.
+- **Three new tools:** battery health, tidying Downloads with one press to undo, and a long screenshot of a page that scrolls.
 - **Features page:** every feature as a card, with its switch, where to find it, and one press to use it. The closed island shows the time only, with the countdown and Claude's limits inside, and animated wallpapers move under the pointer.
 - **Many more wallpapers:** 43 moving scenes (space, nature, shapes, heritage and heroes of our own) and over 100 still pictures, all drawn on your PC, so they work without the internet. What you opened from the internet is kept, and shows again when you are offline.
 - **No more waiting:** downloads have a line of their own, so a slow connection no longer holds up pictures or the rest of the program. Sleep from the island no longer freezes it.
@@ -109,7 +111,10 @@ To do, doing, done: drag a task across. To-do, Board.
 [52. Quick look](#f52) ·
 [53. Make your own theme](#f53) ·
 [54. A switch for everything](#f54) ·
-[55. Data usage](#f55)
+[55. Data usage](#f55) ·
+[56. Battery health](#f56) ·
+[57. Tidy Downloads](#f57) ·
+[58. Long screenshot](#f58)
 
 ---
 
@@ -1752,7 +1757,7 @@ A theme is five colours and a name. StillCue measures the contrast between the w
 
 <a id="f54"></a>
 ### 54. A switch for everything
-**30 extras on one page. What you turn off leaves the island and Settings and stops working, until you want it back.**
+**33 extras on one page. What you turn off leaves the island and Settings and stops working, until you want it back.**
 
 <p><img src="img/en/settings-extras.webp" alt="A switch for everything" width="86%"><br><sub>The switches, each with what it does and where to find it.</sub></p>
 
@@ -1805,6 +1810,92 @@ A switch does more than hide a feature: it stops its work, takes its tab off the
 <details><summary>How it works</summary>
 
 Windows counts what passes through each network and keeps it for 60 days. StillCue reads that record when the page opens, and once every six hours so that days older than 60 stay, in a file on your PC. Nothing is sent anywhere.
+
+</details>
+
+<p><sub><a href="#top">Back to the list</a></sub></p>
+
+<a id="f56"></a>
+### 56. Battery health
+**See how much your battery still holds of what it held when it was new.**
+
+<p><img src="img/en/care-battery.webp" alt="Battery health" width="86%"></p>
+
+**What it does**
+
+- The health as a percent, with the charge cycles when the battery reports them.
+- A word on the island once a month when it falls under 60%.
+
+**How to use it**
+
+1. Open the PC part of the island, then PC care.
+2. Choose Battery.
+
+**Internet:** not needed.
+
+> Good to know: A PC without a battery shows nothing here.
+
+<details><summary>How it works</summary>
+
+Windows itself writes a battery report. StillCue asks for it when the page opens, reads the capacity when new and the capacity now, and deletes the report.
+
+</details>
+
+<p><sub><a href="#top">Back to the list</a></sub></p>
+
+<a id="f57"></a>
+### 57. Tidy Downloads
+**Loose files in Downloads go into folders by kind, and one press puts them back.**
+
+<p><img src="img/en/care-tidy.webp" alt="Tidy Downloads" width="86%"></p>
+
+**What it does**
+
+- Pictures, videos, sound, documents, archives and installers.
+- You see what will move before you press.
+
+**How to use it**
+
+1. Open PC care and choose Downloads.
+2. Look at what will move and press Tidy now.
+3. Press Put back to undo it.
+
+**Internet:** not needed.
+
+> Good to know: Nothing is deleted or written over. New and half-downloaded files stay.
+
+<details><summary>How it works</summary>
+
+Only files directly in Downloads with a known kind are moved, into folders inside Downloads. What moved is written down on your PC, so it can be put back.
+
+</details>
+
+<p><sub><a href="#top">Back to the list</a></sub></p>
+
+<a id="f58"></a>
+### 58. Long screenshot
+**A page longer than the screen in one picture.**
+
+<p><img src="img/en/tools.webp" alt="Long screenshot" width="86%"></p>
+
+**What it does**
+
+- Drag over the part that scrolls; it scrolls by itself and joins the pictures.
+- A bar that stays on top of a site appears once. `Esc` stops early.
+
+**How to use it**
+
+1. Open Capture and convert, and press Long shot.
+2. Drag over the part of the page that scrolls, and leave the mouse.
+3. The picture is saved and copied like any screenshot.
+
+**Internet:** not needed.
+
+> Good to know: It needs a page that moves with the mouse wheel. Moving pictures or films in the page can end it early.
+
+<details><summary>How it works</summary>
+
+StillCue turns the mouse wheel a little, takes a picture, and finds the rows the two pictures share, so only the new rows are added.
 
 </details>
 

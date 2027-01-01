@@ -24,13 +24,15 @@ StillCue puts a small living island at the top of your Windows screen, and a doc
 
 | | |
 |---|---|
-| **61 features** | Each with its own switch: turn on what you need |
+| **64 features** | Each with its own switch: turn on what you need |
 | **90 themes** | Or your own colours. Words stay readable on every one |
 | **2 languages** | Arabic and English, chosen separately for the island and the settings |
 | **Light** | About 40 MB of memory at rest |
 | **Private** | No account, no tracking. Speech is written down on your own PC |
 
-## New in 1.3.6
+## New in 1.3.9
+- **Quicker, and fitted to your PC:** the island swells as the pointer touches it and opens sooner, and on a first start it picks settings for your memory, processor and screen.
+- **Three new tools:** battery health, tidying Downloads with one press to undo, and a long screenshot of a page that scrolls.
 - **Features page:** every feature as a card, with its switch, where to find it, and one press to use it. The closed island shows the time only, with the countdown and Claude's limits inside, and animated wallpapers move under the pointer.
 - **Many more wallpapers:** 43 moving scenes (space, nature, shapes, heritage and heroes of our own) and over 100 still pictures, all drawn on your PC, so they work without the internet. What you opened from the internet is kept, and shows again when you are offline.
 - **No more waiting:** downloads have a line of their own, so a slow connection no longer holds up pictures or the rest of the program. Sleep from the island no longer freezes it.
@@ -78,11 +80,11 @@ Eleven subjects. Each one has a short film, and every feature its own picture an
 | **[The island](#island)** | The closed island, Popups, Notifications, Headphone and phone battery, Copy a sign-in code |
 | **[Music](#music)** | Music |
 | **[Search and orders](#search)** | Search, One order for many things, Search everything, AI, My apps, Quick look |
-| **[Screen, recording and files](#screen)** | Capture and record, Convert and trim files, Draw on pictures, File shelf, Mirror, Teleprompter |
+| **[Screen, recording and files](#screen)** | Capture and record, Convert and trim files, Draw on pictures, Long screenshot, File shelf, Mirror, Teleprompter |
 | **[Wallpapers and themes](#look)** | Wallpapers, Make your own theme |
 | **[Your day](#day)** | My day, Calendar and reminders, To-do, Notes, Prayer times, Widgets, Matches, Currencies and gold, Google sign-in |
 | **[Words and voice](#words)** | Translate anything, Meetings, Captions, Voice typing, Text shortcuts |
-| **[Your PC](#pc)** | Quick controls, Clipboard, Window layouts, Data usage, Rules: when this, do that, Modes, Modes by themselves, Task manager, Screen time, PC guard, Clean-up, Power |
+| **[Your PC](#pc)** | Quick controls, Clipboard, Window layouts, Data usage, Rules: when this, do that, Modes, Modes by themselves, Task manager, Screen time, PC guard, Clean-up, Battery health, Tidy Downloads, Power |
 | **[The dock and the desktop](#dock)** | The dock, Desktop cards |
 | **[Your phone](#phone)** | Phone link, Your tasks on the phone |
 | **[Yours to change](#yours)** | A switch for everything, Search in Settings, First start, Updates from inside, Move to a new PC |
@@ -315,6 +317,17 @@ Opens after any screenshot.
 </tr></table>
 
 **Also here.** Press a name to see it:
+
+<details><summary><b>Long screenshot</b>: A page longer than the screen in one picture.</summary>
+
+<p><a href="docs/img/en/tools.webp"><img src="docs/img/en/tools.webp" alt="Long screenshot" width="80%"></a></p>
+
+- Drag over the part that scrolls; it scrolls by itself and joins the pictures.
+- A bar that stays on top of a site appears once. `Esc` stops early.
+
+<a href="docs/FEATURES.md#f58">More about it</a>
+
+</details>
 
 <details><summary><b>File shelf</b>: A place to leave files while you move between programs.</summary>
 
@@ -738,6 +751,28 @@ When my headphones connect, play music. When the battery is below 20, lower the 
 
 </details>
 
+<details><summary><b>Battery health</b>: See how much your battery still holds of what it held when it was new.</summary>
+
+<p><a href="docs/img/en/care-battery.webp"><img src="docs/img/en/care-battery.webp" alt="Battery health" width="80%"></a></p>
+
+- The health as a percent, with the charge cycles when the battery reports them.
+- A word on the island once a month when it falls under 60%.
+
+<a href="docs/FEATURES.md#f56">More about it</a>
+
+</details>
+
+<details><summary><b>Tidy Downloads</b>: Loose files in Downloads go into folders by kind, and one press puts them back.</summary>
+
+<p><a href="docs/img/en/care-tidy.webp"><img src="docs/img/en/care-tidy.webp" alt="Tidy Downloads" width="80%"></a></p>
+
+- Pictures, videos, sound, documents, archives and installers.
+- You see what will move before you press.
+
+<a href="docs/FEATURES.md#f57">More about it</a>
+
+</details>
+
 <details><summary><b>Power</b>: Lock, sleep, screen off, restart, shut down and sign out.</summary>
 
 <p><a href="docs/img/en/power.webp"><img src="docs/img/en/power.webp" alt="Power" width="80%"></a></p>
@@ -831,7 +866,7 @@ Nothing here is forced on you. Each feature has a switch, and the pages are in t
 ### A switch for everything
 <p align="center"><a href="docs/img/en/settings-extras.webp"><img src="docs/img/en/settings-extras.webp" alt="A switch for everything" width="88%"></a></p>
 
-> 30 extras on one page. What you turn off leaves the island and Settings and stops working, until you want it back.
+> 33 extras on one page. What you turn off leaves the island and Settings and stops working, until you want it back.
 
 - Show all of them, the new ones, those that are on, or those that are off.
 - What you turn on shows itself at once, and the tab Your features holds everything that is on, ready to press.

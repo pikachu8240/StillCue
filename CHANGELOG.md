@@ -3,6 +3,14 @@
 A new number in `stillcue/__init__.py` makes a new release on its own, with the tag `stillcue-NUMBER`.
 The numbers began again at 1.2.1 after 1.4; the older tags (`v1.0` to `v1.4`) are the first count.
 
+## 1.3.9 - 2027-01-02
+
+- **Battery health**: how much the battery still holds of what it held new, with charge cycles, and a word once a month when it is worn. In PC care.
+- **Tidy Downloads**: loose files go into folders by kind, and one press puts them back. Nothing is deleted or written over. In PC care.
+- **Quicker and livelier**: the closed island swells as the pointer touches it, and opens sooner.
+- **Fits the PC it is on**: on a first start it looks at the memory, processor, battery and screen, and picks light settings for a modest PC or a bigger island for a wide screen. Settings > Behaviour > Fit again.
+- **Long screenshot**: a page longer than the screen in one picture; it scrolls by itself and Esc stops it. In the Capture tab.
+
 ## 1.3.8 - 2027-01-02
 
 - **A moving wallpaper never stops**: it keeps moving while programs are open and on battery, and rests only while the screen is locked. Settings > Wallpaper can make it rest again to save battery.
