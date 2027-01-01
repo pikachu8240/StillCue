@@ -3,6 +3,11 @@
 A new number in `stillcue/__init__.py` makes a new release on its own, with the tag `stillcue-NUMBER`.
 The numbers began again at 1.2.1 after 1.4; the older tags (`v1.0` to `v1.4`) are the first count.
 
+## 1.3.8 - 2027-01-02
+
+- **A moving wallpaper never stops**: it keeps moving while programs are open and on battery, and rests only while the screen is locked. Settings > Wallpaper can make it rest again to save battery.
+- **Less space**: the installer an update downloaded is removed once it has run, and small wallpaper pictures are limited in number.
+
 ## 1.3.7 - 2027-01-01
 - **Features page, new**: every feature as a card, on or off, by what it is for, with its switch, where it is found, and one press to use it. It now comes before Quick controls.
 - **Claude's limits** at the top of the opened island: the 5-hour limit, and the weekly one once the usage page has been read.

@@ -284,7 +284,7 @@ The same list that the search inside Settings looks through.
 
 - **Film**: None. Any MP4 will do; it plays without sound.
 - **Pause while a window covers the screen**
-- **Pause on battery**
+- **Pause on battery**: Both off: the wallpaper always moves. Turn them on to save battery.
 
 </details>
 
@@ -693,7 +693,7 @@ The same list that the search inside Settings looks through.
 - **Translation**: The words you translate, to the AI you linked or to MyMemory
 - **Matches and prices**: Your team, to TheSportsDB. Prices from ExchangeRate-API and gold-api.com; nothing is sent
 - **Updates**: Asking GitHub for the newest version, once a day
-- **StillCue 1.3.7**: Made by Ahmed Hallawa. © 2026, all rights reserved.
+- **StillCue 1.3.8**: Made by Ahmed Hallawa. © 2026, all rights reserved.
 - **Terms**: For personal use. No warranty; not to be sold or published under another name.
 - **Licences and components**: The open components the program is built on: what each one does, and its licence.
 
@@ -701,7 +701,7 @@ The same list that the search inside Settings looks through.
 
 <details><summary><b>Updates</b> (3)</summary>
 
-- **StillCue 1.3.7**: Press to see if a newer version is out.
+- **StillCue 1.3.8**: Press to see if a newer version is out.
 - **Look by itself every day**: It only asks GitHub for the newest number, and sends nothing about you.
 - **All versions**
 
