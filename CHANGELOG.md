@@ -3,6 +3,24 @@
 A new number in `stillcue/__init__.py` makes a new release on its own, with the tag `stillcue-NUMBER`.
 The numbers began again at 1.2.1 after 1.4; the older tags (`v1.0` to `v1.4`) are the first count.
 
+## 1.3.7 - 2027-01-01
+- **Features page, new**: every feature as a card, on or off, by what it is for, with its switch, where it is found, and one press to use it. It now comes before Quick controls.
+- **Claude's limits** at the top of the opened island: the 5-hour limit, and the weekly one once the usage page has been read.
+- **Animated wallpapers**: 5 new scenes (43 in all), among them cars and football, richer pyramids, and they move under the pointer. The section is now called Animated.
+- **Football** shows real players and grounds, Messi and Ronaldo included, and no more video game pictures. **Cars** has 7 more kinds.
+- **Where everything is**: each feature says its place (part and page), and says so when it still needs a download or a sign-in.
+- **Downloads carry on** from where they stopped when the connection drops or the program is closed.
+- **Google page**: says it is optional, and the step-by-step guide can be closed again.
+- **The closed island shows the time only**; the next prayer's countdown and Claude's limits are at the top once it is opened. Settings can bring them back.
+- **Calendar**: the name of a holiday now shows on its day, and on hovering it.
+- **Arabic with an English name** (like Google and Drive) now reads in the right order.
+- **Songs**: with Anghami the cover is the one Anghami itself shows; otherwise it is looked for in more places; a song with no picture anywhere gets one of its own; the words say they are being looked for; no more asking again and again when the net is off.
+- **Back to the default settings** is on the first page of Settings too.
+- **Updates from inside**: it looks every six hours, shows what is new point by point (in Arabic too) and the size, downloads and installs in one press, and says what came once it is back.
+- **The QR code** sits in the middle of its page.
+- **Fewer freezes**: wallpapers are put up a screenful at a time, and switching dark mode no longer waits for other programs.
+- **12-hour clock** is a small switch again, under "While closed".
+
 ## 1.3.6 - 2027-01-01
 - **Many more wallpapers**: 24 new moving scenes (38 in all: space, nature, shapes, heritage and heroes of our own) and 32 new calm designs. "Our own" now holds over a hundred pictures that need no internet.
 - **Wallpapers without the internet**: what was opened from the internet is kept and shown again offline; a section of which nothing was kept shows the program's own pictures, and says so.

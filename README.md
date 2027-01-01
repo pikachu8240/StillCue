@@ -31,7 +31,8 @@ StillCue puts a small living island at the top of your Windows screen, and a doc
 | **Private** | No account, no tracking. Speech is written down on your own PC |
 
 ## New in 1.3.6
-- **Many more wallpapers:** 38 moving scenes (space, nature, shapes, heritage and heroes of our own) and over 100 still pictures, all drawn on your PC, so they work without the internet. What you opened from the internet is kept, and shows again when you are offline.
+- **Features page:** every feature as a card, with its switch, where to find it, and one press to use it. The closed island shows the time only, with the countdown and Claude's limits inside, and animated wallpapers move under the pointer.
+- **Many more wallpapers:** 43 moving scenes (space, nature, shapes, heritage and heroes of our own) and over 100 still pictures, all drawn on your PC, so they work without the internet. What you opened from the internet is kept, and shows again when you are offline.
 - **No more waiting:** downloads have a line of their own, so a slow connection no longer holds up pictures or the rest of the program. Sleep from the island no longer freezes it.
 - **Yours to set:** 12 or 24 hour clock everywhere, a switch at the top of every feature's page, and the size of a minute of recording going by your own last one.
 

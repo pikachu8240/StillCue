@@ -186,18 +186,19 @@ Your version, and looking for a newer one.
 ## Every line in Settings
 The same list that the search inside Settings looks through.
 
-<details><summary><b>General and language</b> (17)</summary>
+<details><summary><b>General and language</b> (18)</summary>
 
 - **Language of this window**
 - **Language of the island and dock**: Separate from this window's.
-- **12 hour or 24 hour clock**: On the island, the dock and everywhere in the program.
 - **Start as soon as Windows starts**: And if it ever stops by itself, it comes back.
 - **Icon in the system tray**
 - **Which screen**
 - **Ask before closing StillCue**: So it never closes by mistake.
 - **Close StillCue**: The island and dock go away, and Windows' taskbar returns.
+- **Back to the default settings**: Every setting as it was when StillCue was installed. Tasks and notes stay.
 - **Show**
 - **Date beside the clock**
+- **12-hour clock**
 - **Song name while playing**
 - **A progress line instead of cover and bars**
 - **When a window is maximised**
@@ -380,8 +381,8 @@ The same list that the search inside Settings looks through.
 - **My apps**
 - **AI**
 - **Notifications**
-- **Quick controls**
 - **Your features**
+- **Quick controls**
 - **Today**
 - **Calendar**
 - **To-do**
@@ -684,7 +685,7 @@ The same list that the search inside Settings looks through.
 - **Clear clipboard and screen time**
 - **Reset all settings**: Tasks and notes stay
 - **Lyrics**: Song and artist, to LRCLIB
-- **Song covers**: Song and artist, to Apple's music search, when the player gives no cover
+- **Song covers**: Song and artist, to Apple's music search when the player gives no cover, and the picture's number to Anghami
 - **Weather**: The place of your city, to Open-Meteo; its name while you look for it, there and to OpenStreetMap
 - **Wallpapers**: The section or the words you look for, to Bing and Wallhaven. Arabic words are translated by MyMemory
 - **Quick question**: Your question, to the service you chose
@@ -692,7 +693,7 @@ The same list that the search inside Settings looks through.
 - **Translation**: The words you translate, to the AI you linked or to MyMemory
 - **Matches and prices**: Your team, to TheSportsDB. Prices from ExchangeRate-API and gold-api.com; nothing is sent
 - **Updates**: Asking GitHub for the newest version, once a day
-- **StillCue 1.3.6**: Made by Ahmed Hallawa. © 2026, all rights reserved.
+- **StillCue 1.3.7**: Made by Ahmed Hallawa. © 2026, all rights reserved.
 - **Terms**: For personal use. No warranty; not to be sold or published under another name.
 - **Licences and components**: The open components the program is built on: what each one does, and its licence.
 
@@ -700,7 +701,7 @@ The same list that the search inside Settings looks through.
 
 <details><summary><b>Updates</b> (3)</summary>
 
-- **StillCue 1.3.6**: Press to see if a newer version is out.
+- **StillCue 1.3.7**: Press to see if a newer version is out.
 - **Look by itself every day**: It only asks GitHub for the newest number, and sends nothing about you.
 - **All versions**
 
