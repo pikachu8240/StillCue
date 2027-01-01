@@ -3,7 +3,7 @@
 [الرئيسية](../README.ar.md) · [التسطيب](INSTALL.ar.md) · [الميزات](FEATURES.ar.md) · [الفيديوهات](VIDEOS.ar.md) · **الثيمات** · [الإعدادات](SETTINGS.ar.md) · [المرجع](REFERENCE.ar.md) · [عن البرنامج](ABOUT.ar.md) · [الخصوصية](PRIVACY.ar.md) · [English](THEMES.md)
 
 # الثيمات
-78 ثيم جاهز، بيتغيروا بضغطة من (الإعدادات، المظهر والثيمات)، والجزيرة والبار بيتلونوا مع بعض.
+90 ثيم جاهز، بيتغيروا بضغطة من (الإعدادات، المظهر والثيمات)، والجزيرة والبار بيتلونوا مع بعض.
 
 - **ألوانك أنت:** اختار لون الخلفية والكلام واللون المميز.
 - **لون الخلفية:** ستيل كيو ياخد ألوانه من خلفية الويندوز.
@@ -68,6 +68,14 @@
 <table>
 <tr><td width="33%" align="center"><img src="img/themes/giza.webp" alt="الأهرامات"><br>الأهرامات</td><td width="33%" align="center"><img src="img/themes/redsea.webp" alt="البحر الأحمر"><br>البحر الأحمر</td><td width="33%" align="center"><img src="img/themes/khan.webp" alt="خان الخليلي"><br>خان الخليلي</td></tr>
 <tr><td width="33%" align="center"><img src="img/themes/siwa.webp" alt="سيوة"><br>سيوة</td><td width="33%" align="center"><img src="img/themes/corniche.webp" alt="كورنيش بالليل"><br>كورنيش بالليل</td><td width="33%" align="center"><img src="img/themes/papyrus.webp" alt="بردي"><br>بردي</td></tr>
+</table>
+
+## الكون والطبيعة
+<table>
+<tr><td width="33%" align="center"><img src="img/themes/blackhole.webp" alt="ثقب أسود"><br>ثقب أسود</td><td width="33%" align="center"><img src="img/themes/galaxy.webp" alt="مجرة"><br>مجرة</td><td width="33%" align="center"><img src="img/themes/comet.webp" alt="مذنب"><br>مذنب</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/mars.webp" alt="المريخ"><br>المريخ</td><td width="33%" align="center"><img src="img/themes/moon.webp" alt="القمر"><br>القمر</td><td width="33%" align="center"><img src="img/themes/north.webp" alt="الشفق القطبي"><br>الشفق القطبي</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/waves.webp" alt="موج"><br>موج</td><td width="33%" align="center"><img src="img/themes/rainy.webp" alt="مطر"><br>مطر</td><td width="33%" align="center"><img src="img/themes/snowfall.webp" alt="تلج بالليل"><br>تلج بالليل</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/fireflies.webp" alt="يراعات"><br>يراعات</td><td width="33%" align="center"><img src="img/themes/cherry.webp" alt="ساكورا"><br>ساكورا</td><td width="33%" align="center"><img src="img/themes/autumn.webp" alt="خريف"><br>خريف</td></tr>
 </table>
 
 ## اعمل الثيم بتاعك

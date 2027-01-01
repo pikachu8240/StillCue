@@ -1,10 +1,15 @@
 <p align="center"><b>English</b> · <a href="README.ar.md">العربية</a></p>
 
+<p align="center"><img src="docs/img/logo.png" width="120" alt="StillCue"></p>
+
+<h1 align="center">StillCue</h1>
+<p align="center"><b>A living island and dock for Windows</b><br>Music, limits of your AI, tasks, your phone and more, in one place at the top of the screen.</p>
+
+<p align="center"><a href="https://github.com/pikachu8240/StillCue/releases/latest/download/StillCue_Setup.exe"><img src="docs/img/btn-win-en.png" width="260" alt="Download for Windows"></a> <a href="docs/INSTALL.md"><img src="docs/img/btn-guide-en.png" width="260" alt="Install guide with pictures"></a> <a href="docs/FEATURES.md"><img src="docs/img/btn-features-en.png" width="260" alt="All features"></a></p>
+
+<p align="center"><a href="https://github.com/pikachu8240/StillCue/releases/latest"><img src="https://img.shields.io/github/v/release/pikachu8240/StillCue?display_name=release&label=version&color=4fa9ad" alt="version"></a> <a href="https://github.com/pikachu8240/StillCue/releases"><img src="https://img.shields.io/github/downloads/pikachu8240/StillCue/total?color=4fa9ad" alt="downloads"></a> <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-3d5566" alt="Windows 10 and 11"> <img src="https://img.shields.io/badge/languages-English%20%7C%20%D8%B9%D8%B1%D8%A8%D9%8A-7bb8a8" alt="English and Arabic"> <img src="https://img.shields.io/badge/price-free-d98f4e" alt="free"></p>
+
 <p align="center"><img src="docs/img/header-en.webp" alt="StillCue: a living island and dock for Windows"></p>
-
-<p align="center"><a href="https://github.com/pikachu8240/StillCue/releases/latest"><img src="https://img.shields.io/github/v/release/pikachu8240/StillCue?display_name=release&label=version&color=4fa9ad" alt="version"></a> <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-3d5566" alt="Windows 10 and 11"> <img src="https://img.shields.io/badge/languages-English%20%7C%20%D8%B9%D8%B1%D8%A8%D9%8A-7bb8a8" alt="English and Arabic"> <img src="https://img.shields.io/badge/price-free-d98f4e" alt="free"></p>
-
-<p align="center"><a href="https://github.com/pikachu8240/StillCue/releases/latest/download/StillCue_Setup.exe"><img src="docs/img/get-en.png" height="52" alt="Download for Windows"></a></p>
 
 <p align="center"><a href="docs/INSTALL.md">How to install</a> · <a href="docs/FEATURES.md">All features</a> · <a href="docs/VIDEOS.md">Videos</a> · <a href="docs/THEMES.md">Themes</a> · <a href="docs/SETTINGS.md">Settings</a> · <a href="docs/PRIVACY.md">Privacy</a> · <a href="CHANGELOG.md">What is new</a></p>
 
@@ -15,17 +20,34 @@ StillCue puts a small living island at the top of your Windows screen, and a doc
 
 | | |
 |---|---|
-| **55 features** | Each with its own switch: turn on what you need |
-| **78 themes** | Or your own colours. Words stay readable on every one |
+| **61 features** | Each with its own switch: turn on what you need |
+| **90 themes** | Or your own colours. Words stay readable on every one |
 | **2 languages** | Arabic and English, chosen separately for the island and the settings |
-| **Light** | About 30 MB of memory at rest |
+| **Light** | About 40 MB of memory at rest |
 | **Private** | No account, no tracking. Speech is written down on your own PC |
 
-## New in 1.3.2
-- **The closed island follows the song's words**: wider for a long line, narrower for a short one.
-- **Holidays and seasons in the calendar**: a gold dot under Ramadan, the two Eids, Egypt's holidays and more. Press the day for its name.
-- **Data usage for a year and for all time**, on each network.
-- **A smaller opened island**, a deep black theme, round hints and menus, modest wallpapers, and text shortcuts that explain themselves.
+## New in 1.3.4
+### A greeting
+"hello" when the PC starts and "welcome back" when you return, written by hand across the island, in your own words.
+
+<p align="center"><img src="docs/img/new/1-en.webp" width="86%" alt="A greeting"></p>
+
+### Moving wallpapers
+Black hole, galaxy, northern lights, waves, rain, original heroes and more, drawn on your PC. Or your own video or GIF. Wallpapers, Moving.
+
+<p align="center"><img src="docs/img/new/2-en.webp" width="86%" alt="Moving wallpapers"></p>
+
+### Your AI limits
+How much of the 5-hour and weekly limits of Claude and Gemini is used, read from the programs installed on your PC. No sign-in and no keys.
+
+<p align="center"><img src="docs/img/new/3-en.webp" width="86%" alt="Your AI limits"></p>
+
+### A board for tasks
+To do, doing, done: drag a task across. To-do, Board.
+
+<p align="center"><img src="docs/img/new/4-en.webp" width="86%" alt="A board for tasks"></p>
+
+**Also new:** split the screen by dragging a window to the top, a count of your cups of water, twelve themes of space and nature, and files dragged onto the island go to a linked phone.
 
 [Every change, version by version](CHANGELOG.md).
 
@@ -347,7 +369,7 @@ Change the desktop, the island and the dock together, or each one alone.
 
 <a href="docs/FEATURES.md#f53">More about it</a>
 
-### 78 ready themes
+### 90 ready themes
 Twelve of them are here. The rest are on [their own page](docs/THEMES.md).
 
 <p align="center"><a href="docs/THEMES.md"><img src="docs/img/themes.webp" width="88%" alt="Twelve of the themes"></a></p>
@@ -906,7 +928,7 @@ No. A new install starts with the basics. Everything else waits in Settings, Ext
 
 <details><summary><b>Does it slow the PC down?</b></summary>
 
-It takes about 30 MB of memory at rest and hides itself in games and films.
+It takes about 40 MB of memory at rest and hides itself in games and films.
 
 </details>
 

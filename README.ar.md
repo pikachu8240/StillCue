@@ -2,11 +2,16 @@
 
 <p align="center"><a href="README.md">English</a> · <b>العربية</b></p>
 
+<p align="center"><img src="docs/img/logo.png" width="120" alt="StillCue"></p>
+
+<h1 align="center">ستيل كيو</h1>
+<p align="center"><b>جزيرة حية وبار لويندوز</b><br>الموسيقى، وحدود الذكاء الاصطناعي، والمهام، والموبايل وغيرها، في مكان واحد فوق الشاشة.</p>
+
+<p align="center"><a href="https://github.com/pikachu8240/StillCue/releases/latest/download/StillCue_Setup.exe"><img src="docs/img/btn-win-ar.png" width="260" alt="حمل لويندوز"></a> <a href="docs/INSTALL.ar.md"><img src="docs/img/btn-guide-ar.png" width="260" alt="دليل التسطيب بالصور"></a> <a href="docs/FEATURES.ar.md"><img src="docs/img/btn-features-ar.png" width="260" alt="كل المميزات"></a></p>
+
+<p align="center"><a href="https://github.com/pikachu8240/StillCue/releases/latest"><img src="https://img.shields.io/github/v/release/pikachu8240/StillCue?display_name=release&label=version&color=4fa9ad" alt="version"></a> <a href="https://github.com/pikachu8240/StillCue/releases"><img src="https://img.shields.io/github/downloads/pikachu8240/StillCue/total?color=4fa9ad" alt="downloads"></a> <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-3d5566" alt="Windows 10 and 11"> <img src="https://img.shields.io/badge/languages-English%20%7C%20%D8%B9%D8%B1%D8%A8%D9%8A-7bb8a8" alt="English and Arabic"> <img src="https://img.shields.io/badge/price-free-d98f4e" alt="free"></p>
+
 <p align="center"><img src="docs/img/header-ar.webp" alt="ستيل كيو: جزيرة وبار لويندوز"></p>
-
-<p align="center"><a href="https://github.com/pikachu8240/StillCue/releases/latest"><img src="https://img.shields.io/github/v/release/pikachu8240/StillCue?display_name=release&label=version&color=4fa9ad" alt="version"></a> <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-3d5566" alt="Windows 10 and 11"> <img src="https://img.shields.io/badge/languages-English%20%7C%20%D8%B9%D8%B1%D8%A8%D9%8A-7bb8a8" alt="English and Arabic"> <img src="https://img.shields.io/badge/price-free-d98f4e" alt="free"></p>
-
-<p align="center"><a href="https://github.com/pikachu8240/StillCue/releases/latest/download/StillCue_Setup.exe"><img src="docs/img/get-ar.png" height="52" alt="حمل لويندوز"></a></p>
 
 <p align="center"><a href="docs/INSTALL.ar.md">طريقة التسطيب</a> · <a href="docs/FEATURES.ar.md">كل الميزات</a> · <a href="docs/VIDEOS.ar.md">الفيديوهات</a> · <a href="docs/THEMES.ar.md">الثيمات</a> · <a href="docs/SETTINGS.ar.md">الإعدادات</a> · <a href="docs/PRIVACY.ar.md">الخصوصية</a> · <a href="CHANGELOG.md">الجديد</a></p>
 
@@ -17,17 +22,34 @@
 
 | | |
 |---|---|
-| **55 ميزة** | كل واحدة ليها مفتاح: شغل اللي يلزمك |
-| **78 ثيم** | أو ألوانك أنت. والكلام مقروء في كلهم |
+| **61 ميزة** | كل واحدة ليها مفتاح: شغل اللي يلزمك |
+| **90 ثيم** | أو ألوانك أنت. والكلام مقروء في كلهم |
 | **لغتين** | عربي وإنجليزي، وتقدر تخلي الجزيرة بلغة والإعدادات بلغة |
-| **خفيف** | حوالي 30 ميجا من الذاكرة وهو ساكت |
+| **خفيف** | حوالي 40 ميجا من الذاكرة وهو ساكت |
 | **خاص** | من غير حساب ولا تتبع. والصوت بيتكتب على جهازك |
 
-## الجديد في 1.3.2
-- **الجزيرة وهي مقفولة على قد سطر الأغنية**: تكبر مع السطر الطويل وتصغر مع القصير.
-- **الأعياد والمواسم في التقويم**: نقطة دهبي تحت رمضان والعيدين وأعياد مصر وغيرها. اضغط اليوم تشوف اسمه.
-- **استهلاك النت للسنة ولكل الفترة**، ولكل شبكة.
-- **جزيرة مفتوحة أصغر**، وثيم أسود داكن، ومربعات كلام مدورة، وخلفيات محترمة، واختصارات كتابة بتشرح نفسها.
+## الجديد في 1.3.4
+### ترحيب
+"أهلاً" لما اللاب يفتح و"نورت" لما ترجع، بتتكتب بخط الإيد على الجزيرة، بجملك إنت.
+
+<p align="center"><img src="docs/img/new/1-ar.webp" width="86%" alt="ترحيب"></p>
+
+### خلفيات متحركة
+ثقب أسود، ومجرة، وشفق قطبي، وموج، ومطر، وأبطال من رسمنا، بيترسموا على جهازك. أو فيديو من عندك. من الخلفيات، متحركة.
+
+<p align="center"><img src="docs/img/new/2-ar.webp" width="86%" alt="خلفيات متحركة"></p>
+
+### حدود الذكاء الاصطناعي
+استهلكت قد إيه من حد الخمس ساعات والأسبوع في Claude و Gemini، من البرامج المتسطبة على جهازك. من غير باسورد ولا مفاتيح.
+
+<p align="center"><img src="docs/img/new/3-ar.webp" width="86%" alt="حدود الذكاء الاصطناعي"></p>
+
+### لوحة مهام
+جديدة، شغالة، خلصت: اسحب المهمة. من المهام، لوحة.
+
+<p align="center"><img src="docs/img/new/4-ar.webp" width="86%" alt="لوحة مهام"></p>
+
+**وكمان:** تقسيم الشاشة بسحب الشباك لفوق، وعداد كوبايات المية، و12 ثيم للفضاء والطبيعة، والملف اللي تسحبه على الجزيرة بيروح للموبايل المربوط.
 
 [كل التغييرات، نسخة بنسخة](CHANGELOG.md).
 
@@ -350,7 +372,7 @@
 
 <a href="docs/FEATURES.ar.md#f53">تفاصيل أكتر</a>
 
-### 78 ثيم جاهز
+### 90 ثيم جاهز
 12 منهم هنا، والباقي في [صفحتهم](docs/THEMES.ar.md).
 
 <p align="center"><a href="docs/THEMES.ar.md"><img src="docs/img/themes.webp" width="88%" alt="12 ثيم منهم"></a></p>
@@ -911,7 +933,7 @@
 
 <details><summary><b>بيبطأ الجهاز؟</b></summary>
 
-بياخد حوالي 30 ميجا من الذاكرة وهو ساكت، وبيختفي لوحده في الألعاب والأفلام.
+بياخد حوالي 40 ميجا من الذاكرة وهو ساكت، وبيختفي لوحده في الألعاب والأفلام.
 
 </details>
 

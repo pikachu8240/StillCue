@@ -3,7 +3,32 @@
 [Home](../README.md) · [Install](INSTALL.md) · **Features** · [Videos](VIDEOS.md) · [Themes](THEMES.md) · [Settings](SETTINGS.md) · [Reference](REFERENCE.md) · [About](ABOUT.md) · [Privacy](PRIVACY.md) · [العربية](FEATURES.ar.md)
 
 # Everything StillCue does
-55 features, one at a time: what it does, how to use it, whether it needs the internet, and what each picture shows. The content of the pictures is made up.
+61 features, one at a time: what it does, how to use it, whether it needs the internet, and what each picture shows. The content of the pictures is made up.
+
+## New in 1.3.4
+### A greeting
+"hello" when the PC starts and "welcome back" when you return, written by hand across the island, in your own words.
+
+<p align="center"><img src="img/new/1-en.webp" width="86%" alt="A greeting"></p>
+
+### Moving wallpapers
+Black hole, galaxy, northern lights, waves, rain, original heroes and more, drawn on your PC. Or your own video or GIF. Wallpapers, Moving.
+
+<p align="center"><img src="img/new/2-en.webp" width="86%" alt="Moving wallpapers"></p>
+
+### Your AI limits
+How much of the 5-hour and weekly limits of Claude and Gemini is used, read from the programs installed on your PC. No sign-in and no keys.
+
+<p align="center"><img src="img/new/3-en.webp" width="86%" alt="Your AI limits"></p>
+
+### A board for tasks
+To do, doing, done: drag a task across. To-do, Board.
+
+<p align="center"><img src="img/new/4-en.webp" width="86%" alt="A board for tasks"></p>
+
+**Also new:** split the screen by dragging a window to the top, a count of your cups of water, twelve themes of space and nature, and files dragged onto the island go to a linked phone.
+
+## All the others
 
 **The basics**
 

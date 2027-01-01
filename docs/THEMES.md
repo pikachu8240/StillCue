@@ -1,7 +1,7 @@
 [Home](../README.md) · [Install](INSTALL.md) · [Features](FEATURES.md) · [Videos](VIDEOS.md) · **Themes** · [Settings](SETTINGS.md) · [Reference](REFERENCE.md) · [About](ABOUT.md) · [Privacy](PRIVACY.md) · [العربية](THEMES.ar.md)
 
 # Themes
-78 ready themes. One click in Settings, Appearance, and the island and the dock change together.
+90 ready themes. One click in Settings, Appearance, and the island and the dock change together.
 
 - **Your own colours:** pick the background, the text and the accent.
 - **From the wallpaper:** StillCue takes its colours from your Windows wallpaper.
@@ -66,6 +66,14 @@
 <table>
 <tr><td width="33%" align="center"><img src="img/themes/giza.webp" alt="Pyramids"><br>Pyramids</td><td width="33%" align="center"><img src="img/themes/redsea.webp" alt="Red Sea"><br>Red Sea</td><td width="33%" align="center"><img src="img/themes/khan.webp" alt="Khan el-Khalili"><br>Khan el-Khalili</td></tr>
 <tr><td width="33%" align="center"><img src="img/themes/siwa.webp" alt="Siwa"><br>Siwa</td><td width="33%" align="center"><img src="img/themes/corniche.webp" alt="Corniche at night"><br>Corniche at night</td><td width="33%" align="center"><img src="img/themes/papyrus.webp" alt="Papyrus"><br>Papyrus</td></tr>
+</table>
+
+## Space and nature
+<table>
+<tr><td width="33%" align="center"><img src="img/themes/blackhole.webp" alt="Black hole"><br>Black hole</td><td width="33%" align="center"><img src="img/themes/galaxy.webp" alt="Galaxy"><br>Galaxy</td><td width="33%" align="center"><img src="img/themes/comet.webp" alt="Comet"><br>Comet</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/mars.webp" alt="Mars"><br>Mars</td><td width="33%" align="center"><img src="img/themes/moon.webp" alt="Moonlight"><br>Moonlight</td><td width="33%" align="center"><img src="img/themes/north.webp" alt="Northern lights"><br>Northern lights</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/waves.webp" alt="Waves"><br>Waves</td><td width="33%" align="center"><img src="img/themes/rainy.webp" alt="Rainy night"><br>Rainy night</td><td width="33%" align="center"><img src="img/themes/snowfall.webp" alt="Snowfall"><br>Snowfall</td></tr>
+<tr><td width="33%" align="center"><img src="img/themes/fireflies.webp" alt="Fireflies"><br>Fireflies</td><td width="33%" align="center"><img src="img/themes/cherry.webp" alt="Cherry blossom"><br>Cherry blossom</td><td width="33%" align="center"><img src="img/themes/autumn.webp" alt="Autumn"><br>Autumn</td></tr>
 </table>
 
 ## Make your own theme

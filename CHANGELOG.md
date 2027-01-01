@@ -2,6 +2,24 @@
 
 The newest is on top. The numbers began again at 1.2.1, after 1.4.
 
+## 1.3.4 - 2027-01-01
+- **Moving wallpapers**: fourteen scenes the program draws itself (black hole, galaxy, northern lights, waves, rain, snow, original heroes and more), and your own video or GIF.
+- **Claude and Gemini limits**: how much of the 5-hour and weekly limits is used, read from the programs installed on this PC. Found on the first start. Codex is read from its own files, and Claude Code can tell you when it waits or finishes.
+- **A greeting**: "hello" and "welcome back", written by hand across the island, with phrases of your own.
+- **Split the screen by dragging** a window to the top.
+- **A board for tasks**: to do, doing, done.
+- **Water**: a count of the day's cups and a gentle reminder.
+- **Twelve new themes** of space and nature (90 themes).
+- **Files to a linked phone**: drag them onto the island.
+- **Updates keep arriving if the project moves** to another owner on GitHub.
+- The pipe that keeps one copy running answers only to your own programs.
+
+## 1.3.3 - 2026-12-27
+- **Nothing lies over anything**: the storage and focus cards, the matches, the quick switches and the event editor fit the smaller island. Long names of settings wrap instead of being cut.
+- **Words for more songs**: the song's name is also asked alone, so a singer written in the other alphabet is found. A question that gets no answer is asked again.
+- **Anghami is found again**: just after it was opened its player did not answer, so its songs showed without time, words or buttons. Songs by several singers are read with all their names.
+- **A song on this PC that cannot be played** is now said by name, and the next one plays.
+
 ## 1.3.2 - 2026-12-27
 - **The closed island follows the song's words**: a long line makes it wider, a short one narrower, instead of cutting the line with dots.
 - **The opened island is smaller** (720 x 304 in place of 780 x 330). A size you chose yourself stays. Settings, Look changes it.

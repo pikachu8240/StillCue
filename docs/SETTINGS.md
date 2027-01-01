@@ -208,8 +208,10 @@ The same list that the search inside Settings looks through.
 
 </details>
 
-<details><summary><b>Extras</b> (32)</summary>
+<details><summary><b>Extras</b> (36)</summary>
 
+- **Hello greeting**: Says hello when you open the PC, and welcome back after, written out before your eyes.
+- **Snap by dragging**: Drag a window to the top middle: arrangements appear, and you drop it in the place you want.
 - **Headphone and phone battery**: Their charge on the island and the dock as soon as they connect.
 - **Copy sign-in codes**: A message with a code gets a button to copy it.
 - **Desktop cards**: The clock, the weather and your tasks, always on the desktop.
@@ -217,10 +219,12 @@ The same list that the search inside Settings looks through.
 - **Window layouts**: One press puts every program back in its place and size.
 - **Search in Settings**: Type a word and go straight to its line.
 - **Morning page**: First thing in the day: weather, appointments, tasks and prayers on one page.
+- **Water**: Counts today's cups, and reminds you gently when it has been a while.
 - **Prayer times**: A countdown in the island, and a word before the time.
 - **Matches**: Your team's matches and their score.
 - **Dollar and gold**: The world price, every hour.
 - **Google and Drive**: Tasks, calendar and notes on your account, with a guided first sign-in.
+- **Claude and Codex limits**: How much of the 5-hour and weekly limits is used, and a word when Claude waits for you or finishes.
 - **One order for everything**: Type or say: lower the sound, open work and remind me at 6.
 - **Translate anything**: Pick words on the screen; Arabic and English.
 - **Voice typing**: Speak, and it is typed in any program. Arabic too, on your PC.
@@ -670,7 +674,7 @@ The same list that the search inside Settings looks through.
 - **Translation**: The words you translate, to the AI you linked or to MyMemory
 - **Matches and prices**: Your team, to TheSportsDB. Prices from ExchangeRate-API and gold-api.com; nothing is sent
 - **Updates**: Asking GitHub for the newest version, once a day
-- **StillCue 1.3.2**: Made by Ahmed Hallawa. © 2026, all rights reserved.
+- **StillCue 1.3.4**: Made by Ahmed Hallawa. © 2026, all rights reserved.
 - **Terms**: For personal use. No warranty; not to be sold or published under another name.
 - **Licences and components**: The open components the program is built on: what each one does, and its licence.
 
@@ -678,7 +682,7 @@ The same list that the search inside Settings looks through.
 
 <details><summary><b>Updates</b> (3)</summary>
 
-- **StillCue 1.3.2**: Press to see if a newer version is out.
+- **StillCue 1.3.4**: Press to see if a newer version is out.
 - **Look by itself every day**: It only asks GitHub for the newest number, and sends nothing about you.
 - **All versions**
 
