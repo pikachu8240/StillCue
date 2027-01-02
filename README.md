@@ -24,17 +24,18 @@ StillCue puts a small living island at the top of your Windows screen, and a doc
 
 | | |
 |---|---|
-| **64 features** | Each with its own switch: turn on what you need |
+| **69 features** | Each with its own switch: turn on what you need |
 | **90 themes** | Or your own colours. Words stay readable on every one |
 | **2 languages** | Arabic and English, chosen separately for the island and the settings |
 | **Light** | About 40 MB of memory at rest |
 | **Private** | No account, no tracking. Speech is written down on your own PC |
 
-## New in 1.3.9
-- **Quicker, and fitted to your PC:** the island swells as the pointer touches it and opens sooner, and on a first start it picks settings for your memory, processor and screen.
-- **Three new tools:** battery health, tidying Downloads with one press to undo, and a long screenshot of a page that scrolls.
+## New in 1.4.0
+- **3D Earth:** turn it, zoom, press any place to fly there and see its local time, people, distance and weather, and set the view as your wallpaper.
+- **Space, moving:** a giant black hole with its light bent round it, the turning Earth, comets and a nebula, and a moving screen with the clock while you are away that locks the PC at the first touch.
+- **Small touches:** a curve of the sun's day, lyrics lifted into a window of their own, a new note with Ctrl+Alt+N, and a Try it button on every feature.
 - **Features page:** every feature as a card, with its switch, where to find it, and one press to use it. The closed island shows the time only, with the countdown and Claude's limits inside, and animated wallpapers move under the pointer.
-- **Many more wallpapers:** 43 moving scenes (space, nature, shapes, heritage and heroes of our own) and over 100 still pictures, all drawn on your PC, so they work without the internet. What you opened from the internet is kept, and shows again when you are offline.
+- **Many more wallpapers:** 47 moving scenes (space, nature, shapes, heritage and heroes of our own) and over 100 still pictures, all drawn on your PC, so they work without the internet. What you opened from the internet is kept, and shows again when you are offline.
 - **No more waiting:** downloads have a line of their own, so a slow connection no longer holds up pictures or the rest of the program. Sleep from the island no longer freezes it.
 - **Yours to set:** 12 or 24 hour clock everywhere, a switch at the top of every feature's page, and the size of a minute of recording going by your own last one.
 
@@ -47,7 +48,7 @@ StillCue puts a small living island at the top of your Windows screen, and a doc
 <p align="center"><img src="docs/img/new/1-en.webp" width="86%" alt="A greeting"></p>
 
 ### Moving wallpapers
-Black hole, galaxy, northern lights, waves, rain, lanterns, the Nile, original heroes and more, drawn on your PC. Or your own video or GIF. Wallpapers, Moving.
+Black holes, the turning Earth, comets, a nebula, galaxy, northern lights, waves, rain, lanterns, the Nile, original heroes and more, drawn on your PC. Or your own video or GIF. Wallpapers, Moving.
 
 <p align="center"><img src="docs/img/new/2-en.webp" width="86%" alt="Moving wallpapers"></p>
 
@@ -78,11 +79,11 @@ Eleven subjects. Each one has a short film, and every feature its own picture an
 | Subject | Features |
 |---|---|
 | **[The island](#island)** | The closed island, Popups, Notifications, Headphone and phone battery, Copy a sign-in code |
-| **[Music](#music)** | Music |
+| **[Music](#music)** | Music, Floating lyrics |
 | **[Search and orders](#search)** | Search, One order for many things, Search everything, AI, My apps, Quick look |
 | **[Screen, recording and files](#screen)** | Capture and record, Convert and trim files, Draw on pictures, Long screenshot, File shelf, Mirror, Teleprompter |
-| **[Wallpapers and themes](#look)** | Wallpapers, Make your own theme |
-| **[Your day](#day)** | My day, Calendar and reminders, To-do, Notes, Prayer times, Widgets, Matches, Currencies and gold, Google sign-in |
+| **[Wallpapers and themes](#look)** | Wallpapers, 3D Earth, Away screen, Make your own theme |
+| **[Your day](#day)** | My day, Calendar and reminders, To-do, Notes, Prayer times, Sun curve, Quick note, Widgets, Matches, Currencies and gold, Google sign-in |
 | **[Words and voice](#words)** | Translate anything, Meetings, Captions, Voice typing, Text shortcuts |
 | **[Your PC](#pc)** | Quick controls, Clipboard, Window layouts, Data usage, Rules: when this, do that, Modes, Modes by themselves, Task manager, Screen time, PC guard, Clean-up, Battery health, Tidy Downloads, Power |
 | **[The dock and the desktop](#dock)** | The dock, Desktop cards |
@@ -178,6 +179,20 @@ See and control whatever is playing, from any program or browser.
 <a href="docs/FEATURES.md#f5">More about it</a>
 
 </td>
+</tr></table>
+
+<table><tr>
+<td width="44%" valign="top">
+
+### Floating lyrics
+The words of the song, anywhere on the screen.
+
+- Press Float lyrics in the Music tab, then drag the window.
+
+<a href="docs/FEATURES.md#f62">More about it</a>
+
+</td>
+<td width="56%" valign="top"><a href="docs/img/en/float.webp"><img src="docs/img/en/float.webp" alt="Floating lyrics" width="100%"></a></td>
 </tr></table>
 
 
@@ -384,6 +399,26 @@ Change the desktop, the island and the dock together, or each one alone.
 
 <a href="docs/FEATURES.md#f14">More about it</a>
 
+### 3D Earth
+<p align="center"><a href="docs/img/en/globe.webp"><img src="docs/img/en/globe.webp" alt="3D Earth" width="88%"></a></p>
+
+> Turn the planet, and press any place to fly down to it.
+
+- Its local time, people, distance from you, weather and prayer times.
+- Search a city in Arabic or English, set the view as your wallpaper, or open the place in OpenStreetMap.
+
+<a href="docs/FEATURES.md#f59">More about it</a>
+
+### Away screen
+<p align="center"><a href="docs/img/en/away.webp"><img src="docs/img/en/away.webp" alt="Away screen" width="88%"></a></p>
+
+> A moving picture and the clock while you are away.
+
+- A black hole, the turning Earth, comets, a nebula or meteors.
+- The first touch locks the PC.
+
+<a href="docs/FEATURES.md#f60">More about it</a>
+
 ### Make your own theme
 <p align="center"><a href="docs/img/en/settings-studio.webp"><img src="docs/img/en/settings-studio.webp" alt="Make your own theme" width="88%"></a></p>
 
@@ -480,6 +515,34 @@ A countdown to the next prayer, with an alert before it and at its time.
 - Use your own adhan file.
 
 <a href="docs/FEATURES.md#f27">More about it</a>
+
+</td>
+</tr></table>
+
+<table><tr>
+<td width="44%" valign="top">
+
+### Sun curve
+Where the sun is now.
+
+- How long until it sets or rises, in Prayer times, Today and Widgets.
+
+<a href="docs/FEATURES.md#f61">More about it</a>
+
+</td>
+<td width="56%" valign="top"><a href="docs/img/en/prayer.webp"><img src="docs/img/en/prayer.webp" alt="Sun curve" width="100%"></a></td>
+</tr></table>
+
+<table><tr>
+<td width="56%" valign="top"><a href="docs/img/en/notes.webp"><img src="docs/img/en/notes.webp" alt="Quick note" width="100%"></a></td>
+<td width="44%" valign="top">
+
+### Quick note
+One shortcut opens a new note.
+
+- `Ctrl+Alt+N` from any program.
+
+<a href="docs/FEATURES.md#f63">More about it</a>
 
 </td>
 </tr></table>
@@ -866,7 +929,7 @@ Nothing here is forced on you. Each feature has a switch, and the pages are in t
 ### A switch for everything
 <p align="center"><a href="docs/img/en/settings-extras.webp"><img src="docs/img/en/settings-extras.webp" alt="A switch for everything" width="88%"></a></p>
 
-> 33 extras on one page. What you turn off leaves the island and Settings and stops working, until you want it back.
+> 42 extras on one page. What you turn off leaves the island and Settings and stops working, until you want it back.
 
 - Show all of them, the new ones, those that are on, or those that are off.
 - What you turn on shows itself at once, and the tab Your features holds everything that is on, ready to press.
@@ -936,6 +999,7 @@ Nothing here is forced on you. Each feature has a switch, and the pages are in t
 | <code dir="ltr">Ctrl+Shift+Y</code> | Translate from the screen |
 | <code dir="ltr">Ctrl+Shift+U</code> | Voice typing |
 | <code dir="ltr">Ctrl+Alt+K</code> | Say an order |
+| <code dir="ltr">Ctrl+Alt+N</code> | A new note |
 | <code dir="ltr">Ctrl+Space</code> | Quick look, inside a folder |
 
 If another program already uses one, change it in Settings, Behaviour.

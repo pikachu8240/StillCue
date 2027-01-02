@@ -8,11 +8,11 @@ It is for people who jump between many small programs all day: a clipboard manag
 ## In numbers
 | | |
 |---|---|
-| Features | 58, in 29 tabs (four groups), the closed island and the dock |
+| Features | 63, in 29 tabs (four groups), the closed island and the dock |
 | Themes | 90 ready, plus your own colours or your wallpaper's |
 | Settings | 36 pages, with a search box; every tab and extra can be turned off |
 | Languages | Arabic and English, chosen separately for the island and the settings |
-| Shortcuts | 9, all of which can be changed |
+| Shortcuts | 10, all of which can be changed |
 | Installer | 81 MB, and 264 MB once installed |
 | Memory | about 50 MB at rest, about 150 MB while open, and about 170 MB more while a moving wallpaper plays |
 | Processor | under 1 % at rest, a moving wallpaper included |

@@ -15,6 +15,7 @@ The complete lists behind the features: shortcuts, orders, rules and kinds of fi
 | <code dir="ltr">Ctrl+Shift+Y</code> | Translate from the screen |
 | <code dir="ltr">Ctrl+Shift+U</code> | Voice typing |
 | <code dir="ltr">Ctrl+Alt+K</code> | Say an order |
+| <code dir="ltr">Ctrl+Alt+N</code> | A new note |
 | <code dir="ltr">Ctrl+Space</code> | Quick look, inside a folder |
 
 <a id="orders"></a>

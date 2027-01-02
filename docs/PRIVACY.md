@@ -8,6 +8,8 @@ for your user.
 | Feature | Sent to | What |
 |---|---|---|
 | Weather | Open-Meteo | The place of the city you picked |
+| The weather of a place on the 3D Earth | Open-Meteo | Where you pressed |
+| Open in Maps | OpenStreetMap, in your browser | Where the place is |
 | Looking for your city | Open-Meteo, OpenStreetMap | The name you type |
 | Song covers and times | Apple music search | Song and singer, when the player gives no cover |
 | Covers of Anghami songs | Anghami | The picture's number, from the log Anghami keeps on your PC |

@@ -9,7 +9,7 @@ Languages, starting with Windows, which screen, and what the closed island shows
 <p><img src="img/en/settings-general.webp" alt="General and language" width="78%"></p>
 
 ## Extras
-A switch for each of the 33 extras.
+A switch for each of the 42 extras.
 
 <p><img src="img/en/settings-extras.webp" alt="Extras" width="78%"></p>
 
@@ -209,9 +209,11 @@ The same list that the search inside Settings looks through.
 
 </details>
 
-<details><summary><b>Extras</b> (39)</summary>
+<details><summary><b>Extras</b> (44)</summary>
 
 - **Hello greeting**: Says hello when you open the PC, and welcome back after, written out before your eyes.
+- **3D Earth**: Turn the Earth, press a place to fly there and see its time and weather, and set it as wallpaper.
+- **Away screen**: A moving picture with the clock while you are away; the first touch locks the PC.
 - **Snap by dragging**: Drag a window to the top middle: arrangements appear, and you drop it in the place you want.
 - **Headphone and phone battery**: Their charge on the island and the dock as soon as they connect.
 - **Copy sign-in codes**: A message with a code gets a button to copy it.
@@ -220,12 +222,15 @@ The same list that the search inside Settings looks through.
 - **Window layouts**: One press puts every program back in its place and size.
 - **Search in Settings**: Type a word and go straight to its line.
 - **Morning page**: First thing in the day: weather, appointments, tasks and prayers on one page.
+- **Sun curve**: Where the sun is now, and how long until it sets or rises.
 - **Water**: Counts today's cups, and reminds you gently when it has been a while.
 - **Prayer times**: A countdown in the island, and a word before the time.
 - **Matches**: Your team's matches and their score.
 - **Dollar and gold**: The world price, every hour.
 - **Google and Drive**: Tasks, calendar and notes on your account, with a guided first sign-in.
 - **Long screenshot**: A page longer than the screen in one picture: pick the part, and it scrolls by itself.
+- **Quick note**: One shortcut opens a new note from any program.
+- **Floating lyrics**: Lift the words of the song into a small window and put it anywhere.
 - **Claude and Codex limits**: How much of the 5-hour and weekly limits is used, and a word when Claude waits for you or finishes.
 - **One order for everything**: Type or say: lower the sound, open work and remind me at 6.
 - **Translate anything**: Pick words on the screen; Arabic and English.
@@ -283,8 +288,14 @@ The same list that the search inside Settings looks through.
 
 </details>
 
-<details><summary><b>Windows wallpapers</b> (3)</summary>
+<details><summary><b>Windows wallpapers</b> (9)</summary>
 
+- **3D Earth**: Turn it, and press any place to fly there and see about it.
+- **On**: When you leave the PC with no film or song, a moving picture and the clock appear.
+- **Appears after**
+- **Scene**
+- **The first touch locks the PC**: Windows asks for your password then. Windows' own lock screen takes only a still picture.
+- **Try it now**
 - **Film**: None. Any MP4 will do; it plays without sound.
 - **Pause while a window covers the screen**
 - **Pause on battery**: Both off: the wallpaper always moves. Turn them on to save battery.
@@ -299,7 +310,7 @@ The same list that the search inside Settings looks through.
 
 </details>
 
-<details><summary><b>Behaviour</b> (14)</summary>
+<details><summary><b>Behaviour</b> (15)</summary>
 
 - **Open with**
 - **Wait before opening**
@@ -314,6 +325,7 @@ The same list that the search inside Settings looks through.
 - **Capture an area**
 - **Start or stop recording**
 - **Copy text from the screen**
+- **New note**
 - **Lock**
 
 </details>
@@ -698,7 +710,7 @@ The same list that the search inside Settings looks through.
 - **Translation**: The words you translate, to the AI you linked or to MyMemory
 - **Matches and prices**: Your team, to TheSportsDB. Prices from ExchangeRate-API and gold-api.com; nothing is sent
 - **Updates**: Asking GitHub for the newest version, once a day
-- **StillCue 1.3.9**: Made by Ahmed Hallawa. © 2026, all rights reserved.
+- **StillCue 1.4.0**: Made by Ahmed Hallawa. © 2026, all rights reserved.
 - **Terms**: For personal use. No warranty; not to be sold or published under another name.
 - **Licences and components**: The open components the program is built on: what each one does, and its licence.
 
@@ -706,7 +718,7 @@ The same list that the search inside Settings looks through.
 
 <details><summary><b>Updates</b> (3)</summary>
 
-- **StillCue 1.3.9**: Press to see if a newer version is out.
+- **StillCue 1.4.0**: Press to see if a newer version is out.
 - **Look by itself every day**: It only asks GitHub for the newest number, and sends nothing about you.
 - **All versions**
 

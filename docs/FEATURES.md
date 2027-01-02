@@ -3,13 +3,14 @@
 [Home](../README.md) · [Install](INSTALL.md) · **Features** · [Videos](VIDEOS.md) · [Themes](THEMES.md) · [Settings](SETTINGS.md) · [Reference](REFERENCE.md) · [About](ABOUT.md) · [Privacy](PRIVACY.md) · [العربية](FEATURES.ar.md)
 
 # Everything StillCue does
-64 features, one at a time: what it does, how to use it, whether it needs the internet, and what each picture shows. The content of the pictures is made up.
+69 features, one at a time: what it does, how to use it, whether it needs the internet, and what each picture shows. The content of the pictures is made up.
 
-## New in 1.3.9
-- **Quicker, and fitted to your PC:** the island swells as the pointer touches it and opens sooner, and on a first start it picks settings for your memory, processor and screen.
-- **Three new tools:** battery health, tidying Downloads with one press to undo, and a long screenshot of a page that scrolls.
+## New in 1.4.0
+- **3D Earth:** turn it, zoom, press any place to fly there and see its local time, people, distance and weather, and set the view as your wallpaper.
+- **Space, moving:** a giant black hole with its light bent round it, the turning Earth, comets and a nebula, and a moving screen with the clock while you are away that locks the PC at the first touch.
+- **Small touches:** a curve of the sun's day, lyrics lifted into a window of their own, a new note with Ctrl+Alt+N, and a Try it button on every feature.
 - **Features page:** every feature as a card, with its switch, where to find it, and one press to use it. The closed island shows the time only, with the countdown and Claude's limits inside, and animated wallpapers move under the pointer.
-- **Many more wallpapers:** 43 moving scenes (space, nature, shapes, heritage and heroes of our own) and over 100 still pictures, all drawn on your PC, so they work without the internet. What you opened from the internet is kept, and shows again when you are offline.
+- **Many more wallpapers:** 47 moving scenes (space, nature, shapes, heritage and heroes of our own) and over 100 still pictures, all drawn on your PC, so they work without the internet. What you opened from the internet is kept, and shows again when you are offline.
 - **No more waiting:** downloads have a line of their own, so a slow connection no longer holds up pictures or the rest of the program. Sleep from the island no longer freezes it.
 - **Yours to set:** 12 or 24 hour clock everywhere, a switch at the top of every feature's page, and the size of a minute of recording going by your own last one.
 
@@ -22,7 +23,7 @@
 <p align="center"><img src="img/new/1-en.webp" width="86%" alt="A greeting"></p>
 
 ### Moving wallpapers
-Black hole, galaxy, northern lights, waves, rain, lanterns, the Nile, original heroes and more, drawn on your PC. Or your own video or GIF. Wallpapers, Moving.
+Black holes, the turning Earth, comets, a nebula, galaxy, northern lights, waves, rain, lanterns, the Nile, original heroes and more, drawn on your PC. Or your own video or GIF. Wallpapers, Moving.
 
 <p align="center"><img src="img/new/2-en.webp" width="86%" alt="Moving wallpapers"></p>
 
@@ -115,6 +116,14 @@ To do, doing, done: drag a task across. To-do, Board.
 [56. Battery health](#f56) ·
 [57. Tidy Downloads](#f57) ·
 [58. Long screenshot](#f58)
+
+**New in 1.4**
+
+[59. 3D Earth](#f59) ·
+[60. Away screen](#f60) ·
+[61. Sun curve](#f61) ·
+[62. Floating lyrics](#f62) ·
+[63. Quick note](#f63)
 
 ---
 
@@ -1757,7 +1766,7 @@ A theme is five colours and a name. StillCue measures the contrast between the w
 
 <a id="f54"></a>
 ### 54. A switch for everything
-**33 extras on one page. What you turn off leaves the island and Settings and stops working, until you want it back.**
+**42 extras on one page. What you turn off leaves the island and Settings and stops working, until you want it back.**
 
 <p><img src="img/en/settings-extras.webp" alt="A switch for everything" width="86%"><br><sub>The switches, each with what it does and where to find it.</sub></p>
 
@@ -1896,6 +1905,152 @@ Only files directly in Downloads with a known kind are moved, into folders insid
 <details><summary>How it works</summary>
 
 StillCue turns the mouse wheel a little, takes a picture, and finds the rows the two pictures share, so only the new rows are added.
+
+</details>
+
+<p><sub><a href="#top">Back to the list</a></sub></p>
+
+
+---
+
+## New in 1.4
+Each has its switch in Settings, Extras.
+
+<a id="f59"></a>
+### 59. 3D Earth
+**Turn the planet, and press any place to fly down to it.**
+
+<p><img src="img/en/globe.webp" alt="3D Earth" width="86%"></p>
+
+**What it does**
+
+- Its local time, people, distance from you, weather and prayer times.
+- Search a city in Arabic or English, set the view as your wallpaper, or open the place in OpenStreetMap.
+
+**How to use it**
+
+1. Open the Wallpapers tab, or Settings, Windows wallpapers, and press 3D Earth.
+2. Drag to turn, wheel to zoom, press a place.
+3. Press Set as wallpaper to keep what you see.
+
+**Internet:** only for the weather of a pressed place.
+
+> Good to know: Drawn from one picture that ships with the program, so close up it is a map of countries and cities, not of streets.
+
+<details><summary>How it works</summary>
+
+The picture of the Earth and the cities are inside the program. Only the weather of a pressed place is asked from Open-Meteo.
+
+</details>
+
+<p><sub><a href="#top">Back to the list</a></sub></p>
+
+<a id="f60"></a>
+### 60. Away screen
+**A moving picture and the clock while you are away.**
+
+<p><img src="img/en/away.webp" alt="Away screen" width="86%"></p>
+
+**What it does**
+
+- A black hole, the turning Earth, comets, a nebula or meteors.
+- The first touch locks the PC.
+
+**How to use it**
+
+1. Turn on A moving screen while you are away in Settings, Windows wallpapers.
+2. Pick the scene and after how many minutes.
+3. Press Show me to try it.
+
+**Internet:** not needed.
+
+> Good to know: Off until you turn it on. It stays away while a film or a song plays. Windows' own lock screen takes only a still picture, so this stands in front of it.
+
+<details><summary>How it works</summary>
+
+StillCue asks Windows how long the mouse and keyboard have been still, and covers the screen. A touch removes the cover and locks the PC.
+
+</details>
+
+<p><sub><a href="#top">Back to the list</a></sub></p>
+
+<a id="f61"></a>
+### 61. Sun curve
+**Where the sun is now.**
+
+<p><img src="img/en/prayer.webp" alt="Sun curve" width="86%"></p>
+
+**What it does**
+
+- How long until it sets or rises, in Prayer times, Today and Widgets.
+
+**How to use it**
+
+1. Choose your city.
+2. Open Prayer times, Today or Widgets.
+
+**Internet:** not needed.
+
+> Good to know: It needs your city. Worked out on the PC.
+
+<details><summary>How it works</summary>
+
+Sunrise and sunset are worked out on your PC from the city's place.
+
+</details>
+
+<p><sub><a href="#top">Back to the list</a></sub></p>
+
+<a id="f62"></a>
+### 62. Floating lyrics
+**The words of the song, anywhere on the screen.**
+
+<p><img src="img/en/float.webp" alt="Floating lyrics" width="86%"></p>
+
+**What it does**
+
+- Press Float lyrics in the Music tab, then drag the window.
+
+**How to use it**
+
+1. Play a song that has timed words.
+2. Press Float lyrics in the Music tab.
+3. Drag the window anywhere; the x closes it.
+
+**Internet:** to find the words.
+
+> Good to know: Only songs that have timed words.
+
+<details><summary>How it works</summary>
+
+The same words the Music tab shows, in a window that stays on top and takes no focus.
+
+</details>
+
+<p><sub><a href="#top">Back to the list</a></sub></p>
+
+<a id="f63"></a>
+### 63. Quick note
+**One shortcut opens a new note.**
+
+<p><img src="img/en/notes.webp" alt="Quick note" width="86%"></p>
+
+**What it does**
+
+- `Ctrl+Alt+N` from any program.
+
+**How to use it**
+
+1. Press Ctrl+Alt+N from any program.
+2. Write; it saves by itself.
+
+**Internet:** not needed.
+
+> Good to know: Another program may hold the same keys: change them in Settings.
+
+<details><summary>How it works</summary>
+
+A shortcut that opens the Notes tab with an empty note.
 
 </details>
 

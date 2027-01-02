@@ -3,6 +3,16 @@
 A new number in `stillcue/__init__.py` makes a new release on its own, with the tag `stillcue-NUMBER`.
 The numbers began again at 1.2.1 after 1.4; the older tags (`v1.0` to `v1.4`) are the first count.
 
+## 1.4.0 - 2027-01-02
+
+- **3D Earth**: turn it, zoom, search a city or press any place to fly there, with its local time, people, distance, weather and prayer times. Set the view as your wallpaper, or open the place in OpenStreetMap.
+- **New moving wallpapers**: a giant black hole with its light bent round it, the turning Earth, comets and a nebula. All drawn by StillCue (the Earth's picture is NASA's Blue Marble).
+- **A moving screen while you are away**: after some minutes with no film or song, a moving picture and the clock; the first touch locks the PC. Off until you turn it on.
+- **Sun curve**: where the sun is now and how long until it sets or rises, in Prayer times, Today and Widgets.
+- **Floating lyrics**: lift the words of the song into a small window and put it anywhere.
+- **Quick note**: Ctrl+Alt+N opens a new note from any program.
+- **Easier to try**: every feature on the Features page in Settings has a "Try it" button.
+
 ## 1.3.9 - 2027-01-02
 
 - **Battery health**: how much the battery still holds of what it held new, with charge cycles, and a word once a month when it is worn. In PC care.

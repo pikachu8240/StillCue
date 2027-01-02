@@ -17,6 +17,7 @@
 | <code dir="ltr">Ctrl+Shift+Y</code> | ترجمة من الشاشة |
 | <code dir="ltr">Ctrl+Shift+U</code> | الكتابة بالصوت |
 | <code dir="ltr">Ctrl+Alt+K</code> | أمر بصوتك |
+| <code dir="ltr">Ctrl+Alt+N</code> | ملاحظة جديدة |
 | <code dir="ltr">Ctrl+Space</code> | النظرة السريعة، جوه أي فولدر |
 
 <a id="orders"></a>

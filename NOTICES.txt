@@ -31,5 +31,7 @@ Downloaded only when you ask for voice typing, and then kept on this PC:
 whisper.cpp                                       MIT              https://github.com/ggml-org/whisper.cpp
 Whisper models by OpenAI                          MIT              https://huggingface.co/ggerganov/whisper.cpp
 
+The Earth's picture: NASA Blue Marble (public domain). Borders and cities: Natural Earth (public domain).
+
 Services on the internet, only when you use them: LRCLIB (lyrics), Apple music search (covers), Open-Meteo (weather, and city names from GeoNames, CC BY 4.0), OpenStreetMap (names of small places, © OpenStreetMap contributors, ODbL), Bing and Wallhaven (wallpapers), Google (when you sign in),
 MyMemory (translation), TheSportsDB (matches), Rates By Exchange Rate API https://www.exchangerate-api.com (currencies), gold-api.com (gold), GitHub (updates).
