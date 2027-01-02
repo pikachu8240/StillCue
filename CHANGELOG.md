@@ -3,6 +3,13 @@
 A new number in `stillcue/__init__.py` makes a new release on its own, with the tag `stillcue-NUMBER`.
 The numbers began again at 1.2.1 after 1.4; the older tags (`v1.0` to `v1.4`) are the first count.
 
+## 1.4.3 - 2027-01-02
+
+- **Match everything to the wallpaper**: one switch in Appearance and themes. The island, the dock and the menus take their colours from the wallpaper, moving ones too, and follow it when it changes. Picking a theme turns it off.
+- **Three cinematic moving wallpapers**: Event horizon, Blue horizon and Sunrise over a world (60 moving wallpapers).
+- **User guide as a PDF**, in Arabic and English, on the project page.
+- **Clearer updates**: a red dot on the gear and on Updates while a new version waits, and a reminder once a day. A version already found is remembered after a restart.
+
 ## 1.4.2 - 2027-01-02
 
 - **Favourite wallpapers**: a heart on any wallpaper, moving or still. The Favourites section shows them large; swipe, turn the wheel or press an arrow and the desktop changes. They can also change by themselves every hour, day or week.

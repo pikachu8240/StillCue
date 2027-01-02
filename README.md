@@ -7,15 +7,15 @@
 
 <p align="center">Designed and built by <a href="https://www.linkedin.com/in/ahmedhallawa82"><b>Ahmed Hallawa</b></a></p>
 
-<p align="center"><a href="https://github.com/pikachu8240/StillCue/releases/latest/download/StillCue_Setup.exe"><img src="docs/img/btn-win-en.png" width="260" alt="Download for Windows"></a> <a href="docs/INSTALL.md"><img src="docs/img/btn-guide-en.png" width="260" alt="Install guide with pictures"></a> <a href="docs/FEATURES.md"><img src="docs/img/btn-features-en.png" width="260" alt="All features"></a></p>
+<p align="center"><a href="https://github.com/pikachu8240/StillCue/releases/latest/download/StillCue_Setup.exe"><img src="docs/img/btn-win-en.png" width="260" alt="Download for Windows"></a> <a href="docs/StillCue_Install_en.pdf"><img src="docs/img/btn-guide-en.png" width="260" alt="Install guide (PDF)"></a> <a href="docs/StillCue_Guide_en.pdf"><img src="docs/img/btn-userguide-en.png" width="260" alt="User guide (PDF)"></a> <a href="docs/FEATURES.md"><img src="docs/img/btn-features-en.png" width="260" alt="All features"></a></p>
 
-<p align="center"><a href="https://github.com/pikachu8240/StillCue/releases/latest"><img src="https://img.shields.io/github/v/release/pikachu8240/StillCue?display_name=release&label=version&color=4fa9ad" alt="version"></a> <a href="https://github.com/pikachu8240/StillCue/releases"><img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/pikachu8240/StillCue/main/docs/downloads-badge.json" alt="downloads"></a> <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-3d5566" alt="Windows 10 and 11"> <img src="https://img.shields.io/badge/languages-English%20%7C%20%D8%B9%D8%B1%D8%A8%D9%8A-7bb8a8" alt="English and Arabic"> <img src="https://img.shields.io/badge/price-free-d98f4e" alt="free"></p>
+<p align="center"><a href="https://github.com/pikachu8240/StillCue/releases/latest"><img src="https://img.shields.io/github/v/release/pikachu8240/StillCue?display_name=release&label=version&color=4fa9ad" alt="version"></a> <a href="https://github.com/pikachu8240/StillCue/releases"><img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/pikachu8240/StillCue/main/docs/downloads-badge.json" alt="downloads"></a> <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-3d5566" alt="Windows 10 and 11"> <img src="https://img.shields.io/badge/languages-EN%20%7C%20AR-7bb8a8" alt="English and Arabic"> <img src="https://img.shields.io/badge/price-free-d98f4e" alt="free"></p>
 
 <p align="center"><img src="docs/img/header-en.webp" alt="StillCue: a living island and dock for Windows"></p>
 
-<p align="center"><a href="docs/INSTALL.md">How to install</a> · <a href="docs/FEATURES.md">All features</a> · <a href="docs/VIDEOS.md">Videos</a> · <a href="docs/THEMES.md">Themes</a> · <a href="docs/SETTINGS.md">Settings</a> · <a href="docs/PRIVACY.md">Privacy</a> · <a href="CHANGELOG.md">What is new</a></p>
+<p align="center"><a href="docs/StillCue_Guide_en.pdf">User guide (PDF)</a> · <a href="docs/StillCue_Install_en.pdf">How to install</a> · <a href="docs/FEATURES.md">All features</a> · <a href="docs/VIDEOS.md">Videos</a> · <a href="docs/THEMES.md">Themes</a> · <a href="docs/SETTINGS.md">Settings</a> · <a href="docs/PRIVACY.md">Privacy</a> · <a href="CHANGELOG.md">What is new</a></p>
 
-<p align="center"><b><a href="https://github.com/pikachu8240/StillCue/raw/main/docs/videos/showcase-en.mp4">▶ Watch the full video: every feature explained (8:31, 1080p, narrated, no music)</a></b></p>
+<p align="center"><b><a href="https://github.com/pikachu8240/StillCue/raw/main/docs/videos/showcase-en.mp4">▶ Watch the video</a></b></p>
 
 ## What is it?
 StillCue puts a small living island at the top of your Windows screen, and a dock at the bottom. The island shows what matters now: the song, the next prayer, a match, a timer. Rest the pointer on it and it opens into 29 tabs of everyday tools, so you need fewer small programs.
@@ -30,14 +30,16 @@ StillCue puts a small living island at the top of your Windows screen, and a doc
 | **Light** | About 40 MB of memory at rest |
 | **Private** | No account, no tracking. Speech is written down on your own PC |
 
-## New in 1.4.1
+## New in 1.4.3
+- **Match the wallpaper:** one switch, and the island, the dock and the menus take their colours from your wallpaper and change with it.
+- **Cinematic space:** close to a black hole in orange or blue, and a sunrise over the edge of a world, all moving.
 - **Favourite wallpapers:** a heart on any wallpaper, moving or still, and a Favourites section on the island that you swipe through; the desktop follows.
-- **Many more looks:** 136 themes in 13 groups, 88 island designs in 6 groups, and 57 moving wallpapers.
+- **Many more looks:** 136 themes in 13 groups, 88 island designs in 6 groups, and 60 moving wallpapers.
 - **Translation for the world:** 197 languages, with a search and a swap, and the language of your text is found by itself. One optional download gives 100 of them with no internet, on your PC.
 - **Space, moving:** a giant black hole with its light bent round it, the turning Earth, comets and a nebula, and a moving screen with the clock while you are away that locks the PC at the first touch.
 - **Small touches:** a curve of the sun's day, lyrics lifted into a window of their own, a new note with Ctrl+Alt+N, and a Try it button on every feature.
 - **Features page:** every feature as a card, with its switch, where to find it, and one press to use it. The closed island shows the time only, with the prayer countdown inside, and animated wallpapers move under the pointer.
-- **Many more wallpapers:** 57 moving scenes (space, nature, shapes, heritage and heroes of our own) and over 100 still pictures, all drawn on your PC, so they work without the internet. What you opened from the internet is kept, and shows again when you are offline.
+- **Many more wallpapers:** 60 moving scenes (space, nature, shapes, heritage and heroes of our own) and over 100 still pictures, all drawn on your PC, so they work without the internet. What you opened from the internet is kept, and shows again when you are offline.
 - **No more waiting:** downloads have a line of their own, so a slow connection no longer holds up pictures or the rest of the program. Sleep from the island no longer freezes it.
 - **Yours to set:** 12 or 24 hour clock everywhere, a switch at the top of every feature's page, and the size of a minute of recording going by your own last one.
 
@@ -69,11 +71,11 @@ To do, doing, done: drag a task across. To-do, Board.
 [Every change, version by version](CHANGELOG.md).
 
 ## Install in three steps
-1. **Download** [`StillCue_Setup.exe`](https://github.com/pikachu8240/StillCue/releases/latest/download/StillCue_Setup.exe) (81 MB) and open it. Windows 10 or 11, 64-bit.
-2. **Pass the blue window** if it shows: More info, then Run anyway. [Why it appears](docs/INSTALL.md#blue).
+1. **Download** [`StillCue_Setup.exe`](https://github.com/pikachu8240/StillCue/releases/latest/download/StillCue_Setup.exe) (92 MB) and open it. Windows 10 or 11, 64-bit.
+2. **Pass the blue window** if it shows: More info, then Run anyway. [Why it appears](docs/StillCue_Install_en.pdf).
 3. **Press Next, Install, Finish**, then pick a look and a language.
 
-**[The whole guide, with a picture of every step](docs/INSTALL.md)**: other ways to install, checking the file, updating, a new PC and removing it.
+**[The whole guide, with a picture of every step](docs/StillCue_Install_en.pdf)**: other ways to install, checking the file, updating, a new PC and removing it.
 
 ## What is inside
 Eleven subjects. Each one has a short film, and every feature its own picture and explanation.
@@ -392,7 +394,7 @@ Change the desktop, the island and the dock together, or each one alone.
 
 > One click and it is on your desktop, or on the island.
 
-- 32 of our own, drawn on your PC at the size of your screen, without the internet.
+- 60 moving scenes and 88 calm designs of our own, drawn on your PC at the size of your screen, without the internet.
 - 18 sections with over 140 subjects: nature, mosques and history, animals, football, anime, cars, 41 heroes and more, or your own pictures.
 - Pictures of 2560 pixels and wider come first, marked 2K or 4K.
 - A box that finds any wallpaper by name, in English or Arabic.
@@ -931,7 +933,7 @@ Nothing here is forced on you. Each feature has a switch, and the pages are in t
 ### A switch for everything
 <p align="center"><a href="docs/img/en/settings-extras.webp"><img src="docs/img/en/settings-extras.webp" alt="A switch for everything" width="88%"></a></p>
 
-> 42 extras on one page. What you turn off leaves the island and Settings and stops working, until you want it back.
+> 41 extras on one page. What you turn off leaves the island and Settings and stops working, until you want it back.
 
 - Show all of them, the new ones, those that are on, or those that are off.
 - What you turn on shows itself at once, and the tab Your features holds everything that is on, ready to press.

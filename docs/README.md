@@ -2,7 +2,7 @@
 
 | English | العربية | What is in it |
 |---|---|---|
-| [Install](INSTALL.md) | [التسطيب](INSTALL.ar.md) | Every step with a picture, other ways, updating and removing |
+| [Install (PDF)](StillCue_Install_en.pdf) | [دليل التثبيت (PDF)](StillCue_Install_ar.pdf) | Every step with a picture, other ways, updating and removing |
 | [All features](FEATURES.md) | [كل الميزات](FEATURES.ar.md) | Each feature: what it does, how to use it, and its pictures |
 | [Videos](VIDEOS.md) | [الفيديوهات](VIDEOS.ar.md) | Twelve short films |
 | [Themes](THEMES.md) | [الثيمات](THEMES.ar.md) | All of the ready themes |

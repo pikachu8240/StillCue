@@ -1,4 +1,4 @@
-[Home](../README.md) · [Install](INSTALL.md) · [Features](FEATURES.md) · [Videos](VIDEOS.md) · [Themes](THEMES.md) · [Settings](SETTINGS.md) · **Reference** · [About](ABOUT.md) · [Privacy](PRIVACY.md) · [العربية](REFERENCE.ar.md)
+[Home](../README.md) · [PDF guide](StillCue_Guide_en.pdf) · [Install](StillCue_Install_en.pdf) · [Features](FEATURES.md) · [Videos](VIDEOS.md) · [Themes](THEMES.md) · [Settings](SETTINGS.md) · **Reference** · [About](ABOUT.md) · [Privacy](PRIVACY.md) · [العربية](REFERENCE.ar.md)
 
 # Reference
 The complete lists behind the features: shortcuts, orders, rules and kinds of files.

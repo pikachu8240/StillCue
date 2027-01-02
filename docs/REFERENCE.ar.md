@@ -1,6 +1,6 @@
 <div dir="rtl">
 
-[الرئيسية](../README.ar.md) · [التسطيب](INSTALL.ar.md) · [الميزات](FEATURES.ar.md) · [الفيديوهات](VIDEOS.ar.md) · [الثيمات](THEMES.ar.md) · [الإعدادات](SETTINGS.ar.md) · **المرجع** · [عن البرنامج](ABOUT.ar.md) · [الخصوصية](PRIVACY.ar.md) · [English](REFERENCE.md)
+[الرئيسية](../README.ar.md) · [الدليل PDF](StillCue_Guide_ar.pdf) · [التسطيب](StillCue_Install_ar.pdf) · [الميزات](FEATURES.ar.md) · [الفيديوهات](VIDEOS.ar.md) · [الثيمات](THEMES.ar.md) · [الإعدادات](SETTINGS.ar.md) · **المرجع** · [عن البرنامج](ABOUT.ar.md) · [الخصوصية](PRIVACY.ar.md) · [English](REFERENCE.md)
 
 # المرجع
 القوايم الكاملة اللي ورا الميزات: الاختصارات، والأوامر، والقواعد، وأنواع الملفات.

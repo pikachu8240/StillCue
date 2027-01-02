@@ -1,6 +1,6 @@
 <div dir="rtl">
 
-[الرئيسية](../README.ar.md) · [التسطيب](INSTALL.ar.md) · [الميزات](FEATURES.ar.md) · [الفيديوهات](VIDEOS.ar.md) · **الثيمات** · [الإعدادات](SETTINGS.ar.md) · [المرجع](REFERENCE.ar.md) · [عن البرنامج](ABOUT.ar.md) · [الخصوصية](PRIVACY.ar.md) · [English](THEMES.md)
+[الرئيسية](../README.ar.md) · [الدليل PDF](StillCue_Guide_ar.pdf) · [التسطيب](StillCue_Install_ar.pdf) · [الميزات](FEATURES.ar.md) · [الفيديوهات](VIDEOS.ar.md) · **الثيمات** · [الإعدادات](SETTINGS.ar.md) · [المرجع](REFERENCE.ar.md) · [عن البرنامج](ABOUT.ar.md) · [الخصوصية](PRIVACY.ar.md) · [English](THEMES.md)
 
 # الثيمات
 136 ثيم جاهز، بيتغيروا بضغطة من (الإعدادات، المظهر والثيمات)، والجزيرة والبار بيتلونوا مع بعض.

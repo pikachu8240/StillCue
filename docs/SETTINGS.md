@@ -1,4 +1,4 @@
-[Home](../README.md) · [Install](INSTALL.md) · [Features](FEATURES.md) · [Videos](VIDEOS.md) · [Themes](THEMES.md) · **Settings** · [Reference](REFERENCE.md) · [About](ABOUT.md) · [Privacy](PRIVACY.md) · [العربية](SETTINGS.ar.md)
+[Home](../README.md) · [PDF guide](StillCue_Guide_en.pdf) · [Install](StillCue_Install_en.pdf) · [Features](FEATURES.md) · [Videos](VIDEOS.md) · [Themes](THEMES.md) · **Settings** · [Reference](REFERENCE.md) · [About](ABOUT.md) · [Privacy](PRIVACY.md) · [العربية](SETTINGS.ar.md)
 
 # Settings
 36 pages. Any feature can be turned off and any shortcut changed. Open them with the gear on the island.
@@ -9,12 +9,12 @@ Languages, starting with Windows, which screen, and what the closed island shows
 <p><img src="img/en/settings-general.webp" alt="General and language" width="78%"></p>
 
 ## Extras
-A switch for each of the 42 extras.
+A switch for each of the 41 extras.
 
 <p><img src="img/en/settings-extras.webp" alt="Extras" width="78%"></p>
 
 ## Appearance and themes
-Themes in nine families, glass, colours, sizes, font, and the design of the island itself.
+Themes in thirteen families, glass, colours, sizes, font, and the design of the island itself.
 
 <p><img src="img/en/settings-look.webp" alt="Appearance and themes" width="78%"></p>
 
@@ -257,8 +257,9 @@ The same list that the search inside Settings looks through.
 
 </details>
 
-<details><summary><b>Appearance and themes</b> (25)</summary>
+<details><summary><b>Appearance and themes</b> (26)</summary>
 
+- **Match everything to the wallpaper**: The island, the dock and the menus take their colours from your wallpaper and change with it. Picking a theme below turns this off.
 - **A picture of yours**
 - **Show it on the closed island too**: Off: it shows only when the island is open.
 - **Dim it while closed**
@@ -710,7 +711,7 @@ The same list that the search inside Settings looks through.
 - **Translation**: The words you translate, to the AI you linked or to MyMemory. Offline translation is downloaded from Hugging Face and sends no words
 - **Matches and prices**: Your team, to TheSportsDB. Prices from ExchangeRate-API and gold-api.com; nothing is sent
 - **Updates**: Asking GitHub for the newest version, once a day
-- **StillCue 1.4.2**: Made by Ahmed Hallawa. © 2026, all rights reserved.
+- **StillCue 1.4.3**: Made by Ahmed Hallawa. © 2026, all rights reserved.
 - **Terms**: For personal use. No warranty; not to be sold or published under another name.
 - **Licences and components**: The open components the program is built on: what each one does, and its licence.
 
@@ -718,7 +719,7 @@ The same list that the search inside Settings looks through.
 
 <details><summary><b>Updates</b> (3)</summary>
 
-- **StillCue 1.4.2**: Press to see if a newer version is out.
+- **StillCue 1.4.3**: Press to see if a newer version is out.
 - **Look by itself every day**: It only asks GitHub for the newest number, and sends nothing about you.
 - **All versions**
 

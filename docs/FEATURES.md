@@ -1,18 +1,20 @@
 <a id="top"></a>
 
-[Home](../README.md) · [Install](INSTALL.md) · **Features** · [Videos](VIDEOS.md) · [Themes](THEMES.md) · [Settings](SETTINGS.md) · [Reference](REFERENCE.md) · [About](ABOUT.md) · [Privacy](PRIVACY.md) · [العربية](FEATURES.ar.md)
+[Home](../README.md) · [PDF guide](StillCue_Guide_en.pdf) · [Install](StillCue_Install_en.pdf) · **Features** · [Videos](VIDEOS.md) · [Themes](THEMES.md) · [Settings](SETTINGS.md) · [Reference](REFERENCE.md) · [About](ABOUT.md) · [Privacy](PRIVACY.md) · [العربية](FEATURES.ar.md)
 
 # Everything StillCue does
 69 features, one at a time: what it does, how to use it, whether it needs the internet, and what each picture shows. The content of the pictures is made up.
 
-## New in 1.4.1
+## New in 1.4.3
+- **Match the wallpaper:** one switch, and the island, the dock and the menus take their colours from your wallpaper and change with it.
+- **Cinematic space:** close to a black hole in orange or blue, and a sunrise over the edge of a world, all moving.
 - **Favourite wallpapers:** a heart on any wallpaper, moving or still, and a Favourites section on the island that you swipe through; the desktop follows.
-- **Many more looks:** 136 themes in 13 groups, 88 island designs in 6 groups, and 57 moving wallpapers.
+- **Many more looks:** 136 themes in 13 groups, 88 island designs in 6 groups, and 60 moving wallpapers.
 - **Translation for the world:** 197 languages, with a search and a swap, and the language of your text is found by itself. One optional download gives 100 of them with no internet, on your PC.
 - **Space, moving:** a giant black hole with its light bent round it, the turning Earth, comets and a nebula, and a moving screen with the clock while you are away that locks the PC at the first touch.
 - **Small touches:** a curve of the sun's day, lyrics lifted into a window of their own, a new note with Ctrl+Alt+N, and a Try it button on every feature.
 - **Features page:** every feature as a card, with its switch, where to find it, and one press to use it. The closed island shows the time only, with the prayer countdown inside, and animated wallpapers move under the pointer.
-- **Many more wallpapers:** 57 moving scenes (space, nature, shapes, heritage and heroes of our own) and over 100 still pictures, all drawn on your PC, so they work without the internet. What you opened from the internet is kept, and shows again when you are offline.
+- **Many more wallpapers:** 60 moving scenes (space, nature, shapes, heritage and heroes of our own) and over 100 still pictures, all drawn on your PC, so they work without the internet. What you opened from the internet is kept, and shows again when you are offline.
 - **No more waiting:** downloads have a line of their own, so a slow connection no longer holds up pictures or the rest of the program. Sleep from the island no longer freezes it.
 - **Yours to set:** 12 or 24 hour clock everywhere, a switch at the top of every feature's page, and the size of a minute of recording going by your own last one.
 
@@ -568,7 +570,7 @@ The weather is asked for every 20 minutes for the city you chose, never your rea
 
 **What it does**
 
-- 32 of our own, drawn on your PC at the size of your screen, without the internet.
+- 60 moving scenes and 88 calm designs of our own, drawn on your PC at the size of your screen, without the internet.
 - 18 sections with over 140 subjects: nature, mosques and history, animals, football, anime, cars, 41 heroes and more, or your own pictures.
 - Pictures of 2560 pixels and wider come first, marked 2K or 4K.
 - A box that finds any wallpaper by name, in English or Arabic.
@@ -1769,7 +1771,7 @@ A theme is five colours and a name. StillCue measures the contrast between the w
 
 <a id="f54"></a>
 ### 54. A switch for everything
-**42 extras on one page. What you turn off leaves the island and Settings and stops working, until you want it back.**
+**41 extras on one page. What you turn off leaves the island and Settings and stops working, until you want it back.**
 
 <p><img src="img/en/settings-extras.webp" alt="A switch for everything" width="86%"><br><sub>The switches, each with what it does and where to find it.</sub></p>
 

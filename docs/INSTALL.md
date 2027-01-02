@@ -1,7 +1,7 @@
-[Home](../README.md) · **Install** · [Features](FEATURES.md) · [Videos](VIDEOS.md) · [Themes](THEMES.md) · [Settings](SETTINGS.md) · [Reference](REFERENCE.md) · [About](ABOUT.md) · [Privacy](PRIVACY.md) · [العربية](INSTALL.ar.md)
+[Home](../README.md) · [PDF guide](StillCue_Guide_en.pdf) · **Install** · [Features](FEATURES.md) · [Videos](VIDEOS.md) · [Themes](THEMES.md) · [Settings](SETTINGS.md) · [Reference](REFERENCE.md) · [About](ABOUT.md) · [Privacy](PRIVACY.md) · [العربية](INSTALL.ar.md)
 
 # Install StillCue
-It takes about a minute. You need Windows 10 (2004 or newer) or Windows 11, 64-bit, and about 300 MB of space. No administrator rights, no account.
+It takes about a minute. You need Windows 10 (2004 or newer) or Windows 11, 64-bit, and about 400 MB of space. No administrator rights, no account.
 
 <p align="center"><a href="https://github.com/pikachu8240/StillCue/releases/latest/download/StillCue_Setup.exe"><img src="img/get-en.png" height="52" alt="Download for Windows"></a></p>
 
@@ -11,7 +11,7 @@ It takes about a minute. You need Windows 10 (2004 or newer) or Windows 11, 64-b
 ## Step by step
 
 ### 1. Download the file
-Press the button above, or take `StillCue_Setup.exe` from the [newest release](https://github.com/pikachu8240/StillCue/releases/latest). It is 81 MB. The two files named "Source code" beside it are added by GitHub and hold only these pages, so you do not need them.
+Press the button above, or take `StillCue_Setup.exe` from the [newest release](https://github.com/pikachu8240/StillCue/releases/latest). It is 92 MB. The two files named "Source code" beside it are added by GitHub and hold only these pages, so you do not need them.
 
 <a id="blue"></a>
 ### 2. Open it, and pass the blue window
@@ -89,7 +89,7 @@ Get-FileHash .\StillCue_Setup.exe -Algorithm SHA256
 
 <a id="update"></a>
 ## Update
-StillCue looks for a new version once a day and tells you. One press downloads it, checks it and installs it; your settings and lists stay. You can also ask for it in Settings, Updates, or run a newer installer over the old one.
+StillCue looks for a new version by itself every day. When one is out, the island says so, once a day until you update, and a red dot stays on the gear. Settings, Updates shows what is new and how big it is; one press downloads it, checks its SHA-256 and installs it, and your settings and lists stay. Only the version number is asked for, and nothing about you is sent. You can turn the daily check off, ask by hand, or run a newer installer over the old one.
 
 <p><img src="img/en/settings-update.webp" alt="Updates" width="78%"></p>
 

@@ -9,15 +9,15 @@
 
 <p align="center">تصميم وبرمجة <a href="https://www.linkedin.com/in/ahmedhallawa82"><b>Ahmed Hallawa</b></a></p>
 
-<p align="center"><a href="https://github.com/pikachu8240/StillCue/releases/latest/download/StillCue_Setup.exe"><img src="docs/img/btn-win-ar.png" width="260" alt="حمل لويندوز"></a> <a href="docs/INSTALL.ar.md"><img src="docs/img/btn-guide-ar.png" width="260" alt="دليل التسطيب بالصور"></a> <a href="docs/FEATURES.ar.md"><img src="docs/img/btn-features-ar.png" width="260" alt="كل المميزات"></a></p>
+<p align="center"><a href="https://github.com/pikachu8240/StillCue/releases/latest/download/StillCue_Setup.exe"><img src="docs/img/btn-win-ar.png" width="260" alt="حمل لويندوز"></a> <a href="docs/StillCue_Install_ar.pdf"><img src="docs/img/btn-guide-ar.png" width="260" alt="دليل التثبيت PDF"></a> <a href="docs/StillCue_Guide_ar.pdf"><img src="docs/img/btn-userguide-ar.png" width="260" alt="دليل الاستخدام PDF"></a> <a href="docs/FEATURES.ar.md"><img src="docs/img/btn-features-ar.png" width="260" alt="كل المميزات"></a></p>
 
-<p align="center"><a href="https://github.com/pikachu8240/StillCue/releases/latest"><img src="https://img.shields.io/github/v/release/pikachu8240/StillCue?display_name=release&label=version&color=4fa9ad" alt="version"></a> <a href="https://github.com/pikachu8240/StillCue/releases"><img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/pikachu8240/StillCue/main/docs/downloads-badge.json" alt="downloads"></a> <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-3d5566" alt="Windows 10 and 11"> <img src="https://img.shields.io/badge/languages-English%20%7C%20%D8%B9%D8%B1%D8%A8%D9%8A-7bb8a8" alt="English and Arabic"> <img src="https://img.shields.io/badge/price-free-d98f4e" alt="free"></p>
+<p align="center"><a href="https://github.com/pikachu8240/StillCue/releases/latest"><img src="https://img.shields.io/github/v/release/pikachu8240/StillCue?display_name=release&label=version&color=4fa9ad" alt="version"></a> <a href="https://github.com/pikachu8240/StillCue/releases"><img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/pikachu8240/StillCue/main/docs/downloads-badge.json" alt="downloads"></a> <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-3d5566" alt="Windows 10 and 11"> <img src="https://img.shields.io/badge/languages-EN%20%7C%20AR-7bb8a8" alt="English and Arabic"> <img src="https://img.shields.io/badge/price-free-d98f4e" alt="free"></p>
 
 <p align="center"><img src="docs/img/header-ar.webp" alt="ستيل كيو: جزيرة وبار لويندوز"></p>
 
-<p align="center"><a href="docs/INSTALL.ar.md">طريقة التسطيب</a> · <a href="docs/FEATURES.ar.md">كل الميزات</a> · <a href="docs/VIDEOS.ar.md">الفيديوهات</a> · <a href="docs/THEMES.ar.md">الثيمات</a> · <a href="docs/SETTINGS.ar.md">الإعدادات</a> · <a href="docs/PRIVACY.ar.md">الخصوصية</a> · <a href="CHANGELOG.md">الجديد</a></p>
+<p align="center"><a href="docs/StillCue_Guide_ar.pdf">دليل الاستخدام (PDF)</a> · <a href="docs/StillCue_Install_ar.pdf">طريقة التثبيت</a> · <a href="docs/FEATURES.ar.md">كل الميزات</a> · <a href="docs/VIDEOS.ar.md">الفيديوهات</a> · <a href="docs/THEMES.ar.md">الثيمات</a> · <a href="docs/SETTINGS.ar.md">الإعدادات</a> · <a href="docs/PRIVACY.ar.md">الخصوصية</a> · <a href="CHANGELOG.md">الجديد</a></p>
 
-<p align="center"><b><a href="https://github.com/pikachu8240/StillCue/raw/main/docs/videos/showcase-en.mp4">▶ اتفرج على الفيديو الكامل: كل الميزات بشرحها (8:31، من غير موسيقى)</a></b></p>
+<p align="center"><b><a href="https://github.com/pikachu8240/StillCue/raw/main/docs/videos/showcase-en.mp4">▶ اتفرج على الفيديو</a></b></p>
 
 ## إيه ده؟
 ستيل كيو بيحط جزيرة صغيرة فوق شاشة الويندوز، وبار تحت. الجزيرة بتعرض أهم حاجة دلوقتي: الأغنية، أو الصلاة الجاية، أو ماتش، أو مؤقت. حط الماوس عليها تفتح على 29 تاب فيهم أدوات كل يوم، فتستغنى عن برامج صغيرة كتير.
@@ -32,14 +32,16 @@
 | **خفيف** | حوالي 40 ميجا من الذاكرة وهو ساكت |
 | **خاص** | من غير حساب ولا تتبع. والصوت بيتكتب على جهازك |
 
-## الجديد في 1.4.1
+## الجديد في 1.4.3
+- **كل حاجة ماشية مع الخلفية:** زرار واحد، والجزيرة والبار والقوايم بياخدوا ألوان خلفيتك وبيتغيروا معاها.
+- **فضاء سينمائي:** قرب ثقب أسود برتقالي أو أزرق، وشروق على حافة كوكب، وكلهم بيتحركوا.
 - **خلفيات مفضلة:** قلب على أي خلفية، متحركة أو ثابتة، وقسم للمفضلة في الجزيرة تقلّب فيه بالسحب وسطح المكتب يتغير معاك.
-- **أشكال أكتر بكتير:** 136 ثيم في 13 قسم، و88 تصميم للجزيرة في 6 أقسام، و57 خلفية متحركة.
+- **أشكال أكتر بكتير:** 136 ثيم في 13 قسم، و88 تصميم للجزيرة في 6 أقسام، و60 خلفية متحركة.
 - **ترجمة لكل العالم:** 197 لغة بالبحث وزرار تبديل، ولغة كلامك بتتعرف لوحدها. وبتحميلة واحدة اختيارية 100 لغة منهم بتشتغل من غير نت على جهازك.
 - **الفضاء بيتحرك:** ثقب أسود ضخم بنوره الملفوف حواليه، والأرض بتلف، ومذنبات وسديم، وشاشة متحركة بالساعة وأنت بعيد بتقفل الجهاز مع أول لمسة.
 - **لمسات صغيرة:** منحنى يوم الشمس، وكلمات الأغنية في شباك لوحدها، وملاحظة جديدة بـ Ctrl+Alt+N، وزرار جربها على كل ميزة.
 - **تاب المزايا بشكل جديد:** كل ميزة في كارت بمفتاحها ومكانها، وضغطة تشغلها. والجزيرة المقفولة فيها الوقت بس، والعد التنازلي للصلاة جواها، والخلفيات المتحركة بتتحرك تحت الماوس.
-- **خلفيات أكتر بكتير:** 57 مشهد متحرك (فضاء وطبيعة وأشكال وتراث وأبطال من رسمنا) وأكتر من 100 صورة ثابتة، كلها بتترسم على جهازك فبتشتغل من غير نت. واللي فتحته من النت بيتحفظ، ويظهر تاني وانت من غير نت.
+- **خلفيات أكتر بكتير:** 60 مشهد متحرك (فضاء وطبيعة وأشكال وتراث وأبطال من رسمنا) وأكتر من 100 صورة ثابتة، كلها بتترسم على جهازك فبتشتغل من غير نت. واللي فتحته من النت بيتحفظ، ويظهر تاني وانت من غير نت.
 - **من غير تعليق:** التحميل من النت بقى له طابور لوحده، فالنت البطيء مبقاش يوقف الصور ولا باقي البرنامج. والنوم من الجزيرة مبقاش يعلقها.
 - **على مزاجك:** الساعة 12 أو 24 في كل مكان، ومفتاح إيقاف فوق صفحة كل ميزة، وحجم دقيقة التسجيل على حسب آخر تسجيل ليك.
 
@@ -71,11 +73,11 @@
 [كل التغييرات، نسخة بنسخة](CHANGELOG.md).
 
 ## التسطيب في 3 خطوات
-1. **حمل** [<code dir="ltr">StillCue_Setup.exe</code>](https://github.com/pikachu8240/StillCue/releases/latest/download/StillCue_Setup.exe) (81 ميجا) وافتحه. ويندوز 10 أو 11، نسخة 64-bit.
-2. **عدّي الشاشة الزرقا** لو ظهرت: More info وبعدها Run anyway. [بتظهر ليه](docs/INSTALL.ar.md#blue).
+1. **حمل** [<code dir="ltr">StillCue_Setup.exe</code>](https://github.com/pikachu8240/StillCue/releases/latest/download/StillCue_Setup.exe) (92 ميجا) وافتحه. ويندوز 10 أو 11، نسخة 64-bit.
+2. **عدّي الشاشة الزرقا** لو ظهرت: More info وبعدها Run anyway. [بتظهر ليه](docs/StillCue_Install_ar.pdf).
 3. **اضغط التالي، تثبيت، إنهاء**، وبعدها اختار الشكل واللغة.
 
-**[الدليل كامل، بصورة لكل خطوة](docs/INSTALL.ar.md)**: طرق تانية للتسطيب، ومراجعة الملف، والتحديث، والنقل لجهاز جديد، والمسح.
+**[الدليل كامل، بصورة لكل خطوة](docs/StillCue_Install_ar.pdf)**: طرق تانية للتسطيب، ومراجعة الملف، والتحديث، والنقل لجهاز جديد، والمسح.
 
 ## فيه إيه
 11 موضوع. كل واحد ليه فيديو قصير، وكل ميزة ليها صورتها وشرحها.
@@ -109,7 +111,7 @@
 
 - بتختفي لوحدها في الألعاب والأفلام، وبتبقى خط رفيع لما تكبر أي نافذة.
 - بتبقى معلقة من فوق أو عايمة، وعلى الشاشة الأساسية أو مع الماوس.
-- تصميم للجزيرة نفسها: 32 جاهزين، أو أي صورة من عندك، وتعتيمه على كيفك.
+- تصميم للجزيرة نفسها: 88 جاهزين، أو أي صورة من عندك، وتعتيمه على كيفك.
 
 <a href="docs/FEATURES.ar.md#f2">تفاصيل أكتر</a>
 
@@ -394,7 +396,7 @@
 
 > من الجزيرة أو من الإعدادات، وبضغطة تبقى خلفية الشاشة.
 
-- 32 خلفية من البرنامج نفسه، بتترسم على مقاس شاشتك من غير نت.
+- 60 مشهد متحرك و88 تصميم هادي من البرنامج نفسه، بتترسم على مقاس شاشتك من غير نت.
 - 18 قسم فيهم أكتر من 140 موضوع: مساجد وآثار وحيوانات وكورة وأنمي وتكنولوجيا وطيارات وفن، غير الطبيعة والبحر والعربيات و41 بطل خارق.
 - الصور من 2560 بكسل وأكبر بتيجي الأول، وعليها علامة 2K أو 4K. وأي صورة تتحط على الجزيرة كمان.
 - خانة بحث عن أي خلفية بالاسم، بالعربي أو الإنجليزي. وصورك أنت كمان.
@@ -935,7 +937,7 @@
 ### مفتاح لكل ميزة
 <p align="center"><a href="docs/img/ar/settings-extras.webp"><img src="docs/img/ar/settings-extras.webp" alt="مفتاح لكل ميزة" width="88%"></a></p>
 
-> 42 إضافة في صفحة واحدة. اللي تقفله بيختفي من الجزيرة ومن الإعدادات وبيبطل شغل، وترجعه في أي وقت.
+> 41 إضافة في صفحة واحدة. اللي تقفله بيختفي من الجزيرة ومن الإعدادات وبيبطل شغل، وترجعه في أي وقت.
 
 - ومنهم المهام على الموبايل، والدخول بحساب جوجل، والبحث في الإعدادات، وكروت سطح المكتب.
 - اللي تشغله بيوريك مكانه في لحظتها، وتاب (مزاياك) فيه كل الشغال جاهز بضغطة.

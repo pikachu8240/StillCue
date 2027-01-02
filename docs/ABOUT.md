@@ -1,4 +1,4 @@
-[Home](../README.md) · [Install](INSTALL.md) · [Features](FEATURES.md) · [Videos](VIDEOS.md) · [Themes](THEMES.md) · [Settings](SETTINGS.md) · [Reference](REFERENCE.md) · **About** · [Privacy](PRIVACY.md) · [العربية](ABOUT.ar.md)
+[Home](../README.md) · [PDF guide](StillCue_Guide_en.pdf) · [Install](StillCue_Install_en.pdf) · [Features](FEATURES.md) · [Videos](VIDEOS.md) · [Themes](THEMES.md) · [Settings](SETTINGS.md) · [Reference](REFERENCE.md) · **About** · [Privacy](PRIVACY.md) · [العربية](ABOUT.ar.md)
 
 # About StillCue
 StillCue is a program for Windows 10 and 11. It puts a small island at the top of the screen, like the one on an iPhone, and a dock at the bottom in place of the taskbar. The island shows what is happening now; rest the pointer on it and it opens into 29 tabs of everyday tools, in four groups: Home, My day, Tools and PC.
@@ -13,8 +13,8 @@ It is for people who jump between many small programs all day: a clipboard manag
 | Settings | 36 pages, with a search box; every tab and extra can be turned off |
 | Languages | Arabic and English, chosen separately for the island and the settings |
 | Shortcuts | 10, all of which can be changed |
-| Installer | 81 MB, and 264 MB once installed |
-| Memory | about 50 MB at rest, about 150 MB while open, and about 170 MB more while a moving wallpaper plays |
+| Installer | 92 MB, and about 330 MB once installed |
+| Memory | about 40 MB at rest, about 150 MB while open, and about 170 MB more while a moving wallpaper plays |
 | Processor | under 1 % at rest, a moving wallpaper included |
 | Opening | 0.24 s |
 

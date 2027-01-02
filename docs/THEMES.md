@@ -1,4 +1,4 @@
-[Home](../README.md) · [Install](INSTALL.md) · [Features](FEATURES.md) · [Videos](VIDEOS.md) · **Themes** · [Settings](SETTINGS.md) · [Reference](REFERENCE.md) · [About](ABOUT.md) · [Privacy](PRIVACY.md) · [العربية](THEMES.ar.md)
+[Home](../README.md) · [PDF guide](StillCue_Guide_en.pdf) · [Install](StillCue_Install_en.pdf) · [Features](FEATURES.md) · [Videos](VIDEOS.md) · **Themes** · [Settings](SETTINGS.md) · [Reference](REFERENCE.md) · [About](ABOUT.md) · [Privacy](PRIVACY.md) · [العربية](THEMES.ar.md)
 
 # Themes
 136 ready themes. One click in Settings, Appearance, and the island and the dock change together.

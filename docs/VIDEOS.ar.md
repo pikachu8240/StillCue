@@ -1,9 +1,9 @@
 <div dir="rtl">
 
-[الرئيسية](../README.ar.md) · [التسطيب](INSTALL.ar.md) · [الميزات](FEATURES.ar.md) · **الفيديوهات** · [الثيمات](THEMES.ar.md) · [الإعدادات](SETTINGS.ar.md) · [المرجع](REFERENCE.ar.md) · [عن البرنامج](ABOUT.ar.md) · [الخصوصية](PRIVACY.ar.md) · [English](VIDEOS.md)
+[الرئيسية](../README.ar.md) · [الدليل PDF](StillCue_Guide_ar.pdf) · [التسطيب](StillCue_Install_ar.pdf) · [الميزات](FEATURES.ar.md) · **الفيديوهات** · [الثيمات](THEMES.ar.md) · [الإعدادات](SETTINGS.ar.md) · [المرجع](REFERENCE.ar.md) · [عن البرنامج](ABOUT.ar.md) · [الخصوصية](PRIVACY.ar.md) · [English](VIDEOS.md)
 
 # ستيل كيو وهو شغال
-<p align="center"><b><a href="https://github.com/pikachu8240/StillCue/raw/main/docs/videos/showcase-en.mp4">▶ الفيديو الكامل: كل الميزات بشرحها بالإنجليزي (8:31، من غير موسيقى)</a></b></p>
+<p align="center"><b><a href="https://github.com/pikachu8240/StillCue/raw/main/docs/videos/showcase-en.mp4">▶ اتفرج على الفيديو</a></b></p>
 
 12 فيديو قصير، كل واحد عن حاجة واحدة. بيشتغلوا لوحدهم هنا، وتحت كل واحد رابط تحميله بجودة أعلى. المحتوى متألف.
 
