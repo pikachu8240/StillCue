@@ -15,7 +15,7 @@
 
 <p align="center"><a href="docs/INSTALL.md">How to install</a> · <a href="docs/FEATURES.md">All features</a> · <a href="docs/VIDEOS.md">Videos</a> · <a href="docs/THEMES.md">Themes</a> · <a href="docs/SETTINGS.md">Settings</a> · <a href="docs/PRIVACY.md">Privacy</a> · <a href="CHANGELOG.md">What is new</a></p>
 
-<p align="center"><b><a href="https://github.com/pikachu8240/StillCue/raw/main/docs/videos/showcase-en.mp4">▶ Watch the full video: every feature explained (4:09, 1080p)</a></b></p>
+<p align="center"><b><a href="https://github.com/pikachu8240/StillCue/raw/main/docs/videos/showcase-en.mp4">▶ Watch the full video: every feature explained (8:31, 1080p, narrated, no music)</a></b></p>
 
 ## What is it?
 StillCue puts a small living island at the top of your Windows screen, and a dock at the bottom. The island shows what matters now: the song, the next prayer, a match, a timer. Rest the pointer on it and it opens into 29 tabs of everyday tools, so you need fewer small programs.

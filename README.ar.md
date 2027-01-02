@@ -17,7 +17,7 @@
 
 <p align="center"><a href="docs/INSTALL.ar.md">طريقة التسطيب</a> · <a href="docs/FEATURES.ar.md">كل الميزات</a> · <a href="docs/VIDEOS.ar.md">الفيديوهات</a> · <a href="docs/THEMES.ar.md">الثيمات</a> · <a href="docs/SETTINGS.ar.md">الإعدادات</a> · <a href="docs/PRIVACY.ar.md">الخصوصية</a> · <a href="CHANGELOG.md">الجديد</a></p>
 
-<p align="center"><b><a href="https://github.com/pikachu8240/StillCue/raw/main/docs/videos/showcase-en.mp4">▶ اتفرج على الفيديو الكامل: كل الميزات بشرحها (4:09)</a></b></p>
+<p align="center"><b><a href="https://github.com/pikachu8240/StillCue/raw/main/docs/videos/showcase-en.mp4">▶ اتفرج على الفيديو الكامل: كل الميزات بشرحها (8:31، من غير موسيقى)</a></b></p>
 
 ## إيه ده؟
 ستيل كيو بيحط جزيرة صغيرة فوق شاشة الويندوز، وبار تحت. الجزيرة بتعرض أهم حاجة دلوقتي: الأغنية، أو الصلاة الجاية، أو ماتش، أو مؤقت. حط الماوس عليها تفتح على 29 تاب فيهم أدوات كل يوم، فتستغنى عن برامج صغيرة كتير.
