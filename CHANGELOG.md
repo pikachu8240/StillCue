@@ -3,6 +3,15 @@
 A new number in `stillcue/__init__.py` makes a new release on its own, with the tag `stillcue-NUMBER`.
 The numbers began again at 1.2.1 after 1.4; the older tags (`v1.0` to `v1.4`) are the first count.
 
+## 1.4.2 - 2027-01-02
+
+- **Favourite wallpapers**: a heart on any wallpaper, moving or still. The Favourites section shows them large; swipe, turn the wheel or press an arrow and the desktop changes. They can also change by themselves every hour, day or week.
+- **3D Earth removed**, with its city list. The turning Earth stays as a moving wallpaper.
+- **136 themes** (46 new), filed as Dark, Glass, Colours, Gradients, Light, Space, Nature, Neon and games, Egypt, Seasons, Well known, Heroes and your own.
+- **88 island designs** (24 new, with three new shapes: cut stone, sunburst and bubbles), now filed as Calm, Landscapes, Space, Shapes, Patterns and Heroes.
+- **57 moving wallpapers** (11 new): eclipse, Milky Way, waterfall, hot air balloons, beach, ribbons of light, neon mountains, kaleidoscope, hex pulse, minarets at night and a felucca on the Nile.
+- The opened island no longer shows Claude's limits beside the prayer countdown; they stay on the AI page.
+
 ## 1.4.1 - 2027-01-02
 
 - **Translation between the world's languages**: pick the language to translate from and into, out of 197, with a search; the language of the text is found by itself, and one press swaps the two.

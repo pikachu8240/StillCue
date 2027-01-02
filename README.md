@@ -9,7 +9,7 @@
 
 <p align="center"><a href="https://github.com/pikachu8240/StillCue/releases/latest/download/StillCue_Setup.exe"><img src="docs/img/btn-win-en.png" width="260" alt="Download for Windows"></a> <a href="docs/INSTALL.md"><img src="docs/img/btn-guide-en.png" width="260" alt="Install guide with pictures"></a> <a href="docs/FEATURES.md"><img src="docs/img/btn-features-en.png" width="260" alt="All features"></a></p>
 
-<p align="center"><a href="https://github.com/pikachu8240/StillCue/releases/latest"><img src="https://img.shields.io/github/v/release/pikachu8240/StillCue?display_name=release&label=version&color=4fa9ad" alt="version"></a> <a href="https://github.com/pikachu8240/StillCue/releases"><img src="https://img.shields.io/github/downloads/pikachu8240/StillCue/total?color=4fa9ad" alt="downloads"></a> <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-3d5566" alt="Windows 10 and 11"> <img src="https://img.shields.io/badge/languages-English%20%7C%20%D8%B9%D8%B1%D8%A8%D9%8A-7bb8a8" alt="English and Arabic"> <img src="https://img.shields.io/badge/price-free-d98f4e" alt="free"></p>
+<p align="center"><a href="https://github.com/pikachu8240/StillCue/releases/latest"><img src="https://img.shields.io/github/v/release/pikachu8240/StillCue?display_name=release&label=version&color=4fa9ad" alt="version"></a> <a href="https://github.com/pikachu8240/StillCue/releases"><img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/pikachu8240/StillCue/main/docs/downloads-badge.json" alt="downloads"></a> <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-3d5566" alt="Windows 10 and 11"> <img src="https://img.shields.io/badge/languages-English%20%7C%20%D8%B9%D8%B1%D8%A8%D9%8A-7bb8a8" alt="English and Arabic"> <img src="https://img.shields.io/badge/price-free-d98f4e" alt="free"></p>
 
 <p align="center"><img src="docs/img/header-en.webp" alt="StillCue: a living island and dock for Windows"></p>
 
@@ -25,18 +25,19 @@ StillCue puts a small living island at the top of your Windows screen, and a doc
 | | |
 |---|---|
 | **69 features** | Each with its own switch: turn on what you need |
-| **90 themes** | Or your own colours. Words stay readable on every one |
+| **136 themes** | Or your own colours. Words stay readable on every one |
 | **2 languages** | Arabic and English, chosen separately for the island and the settings |
 | **Light** | About 40 MB of memory at rest |
 | **Private** | No account, no tracking. Speech is written down on your own PC |
 
 ## New in 1.4.1
+- **Favourite wallpapers:** a heart on any wallpaper, moving or still, and a Favourites section on the island that you swipe through; the desktop follows.
+- **Many more looks:** 136 themes in 13 groups, 88 island designs in 6 groups, and 57 moving wallpapers.
 - **Translation for the world:** 197 languages, with a search and a swap, and the language of your text is found by itself. One optional download gives 100 of them with no internet, on your PC.
-- **3D Earth:** turn it, zoom, press any place to fly there and see its local time, people, distance and weather, and set the view as your wallpaper.
 - **Space, moving:** a giant black hole with its light bent round it, the turning Earth, comets and a nebula, and a moving screen with the clock while you are away that locks the PC at the first touch.
 - **Small touches:** a curve of the sun's day, lyrics lifted into a window of their own, a new note with Ctrl+Alt+N, and a Try it button on every feature.
-- **Features page:** every feature as a card, with its switch, where to find it, and one press to use it. The closed island shows the time only, with the countdown and Claude's limits inside, and animated wallpapers move under the pointer.
-- **Many more wallpapers:** 47 moving scenes (space, nature, shapes, heritage and heroes of our own) and over 100 still pictures, all drawn on your PC, so they work without the internet. What you opened from the internet is kept, and shows again when you are offline.
+- **Features page:** every feature as a card, with its switch, where to find it, and one press to use it. The closed island shows the time only, with the prayer countdown inside, and animated wallpapers move under the pointer.
+- **Many more wallpapers:** 57 moving scenes (space, nature, shapes, heritage and heroes of our own) and over 100 still pictures, all drawn on your PC, so they work without the internet. What you opened from the internet is kept, and shows again when you are offline.
 - **No more waiting:** downloads have a line of their own, so a slow connection no longer holds up pictures or the rest of the program. Sleep from the island no longer freezes it.
 - **Yours to set:** 12 or 24 hour clock everywhere, a switch at the top of every feature's page, and the size of a minute of recording going by your own last one.
 
@@ -83,7 +84,7 @@ Eleven subjects. Each one has a short film, and every feature its own picture an
 | **[Music](#music)** | Music, Floating lyrics |
 | **[Search and orders](#search)** | Search, One order for many things, Search everything, AI, My apps, Quick look |
 | **[Screen, recording and files](#screen)** | Capture and record, Convert and trim files, Draw on pictures, Long screenshot, File shelf, Mirror, Teleprompter |
-| **[Wallpapers and themes](#look)** | Wallpapers, 3D Earth, Away screen, Make your own theme |
+| **[Wallpapers and themes](#look)** | Wallpapers, Away screen, Favourite wallpapers, Make your own theme |
 | **[Your day](#day)** | My day, Calendar and reminders, To-do, Notes, Prayer times, Sun curve, Quick note, Widgets, Matches, Currencies and gold, Google sign-in |
 | **[Words and voice](#words)** | Translate anything, Meetings, Captions, Voice typing, Text shortcuts |
 | **[Your PC](#pc)** | Quick controls, Clipboard, Window layouts, Data usage, Rules: when this, do that, Modes, Modes by themselves, Task manager, Screen time, PC guard, Clean-up, Battery health, Tidy Downloads, Power |
@@ -190,7 +191,7 @@ The words of the song, anywhere on the screen.
 
 - Press Float lyrics in the Music tab, then drag the window.
 
-<a href="docs/FEATURES.md#f62">More about it</a>
+<a href="docs/FEATURES.md#f61">More about it</a>
 
 </td>
 <td width="56%" valign="top"><a href="docs/img/en/float.webp"><img src="docs/img/en/float.webp" alt="Floating lyrics" width="100%"></a></td>
@@ -400,16 +401,6 @@ Change the desktop, the island and the dock together, or each one alone.
 
 <a href="docs/FEATURES.md#f14">More about it</a>
 
-### 3D Earth
-<p align="center"><a href="docs/img/en/globe.webp"><img src="docs/img/en/globe.webp" alt="3D Earth" width="88%"></a></p>
-
-> Turn the planet, and press any place to fly down to it.
-
-- Its local time, people, distance from you, weather and prayer times.
-- Search a city in Arabic or English, set the view as your wallpaper, or open the place in OpenStreetMap.
-
-<a href="docs/FEATURES.md#f59">More about it</a>
-
 ### Away screen
 <p align="center"><a href="docs/img/en/away.webp"><img src="docs/img/en/away.webp" alt="Away screen" width="88%"></a></p>
 
@@ -418,7 +409,17 @@ Change the desktop, the island and the dock together, or each one alone.
 - A black hole, the turning Earth, comets, a nebula or meteors.
 - The first touch locks the PC.
 
-<a href="docs/FEATURES.md#f60">More about it</a>
+<a href="docs/FEATURES.md#f59">More about it</a>
+
+### Favourite wallpapers
+<p align="center"><a href="docs/img/en/wallpapers-fav.webp"><img src="docs/img/en/wallpapers-fav.webp" alt="Favourite wallpapers" width="88%"></a></p>
+
+> Put a heart on the ones you like, and swipe between them.
+
+- Moving and still wallpapers together, in the Favourites section of the Wallpapers tab.
+- Swipe, turn the wheel or press an arrow; the desktop follows.
+
+<a href="docs/FEATURES.md#f63">More about it</a>
 
 ### Make your own theme
 <p align="center"><a href="docs/img/en/settings-studio.webp"><img src="docs/img/en/settings-studio.webp" alt="Make your own theme" width="88%"></a></p>
@@ -430,7 +431,7 @@ Change the desktop, the island and the dock together, or each one alone.
 
 <a href="docs/FEATURES.md#f53">More about it</a>
 
-### 90 ready themes
+### 136 ready themes
 Twelve of them are here. The rest are on [their own page](docs/THEMES.md).
 
 <p align="center"><a href="docs/THEMES.md"><img src="docs/img/themes.webp" width="88%" alt="Twelve of the themes"></a></p>
@@ -528,7 +529,7 @@ Where the sun is now.
 
 - How long until it sets or rises, in Prayer times, Today and Widgets.
 
-<a href="docs/FEATURES.md#f61">More about it</a>
+<a href="docs/FEATURES.md#f60">More about it</a>
 
 </td>
 <td width="56%" valign="top"><a href="docs/img/en/prayer.webp"><img src="docs/img/en/prayer.webp" alt="Sun curve" width="100%"></a></td>
@@ -543,7 +544,7 @@ One shortcut opens a new note.
 
 - `Ctrl+Alt+N` from any program.
 
-<a href="docs/FEATURES.md#f63">More about it</a>
+<a href="docs/FEATURES.md#f62">More about it</a>
 
 </td>
 </tr></table>

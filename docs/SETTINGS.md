@@ -209,10 +209,9 @@ The same list that the search inside Settings looks through.
 
 </details>
 
-<details><summary><b>Extras</b> (44)</summary>
+<details><summary><b>Extras</b> (43)</summary>
 
 - **Hello greeting**: Says hello when you open the PC, and welcome back after, written out before your eyes.
-- **3D Earth**: Turn the Earth, press a place to fly there and see its time and weather, and set it as wallpaper.
 - **Away screen**: A moving picture with the clock while you are away; the first touch locks the PC.
 - **Snap by dragging**: Drag a window to the top middle: arrangements appear, and you drop it in the place you want.
 - **Headphone and phone battery**: Their charge on the island and the dock as soon as they connect.
@@ -288,9 +287,8 @@ The same list that the search inside Settings looks through.
 
 </details>
 
-<details><summary><b>Windows wallpapers</b> (9)</summary>
+<details><summary><b>Windows wallpapers</b> (8)</summary>
 
-- **3D Earth**: Turn it, and press any place to fly there and see about it.
 - **On**: When you leave the PC with no film or song, a moving picture and the clock appear.
 - **Appears after**
 - **Scene**
@@ -712,7 +710,7 @@ The same list that the search inside Settings looks through.
 - **Translation**: The words you translate, to the AI you linked or to MyMemory. Offline translation is downloaded from Hugging Face and sends no words
 - **Matches and prices**: Your team, to TheSportsDB. Prices from ExchangeRate-API and gold-api.com; nothing is sent
 - **Updates**: Asking GitHub for the newest version, once a day
-- **StillCue 1.4.1**: Made by Ahmed Hallawa. © 2026, all rights reserved.
+- **StillCue 1.4.2**: Made by Ahmed Hallawa. © 2026, all rights reserved.
 - **Terms**: For personal use. No warranty; not to be sold or published under another name.
 - **Licences and components**: The open components the program is built on: what each one does, and its licence.
 
@@ -720,7 +718,7 @@ The same list that the search inside Settings looks through.
 
 <details><summary><b>Updates</b> (3)</summary>
 
-- **StillCue 1.4.1**: Press to see if a newer version is out.
+- **StillCue 1.4.2**: Press to see if a newer version is out.
 - **Look by itself every day**: It only asks GitHub for the newest number, and sends nothing about you.
 - **All versions**
 

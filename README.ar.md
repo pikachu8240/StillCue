@@ -11,7 +11,7 @@
 
 <p align="center"><a href="https://github.com/pikachu8240/StillCue/releases/latest/download/StillCue_Setup.exe"><img src="docs/img/btn-win-ar.png" width="260" alt="حمل لويندوز"></a> <a href="docs/INSTALL.ar.md"><img src="docs/img/btn-guide-ar.png" width="260" alt="دليل التسطيب بالصور"></a> <a href="docs/FEATURES.ar.md"><img src="docs/img/btn-features-ar.png" width="260" alt="كل المميزات"></a></p>
 
-<p align="center"><a href="https://github.com/pikachu8240/StillCue/releases/latest"><img src="https://img.shields.io/github/v/release/pikachu8240/StillCue?display_name=release&label=version&color=4fa9ad" alt="version"></a> <a href="https://github.com/pikachu8240/StillCue/releases"><img src="https://img.shields.io/github/downloads/pikachu8240/StillCue/total?color=4fa9ad" alt="downloads"></a> <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-3d5566" alt="Windows 10 and 11"> <img src="https://img.shields.io/badge/languages-English%20%7C%20%D8%B9%D8%B1%D8%A8%D9%8A-7bb8a8" alt="English and Arabic"> <img src="https://img.shields.io/badge/price-free-d98f4e" alt="free"></p>
+<p align="center"><a href="https://github.com/pikachu8240/StillCue/releases/latest"><img src="https://img.shields.io/github/v/release/pikachu8240/StillCue?display_name=release&label=version&color=4fa9ad" alt="version"></a> <a href="https://github.com/pikachu8240/StillCue/releases"><img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/pikachu8240/StillCue/main/docs/downloads-badge.json" alt="downloads"></a> <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-3d5566" alt="Windows 10 and 11"> <img src="https://img.shields.io/badge/languages-English%20%7C%20%D8%B9%D8%B1%D8%A8%D9%8A-7bb8a8" alt="English and Arabic"> <img src="https://img.shields.io/badge/price-free-d98f4e" alt="free"></p>
 
 <p align="center"><img src="docs/img/header-ar.webp" alt="ستيل كيو: جزيرة وبار لويندوز"></p>
 
@@ -27,18 +27,19 @@
 | | |
 |---|---|
 | **69 ميزة** | كل واحدة ليها مفتاح: شغل اللي يلزمك |
-| **90 ثيم** | أو ألوانك أنت. والكلام مقروء في كلهم |
+| **136 ثيم** | أو ألوانك أنت. والكلام مقروء في كلهم |
 | **لغتين** | عربي وإنجليزي، وتقدر تخلي الجزيرة بلغة والإعدادات بلغة |
 | **خفيف** | حوالي 40 ميجا من الذاكرة وهو ساكت |
 | **خاص** | من غير حساب ولا تتبع. والصوت بيتكتب على جهازك |
 
 ## الجديد في 1.4.1
+- **خلفيات مفضلة:** قلب على أي خلفية، متحركة أو ثابتة، وقسم للمفضلة في الجزيرة تقلّب فيه بالسحب وسطح المكتب يتغير معاك.
+- **أشكال أكتر بكتير:** 136 ثيم في 13 قسم، و88 تصميم للجزيرة في 6 أقسام، و57 خلفية متحركة.
 - **ترجمة لكل العالم:** 197 لغة بالبحث وزرار تبديل، ولغة كلامك بتتعرف لوحدها. وبتحميلة واحدة اختيارية 100 لغة منهم بتشتغل من غير نت على جهازك.
-- **الكرة الأرضية 3D:** لفها وقرب، ودوس على أي مكان تطير له وتشوف ساعته وسكانه وبعده وطقسه، وخلي المنظر خلفية.
 - **الفضاء بيتحرك:** ثقب أسود ضخم بنوره الملفوف حواليه، والأرض بتلف، ومذنبات وسديم، وشاشة متحركة بالساعة وأنت بعيد بتقفل الجهاز مع أول لمسة.
 - **لمسات صغيرة:** منحنى يوم الشمس، وكلمات الأغنية في شباك لوحدها، وملاحظة جديدة بـ Ctrl+Alt+N، وزرار جربها على كل ميزة.
-- **تاب المزايا بشكل جديد:** كل ميزة في كارت بمفتاحها ومكانها، وضغطة تشغلها. والجزيرة المقفولة فيها الوقت بس، والعد التنازلي للصلاة وحدود Claude جواها، والخلفيات المتحركة بتتحرك تحت الماوس.
-- **خلفيات أكتر بكتير:** 47 مشهد متحرك (فضاء وطبيعة وأشكال وتراث وأبطال من رسمنا) وأكتر من 100 صورة ثابتة، كلها بتترسم على جهازك فبتشتغل من غير نت. واللي فتحته من النت بيتحفظ، ويظهر تاني وانت من غير نت.
+- **تاب المزايا بشكل جديد:** كل ميزة في كارت بمفتاحها ومكانها، وضغطة تشغلها. والجزيرة المقفولة فيها الوقت بس، والعد التنازلي للصلاة جواها، والخلفيات المتحركة بتتحرك تحت الماوس.
+- **خلفيات أكتر بكتير:** 57 مشهد متحرك (فضاء وطبيعة وأشكال وتراث وأبطال من رسمنا) وأكتر من 100 صورة ثابتة، كلها بتترسم على جهازك فبتشتغل من غير نت. واللي فتحته من النت بيتحفظ، ويظهر تاني وانت من غير نت.
 - **من غير تعليق:** التحميل من النت بقى له طابور لوحده، فالنت البطيء مبقاش يوقف الصور ولا باقي البرنامج. والنوم من الجزيرة مبقاش يعلقها.
 - **على مزاجك:** الساعة 12 أو 24 في كل مكان، ومفتاح إيقاف فوق صفحة كل ميزة، وحجم دقيقة التسجيل على حسب آخر تسجيل ليك.
 
@@ -85,7 +86,7 @@
 | **[الموسيقى](#music)** | الموسيقى، كلمات طايرة |
 | **[البحث والأوامر](#search)** | البحث، أمر واحد يعمل كل حاجة، البحث في كل حاجة، الذكاء الاصطناعي، برامجي، النظرة السريعة |
 | **[الشاشة والتسجيل والملفات](#screen)** | الأدوات: تصوير وتسجيل، الأدوات: تحويل الملفات وقصها، الرسم على الصور، صورة طويلة للشاشة، رف الملفات، المراية، الملقن |
-| **[الخلفيات والثيمات](#look)** | الخلفيات، الكرة الأرضية 3D، شاشة متحركة وأنت بعيد، اعمل ثيم بنفسك |
+| **[الخلفيات والثيمات](#look)** | الخلفيات، شاشة متحركة وأنت بعيد، خلفيات مفضلة، اعمل ثيم بنفسك |
 | **[يومك](#day)** | ملخص الصبح، التقويم والتذكيرات، المهام، الملاحظات، مواقيت الصلاة، منحنى الشمس، ملاحظة بزرار، الأدوات السريعة، الماتشات، الدولار والدهب، الدخول بحساب جوجل |
 | **[الكلام والصوت](#words)** | ترجمة من أي مكان، ملخص الاجتماعات، كابشن للفيديو، الكتابة بالصوت، اختصارات الكتابة |
 | **[جهازك](#pc)** | التحكم السريع، الحافظة، ترتيب الشبابيك، استهلاك النت، قواعد: لما كذا اعمل كذا، أوضاع بضغطة، أوضاع أوتوماتيك، أداء الجهاز، وقت الشاشة، حارس الجهاز، تنضيف الجهاز، صحة البطارية، ترتيب التنزيلات، الطاقة |
@@ -192,7 +193,7 @@
 
 - اضغط ارفع الكلمات في تاب الموسيقى، واسحب الشباك.
 
-<a href="docs/FEATURES.ar.md#f62">تفاصيل أكتر</a>
+<a href="docs/FEATURES.ar.md#f61">تفاصيل أكتر</a>
 
 </td>
 <td width="56%" valign="top"><a href="docs/img/ar/float.webp"><img src="docs/img/ar/float.webp" alt="كلمات طايرة" width="100%"></a></td>
@@ -402,16 +403,6 @@
 
 <a href="docs/FEATURES.ar.md#f14">تفاصيل أكتر</a>
 
-### الكرة الأرضية 3D
-<p align="center"><a href="docs/img/ar/globe.webp"><img src="docs/img/ar/globe.webp" alt="الكرة الأرضية 3D" width="88%"></a></p>
-
-> لف الكوكب، ودوس على أي مكان تطير له.
-
-- ساعته هناك، وعدد سكانه، وبعده عنك، وطقسه، ومواقيت صلاته.
-- دور على مدينة بالعربي أو الإنجليزي، وخلي المنظر خلفية، أو افتح المكان في OpenStreetMap.
-
-<a href="docs/FEATURES.ar.md#f59">تفاصيل أكتر</a>
-
 ### شاشة متحركة وأنت بعيد
 <p align="center"><a href="docs/img/ar/away.webp"><img src="docs/img/ar/away.webp" alt="شاشة متحركة وأنت بعيد" width="88%"></a></p>
 
@@ -420,7 +411,17 @@
 - ثقب أسود، أو الأرض بتلف، أو مذنبات، أو سديم، أو شهب.
 - أول لمسة بتقفل الجهاز.
 
-<a href="docs/FEATURES.ar.md#f60">تفاصيل أكتر</a>
+<a href="docs/FEATURES.ar.md#f59">تفاصيل أكتر</a>
+
+### خلفيات مفضلة
+<p align="center"><a href="docs/img/ar/wallpapers-fav.webp"><img src="docs/img/ar/wallpapers-fav.webp" alt="خلفيات مفضلة" width="88%"></a></p>
+
+> قلب على اللي يعجبك، وقلّب بينهم بالسحب.
+
+- المتحرك والثابت مع بعض في قسم المفضلة بتاب الخلفيات.
+- اسحب أو لف العجلة أو اضغط سهم، وسطح المكتب يتغير معاك.
+
+<a href="docs/FEATURES.ar.md#f63">تفاصيل أكتر</a>
 
 ### اعمل ثيم بنفسك
 <p align="center"><a href="docs/img/ar/settings-studio.webp"><img src="docs/img/ar/settings-studio.webp" alt="اعمل ثيم بنفسك" width="88%"></a></p>
@@ -433,7 +434,7 @@
 
 <a href="docs/FEATURES.ar.md#f53">تفاصيل أكتر</a>
 
-### 90 ثيم جاهز
+### 136 ثيم جاهز
 12 منهم هنا، والباقي في [صفحتهم](docs/THEMES.ar.md).
 
 <p align="center"><a href="docs/THEMES.ar.md"><img src="docs/img/themes.webp" width="88%" alt="12 ثيم منهم"></a></p>
@@ -531,7 +532,7 @@
 
 - الغروب أو الشروق بعد قد إيه، في تاب الصلاة وملخص اليوم والأدوات السريعة.
 
-<a href="docs/FEATURES.ar.md#f61">تفاصيل أكتر</a>
+<a href="docs/FEATURES.ar.md#f60">تفاصيل أكتر</a>
 
 </td>
 <td width="56%" valign="top"><a href="docs/img/ar/prayer.webp"><img src="docs/img/ar/prayer.webp" alt="منحنى الشمس" width="100%"></a></td>
@@ -546,7 +547,7 @@
 
 - Ctrl+Alt+N من أي برنامج.
 
-<a href="docs/FEATURES.ar.md#f63">تفاصيل أكتر</a>
+<a href="docs/FEATURES.ar.md#f62">تفاصيل أكتر</a>
 
 </td>
 </tr></table>

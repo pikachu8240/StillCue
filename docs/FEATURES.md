@@ -6,12 +6,13 @@
 69 features, one at a time: what it does, how to use it, whether it needs the internet, and what each picture shows. The content of the pictures is made up.
 
 ## New in 1.4.1
+- **Favourite wallpapers:** a heart on any wallpaper, moving or still, and a Favourites section on the island that you swipe through; the desktop follows.
+- **Many more looks:** 136 themes in 13 groups, 88 island designs in 6 groups, and 57 moving wallpapers.
 - **Translation for the world:** 197 languages, with a search and a swap, and the language of your text is found by itself. One optional download gives 100 of them with no internet, on your PC.
-- **3D Earth:** turn it, zoom, press any place to fly there and see its local time, people, distance and weather, and set the view as your wallpaper.
 - **Space, moving:** a giant black hole with its light bent round it, the turning Earth, comets and a nebula, and a moving screen with the clock while you are away that locks the PC at the first touch.
 - **Small touches:** a curve of the sun's day, lyrics lifted into a window of their own, a new note with Ctrl+Alt+N, and a Try it button on every feature.
-- **Features page:** every feature as a card, with its switch, where to find it, and one press to use it. The closed island shows the time only, with the countdown and Claude's limits inside, and animated wallpapers move under the pointer.
-- **Many more wallpapers:** 47 moving scenes (space, nature, shapes, heritage and heroes of our own) and over 100 still pictures, all drawn on your PC, so they work without the internet. What you opened from the internet is kept, and shows again when you are offline.
+- **Features page:** every feature as a card, with its switch, where to find it, and one press to use it. The closed island shows the time only, with the prayer countdown inside, and animated wallpapers move under the pointer.
+- **Many more wallpapers:** 57 moving scenes (space, nature, shapes, heritage and heroes of our own) and over 100 still pictures, all drawn on your PC, so they work without the internet. What you opened from the internet is kept, and shows again when you are offline.
 - **No more waiting:** downloads have a line of their own, so a slow connection no longer holds up pictures or the rest of the program. Sleep from the island no longer freezes it.
 - **Yours to set:** 12 or 24 hour clock everywhere, a switch at the top of every feature's page, and the size of a minute of recording going by your own last one.
 
@@ -120,11 +121,11 @@ To do, doing, done: drag a task across. To-do, Board.
 
 **New in 1.4**
 
-[59. 3D Earth](#f59) ·
-[60. Away screen](#f60) ·
-[61. Sun curve](#f61) ·
-[62. Floating lyrics](#f62) ·
-[63. Quick note](#f63)
+[59. Away screen](#f59) ·
+[60. Sun curve](#f60) ·
+[61. Floating lyrics](#f61) ·
+[62. Quick note](#f62) ·
+[63. Favourite wallpapers](#f63)
 
 ---
 
@@ -194,7 +195,7 @@ Each use has a list of pages and extras that go with it. The ones you picked are
 
 <p><img src="img/en/closed-record.webp" alt="The closed island" width="72%"><br><sub>A screen recording, with pause and stop.</sub></p>
 
-<p><img src="img/en/closed-design-1.webp" alt="The closed island" width="72%"><br><sub>One of its 32 designs.</sub></p>
+<p><img src="img/en/closed-design-1.webp" alt="The closed island" width="72%"><br><sub>One of its 88 designs.</sub></p>
 
 <p><img src="img/en/closed-design-2.webp" alt="The closed island" width="72%"><br><sub>Another design, in blue.</sub></p>
 
@@ -1919,36 +1920,7 @@ StillCue turns the mouse wheel a little, takes a picture, and finds the rows the
 Each has its switch in Settings, Extras.
 
 <a id="f59"></a>
-### 59. 3D Earth
-**Turn the planet, and press any place to fly down to it.**
-
-<p><img src="img/en/globe.webp" alt="3D Earth" width="86%"></p>
-
-**What it does**
-
-- Its local time, people, distance from you, weather and prayer times.
-- Search a city in Arabic or English, set the view as your wallpaper, or open the place in OpenStreetMap.
-
-**How to use it**
-
-1. Open the Wallpapers tab, or Settings, Windows wallpapers, and press 3D Earth.
-2. Drag to turn, wheel to zoom, press a place.
-3. Press Set as wallpaper to keep what you see.
-
-**Internet:** only for the weather of a pressed place.
-
-> Good to know: Drawn from one picture that ships with the program, so close up it is a map of countries and cities, not of streets.
-
-<details><summary>How it works</summary>
-
-The picture of the Earth and the cities are inside the program. Only the weather of a pressed place is asked from Open-Meteo.
-
-</details>
-
-<p><sub><a href="#top">Back to the list</a></sub></p>
-
-<a id="f60"></a>
-### 60. Away screen
+### 59. Away screen
 **A moving picture and the clock while you are away.**
 
 <p><img src="img/en/away.webp" alt="Away screen" width="86%"></p>
@@ -1976,8 +1948,8 @@ StillCue asks Windows how long the mouse and keyboard have been still, and cover
 
 <p><sub><a href="#top">Back to the list</a></sub></p>
 
-<a id="f61"></a>
-### 61. Sun curve
+<a id="f60"></a>
+### 60. Sun curve
 **Where the sun is now.**
 
 <p><img src="img/en/prayer.webp" alt="Sun curve" width="86%"></p>
@@ -2003,8 +1975,8 @@ Sunrise and sunset are worked out on your PC from the city's place.
 
 <p><sub><a href="#top">Back to the list</a></sub></p>
 
-<a id="f62"></a>
-### 62. Floating lyrics
+<a id="f61"></a>
+### 61. Floating lyrics
 **The words of the song, anywhere on the screen.**
 
 <p><img src="img/en/float.webp" alt="Floating lyrics" width="86%"></p>
@@ -2031,8 +2003,8 @@ The same words the Music tab shows, in a window that stays on top and takes no f
 
 <p><sub><a href="#top">Back to the list</a></sub></p>
 
-<a id="f63"></a>
-### 63. Quick note
+<a id="f62"></a>
+### 62. Quick note
 **One shortcut opens a new note.**
 
 <p><img src="img/en/notes.webp" alt="Quick note" width="86%"></p>
@@ -2053,6 +2025,35 @@ The same words the Music tab shows, in a window that stays on top and takes no f
 <details><summary>How it works</summary>
 
 A shortcut that opens the Notes tab with an empty note.
+
+</details>
+
+<p><sub><a href="#top">Back to the list</a></sub></p>
+
+<a id="f63"></a>
+### 63. Favourite wallpapers
+**Put a heart on the ones you like, and swipe between them.**
+
+<p><img src="img/en/wallpapers-fav.webp" alt="Favourite wallpapers" width="86%"></p>
+
+**What it does**
+
+- Moving and still wallpapers together, in the Favourites section of the Wallpapers tab.
+- Swipe, turn the wheel or press an arrow; the desktop follows.
+
+**How to use it**
+
+1. Open the Wallpapers tab and press the heart on any picture.
+2. Open Favourites.
+3. Swipe, turn the wheel or press an arrow to change the wallpaper.
+
+**Internet:** only for a picture from the internet, the first time.
+
+> Good to know: A picture from the internet is kept after it was shown once.
+
+<details><summary>How it works</summary>
+
+The list of your hearts is a few lines in the settings file on your PC. It can also change by itself every hour, day or week.
 
 </details>
 
