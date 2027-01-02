@@ -5,7 +5,8 @@
 # Everything StillCue does
 69 features, one at a time: what it does, how to use it, whether it needs the internet, and what each picture shows. The content of the pictures is made up.
 
-## New in 1.4.0
+## New in 1.4.1
+- **Translation for the world:** 197 languages, with a search and a swap, and the language of your text is found by itself. One optional download gives 100 of them with no internet, on your PC.
 - **3D Earth:** turn it, zoom, press any place to fly there and see its local time, people, distance and weather, and set the view as your wallpaper.
 - **Space, moving:** a giant black hole with its light bent round it, the turning Earth, comets and a nebula, and a moving screen with the clock while you are away that locks the PC at the first touch.
 - **Small touches:** a curve of the sun's day, lyrics lifted into a window of their own, a new note with Ctrl+Alt+N, and a Try it button on every feature.
@@ -993,7 +994,8 @@ The times are worked out on your PC from the sun's position over your city, with
 
 **What it does**
 
-- Arabic and English, and it finds out which by itself.
+- 197 languages, and it finds out which one you wrote in.
+- 100 of them work with no internet, after one optional download.
 - Uses the AI you linked for a better translation.
 
 **How to use it**
@@ -1003,11 +1005,11 @@ The times are worked out on your PC from the sun's position over your city, with
 
 **Internet:** Yes (your AI, or MyMemory).
 
-> Good to know: Without an AI, the words go to MyMemory, a free service. Do not send it anything secret.
+> Good to know: Online and without an AI, the words go to MyMemory, a free service. Do not send it anything secret.
 
 <details><summary>How it works</summary>
 
-Windows' text reader turns the picture into words on your PC, and only those words are sent. The language is known from the letters: Arabic goes to English and everything else to Arabic. With an AI key linked, the translation comes from it, and it appears while it is written.
+Windows' text reader turns the picture into words on your PC, and only those words are sent. Windows tells which language it is, on your PC. Unless you pick the two languages yourself, Arabic goes to English and everything else to Arabic. With no internet, Meta's M2M100 model translates on the PC, once you downloaded it in Settings, Translation and voice (495 MB). With an AI key linked, the translation comes from it, and it appears while it is written.
 
 </details>
 

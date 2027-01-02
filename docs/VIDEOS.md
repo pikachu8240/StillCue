@@ -1,7 +1,7 @@
 [Home](../README.md) · [Install](INSTALL.md) · [Features](FEATURES.md) · **Videos** · [Themes](THEMES.md) · [Settings](SETTINGS.md) · [Reference](REFERENCE.md) · [About](ABOUT.md) · [Privacy](PRIVACY.md) · [العربية](VIDEOS.ar.md)
 
 # StillCue at work
-<p align="center"><b><a href="https://github.com/pikachu8240/StillCue/raw/main/docs/videos/showcase-en.mp4">▶ The full showcase: every feature explained (3:20, 1080p, with music)</a></b></p>
+<p align="center"><b><a href="https://github.com/pikachu8240/StillCue/raw/main/docs/videos/showcase-en.mp4">▶ The full showcase: every feature explained (4:09, 1080p, with music)</a></b></p>
 
 12 short films, each about one thing. They play by themselves here, and under each is a link to a sharper copy. The content is made up.
 

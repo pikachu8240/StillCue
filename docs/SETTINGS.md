@@ -639,12 +639,14 @@ The same list that the search inside Settings looks through.
 
 </details>
 
-<details><summary><b>Translation and voice</b> (8)</summary>
+<details><summary><b>Translation and voice</b> (10)</summary>
 
 - **Translate anything**: Turn it off if you do not want it: it goes, and stops working.
 - **Voice typing**: Turn it off if you do not want it: it goes, and stops working.
 - **Translate from the screen**: Press it and drag over the words, also inside a picture or film.
 - **Translate with the AI you linked**: Much better. Needs an API key from the AI page.
+- **100 languages on your PC**: Meta's M2M100 model. Downloaded once (495 MB); after that your words never leave the PC.
+- **Where to translate**
 - **Start, and write**: Press and speak; press again and it is typed where you were.
 - **You speak**
 - **Model**: The fast one is 190 MB; the exact one is 574 MB and slower on ordinary PCs.
@@ -707,10 +709,10 @@ The same list that the search inside Settings looks through.
 - **Wallpapers**: The section or the words you look for, to Bing and Wallhaven. Arabic words are translated by MyMemory
 - **Quick question**: Your question, to the service you chose
 - **Google Drive**: Tasks, notes and reminders, if you link it
-- **Translation**: The words you translate, to the AI you linked or to MyMemory
+- **Translation**: The words you translate, to the AI you linked or to MyMemory. Offline translation is downloaded from Hugging Face and sends no words
 - **Matches and prices**: Your team, to TheSportsDB. Prices from ExchangeRate-API and gold-api.com; nothing is sent
 - **Updates**: Asking GitHub for the newest version, once a day
-- **StillCue 1.4.0**: Made by Ahmed Hallawa. © 2026, all rights reserved.
+- **StillCue 1.4.1**: Made by Ahmed Hallawa. © 2026, all rights reserved.
 - **Terms**: For personal use. No warranty; not to be sold or published under another name.
 - **Licences and components**: The open components the program is built on: what each one does, and its licence.
 
@@ -718,7 +720,7 @@ The same list that the search inside Settings looks through.
 
 <details><summary><b>Updates</b> (3)</summary>
 
-- **StillCue 1.4.0**: Press to see if a newer version is out.
+- **StillCue 1.4.1**: Press to see if a newer version is out.
 - **Look by itself every day**: It only asks GitHub for the newest number, and sends nothing about you.
 - **All versions**
 

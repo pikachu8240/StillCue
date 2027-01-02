@@ -3,6 +3,11 @@
 A new number in `stillcue/__init__.py` makes a new release on its own, with the tag `stillcue-NUMBER`.
 The numbers began again at 1.2.1 after 1.4; the older tags (`v1.0` to `v1.4`) are the first count.
 
+## 1.4.1 - 2027-01-02
+
+- **Translation between the world's languages**: pick the language to translate from and into, out of 197, with a search; the language of the text is found by itself, and one press swaps the two.
+- **Translation with no internet**: 100 languages on your PC, with Meta's M2M100 model. It is downloaded once when you ask (495 MB) in Settings > Translation and voice, and takes over by itself when there is no internet. It can also be set to do all translating on the PC, so the words never leave it.
+
 ## 1.4.0 - 2027-01-02
 
 - **3D Earth**: turn it, zoom, search a city or press any place to fly there, with its local time, people, distance, weather and prayer times. Set the view as your wallpaper, or open the place in OpenStreetMap.

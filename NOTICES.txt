@@ -22,6 +22,9 @@ openpyxl                                          MIT              https://foss.
 pypdf                                             BSD-3-Clause     https://github.com/py-pdf/pypdf
 pypdfium2, PDFium                                 Apache-2.0 / BSD-3-Clause    https://github.com/pypdfium2-team/pypdfium2
 segno                                             BSD-3-Clause     https://github.com/heuer/segno
+CTranslate2                                       MIT              https://github.com/OpenNMT/CTranslate2
+SentencePiece                                     Apache-2.0       https://github.com/google/sentencepiece
+Names of languages: Unicode CLDR                  Unicode-3.0      https://cldr.unicode.org
 Lucide icons                                      ISC              LUCIDE-LICENSE.txt in this folder
 The pictures and moving scenes under "Our own" are drawn by the program itself and are StillCue's own.
 IBM Plex Sans Arabic                              OFL-1.1          fonts\OFL.txt in this folder
@@ -30,6 +33,9 @@ Sacramento and Aref Ruqaa fonts (the greeting)    OFL-1.1          fonts\OFL.txt
 Downloaded only when you ask for voice typing, and then kept on this PC:
 whisper.cpp                                       MIT              https://github.com/ggml-org/whisper.cpp
 Whisper models by OpenAI                          MIT              https://huggingface.co/ggerganov/whisper.cpp
+
+Downloaded only when you ask for translation with no internet, and then kept on this PC:
+M2M100 418M model by Meta                         MIT              https://huggingface.co/facebook/m2m100_418M  (converted: gn64/M2M100_418M_CTranslate2)
 
 The Earth's picture: NASA Blue Marble (public domain). Borders and cities: Natural Earth (public domain).
 
