@@ -1,0 +1,21 @@
+name: Download count
+
+# GitHub forgets the downloads of a deleted release. This writes them down, so that the total only grows.
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: count
+
+jobs:
+  count:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+      - run: sh .github/count.sh

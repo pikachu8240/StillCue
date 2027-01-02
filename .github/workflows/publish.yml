@@ -24,11 +24,18 @@ jobs:
       - name: Release
         run: |
           v=$(cat pack/VERSION)
+          notes=$PWD/pack/NOTES.md
           if gh release view "stillcue-$v" >/dev/null 2>&1; then        # the same version, built again
             gh release upload "stillcue-$v" --clobber StillCue_Setup.exe SHA256SUMS.txt
-            gh release edit "stillcue-$v" --notes-file pack/NOTES.md --latest
+            gh release edit "stillcue-$v" --notes-file "$notes" --latest
             exit 0
           fi
-          gh release create "stillcue-$v" --latest StillCue_Setup.exe SHA256SUMS.txt --target main --title "StillCue $v" --notes-file pack/NOTES.md
+          gh release create "stillcue-$v" --latest StillCue_Setup.exe SHA256SUMS.txt --target main --title "StillCue $v" --notes-file "$notes"
+      - name: Write down the downloads so far, before an older release is deleted
+        run: |
+          cp StillCue_Setup.exe SHA256SUMS.txt "$RUNNER_TEMP/"
+          rm StillCue_Setup.exe SHA256SUMS.txt
+          git show origin/main:.github/count.sh > "$RUNNER_TEMP/count.sh" 2>/dev/null || { git fetch -q origin main; git show origin/main:.github/count.sh > "$RUNNER_TEMP/count.sh"; }
+          sh "$RUNNER_TEMP/count.sh"
       - name: Remove the branch
         run: git push origin --delete incoming
